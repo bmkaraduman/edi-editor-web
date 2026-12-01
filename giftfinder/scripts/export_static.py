@@ -173,7 +173,7 @@ def main(dest):
     products_map = product_texts.build_pages(dest, render, items, lists["appears"], COUNTRIES, UI_LABELS)
     if products_map:
         parts.append(products_map)
-    blog_map = blog_pages.build(dest, lambda lang, head, html, cfg: render(lang, head, html, cfg))
+    blog_map = blog_pages.build(dest, lambda lang, head, html, cfg: render(lang, head, html, cfg), engine, {it["id"]: it["u"] for it in items})
     if blog_map:
         parts.append(blog_map)
     with open(os.path.join(dest, "sitemap.xml"), "w", encoding="utf-8") as f:

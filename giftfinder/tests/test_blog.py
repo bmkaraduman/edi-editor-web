@@ -22,7 +22,7 @@ def filters(article):
 
 def test_every_language_has_the_english_guides_with_the_same_filters():
     en = {a["id"]: a for a in DATA["en"]}
-    assert len(en) == 50
+    assert len(en) == 62
     for lang, arts in DATA.items():
         assert lang in blog_pages.LANG_COUNTRY and lang in blog_pages.T
         assert {a["id"] for a in arts} == set(en), lang

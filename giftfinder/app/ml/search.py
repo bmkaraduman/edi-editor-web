@@ -91,6 +91,7 @@ BLOCK = 12
 NEAR_TITLE = 0.33
 NEAR_FULL = 0.9
 HIDDEN_FILE = os.path.join(DATA, "hidden.jsonl")
+BLOCKED_FILE = os.path.join(os.path.dirname(DATA), "..", "content", "blocked.json")     # ids, kept in the repository
 
 
 SPREAD_WINDOW = 24    # how far down the ranking the next card may be fetched from to avoid a look-alike neighbour
@@ -103,15 +104,19 @@ def spread(rows, kind, window=SPREAD_WINDOW):
     kind(row) -> (category, shop, title stem). The next card is the best-ranked of the next
     `window` rows whose category is not among the last two shown and whose shop and stem
     differ from the last one; failing that one with another category than the last; failing
-    that the best-ranked. Nothing is dropped and nothing moves up more than `window` places."""
+    that the best-ranked. A shop that already has MERCHANT_CAP cards in the current block of
+    BLOCK results waits for the next block. Nothing is dropped and nothing moves up more than `window` places."""
     pool, out, last = list(rows), [], []
     while pool:
         ahead = [kind(r) for r in pool[:window]]
         cats = [c for c, _, _ in last[-2:]]
         shop, stem = (last[-1][1], last[-1][2]) if last else (None, None)
-        j = next((i for i, (c, s, t) in enumerate(ahead) if c not in cats and s != shop and t != stem), None)
+        block = last[len(last) - len(last) % BLOCK:]                    # the shop cap of a block of results still holds
+        full = {s for s in {k[1] for k in block} if sum(k[1] == s for k in block) >= MERCHANT_CAP}
+        ok = [i for i, k in enumerate(ahead) if k[1] not in full] or list(range(len(ahead)))
+        j = next((i for i in ok if ahead[i][0] not in cats and ahead[i][1] != shop and ahead[i][2] != stem), None)
         if j is None:
-            j = next((i for i, (c, s, t) in enumerate(ahead) if last and c != last[-1][0]), 0)
+            j = next((i for i in ok if last and ahead[i][0] != last[-1][0]), ok[0])
         last.append(ahead[j])
         out.append(pool.pop(j))
     return out
@@ -182,6 +187,14 @@ class GiftSearch:
         for pid in self.hidden:
             if pid in self.pos:
                 self.visible[self.pos[pid]] = False
+        # products taken off the site by hand or by the product text writers (adult-only, medical), and whatever
+        # the ingest's adult filter would drop today: gone at once, without waiting for the next ingest
+        from ..sources.awin import ADULT_SHOP, adult_row
+        self.blocked = set(json.load(open(BLOCKED_FILE, encoding="utf-8"))) if os.path.exists(BLOCKED_FILE) else set()
+        for i, p in enumerate(self.products):
+            if p["id"] in self.blocked or ADULT_SHOP.search(p.get("merchant_name") or "") or \
+                    adult_row(p["title"], p.get("description") or "", f"{p.get('category') or ''} > {p.get('category_path') or ''}"):
+                self.visible[i] = False
 
     def hide(self, product_id):
         """Hide a product whose picture failed to load in a visitor's browser (persisted)."""

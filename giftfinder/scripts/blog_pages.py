@@ -42,7 +42,15 @@ EMOJI = {"christmas-gift-ideas": "🎄", "secret-santa-gifts": "🎅", "gifts-fo
          "valentines-day-around-the-world": "💘", "mothers-day-around-the-world": "🌸",
          "christmas-gift-bringers-around-the-world": "🎅", "birthday-traditions-around-the-world": "🎂",
          "coming-of-age-gifts-around-the-world": "🎓", "flowers-as-gifts-around-the-world": "💐",
-         "business-gift-etiquette-around-the-world": "💼"}
+         "business-gift-etiquette-around-the-world": "💼",
+         # series 3: gifts by zodiac sign
+         "gifts-for-aries": "♈", "gifts-for-taurus": "♉", "gifts-for-gemini": "♊", "gifts-for-cancer": "♋", "gifts-for-leo": "♌",
+         "gifts-for-virgo": "♍", "gifts-for-libra": "♎", "gifts-for-scorpio": "♏", "gifts-for-sagittarius": "♐",
+         "gifts-for-capricorn": "♑", "gifts-for-aquarius": "♒", "gifts-for-pisces": "♓"}
+_IDS = list(EMOJI)
+# the blog index shows the guides in these groups (label key in T, ids)
+GROUPS = [("g_guides", _IDS[:20]), ("g_zodiac", _IDS[50:62]), ("g_world", _IDS[20:50])]
+PICKS = 8                                   # products shown under an article
 IMG = os.path.join(CONTENT, "img")          # <id>.jpg plus credits.json: {id: {credit, license, source, width, height}}
 
 
@@ -64,6 +72,23 @@ T = {
     "pt": {"blog": "Blog", "title": "Guias de presentes e ideias de presente", "intro": "Guias de presentes práticos para cada ocasião e cada tipo de pessoa, cada um com acesso direto à busca de presentes.", "read": "Ler o guia →", "min": "{n} min de leitura", "related": "Mais guias de presentes", "cta": "Encontrar presentes ideais →", "home": "Busca de presentes", "lead": "Encontre um presente agora"},
     "ro": {"blog": "Blog", "title": "Ghiduri de cadouri și idei de cadouri", "intro": "Ghiduri practice de cadouri pentru orice ocazie și orice tip de persoană, fiecare cu acces direct la căutarea de cadouri.", "read": "Citește ghidul →", "min": "{n} min de citit", "related": "Alte ghiduri de cadouri", "cta": "Găsește cadouri potrivite →", "home": "Căutare cadouri", "lead": "Găsește un cadou acum"},
 }
+# picks: heading of the products under an article; view: their button; g_*: the groups of the index; toc: the article's contents
+_MORE = {
+    "en": ("Gifts that go with this guide", "View", "Gift guides", "Gifts by zodiac sign", "Gift customs around the world", "In this guide"),
+    "de": ("Passende Geschenke zu diesem Ratgeber", "Ansehen", "Geschenkratgeber", "Geschenke nach Sternzeichen", "Schenken rund um die Welt", "In diesem Ratgeber"),
+    "nl": ("Cadeaus die bij deze gids passen", "Bekijken", "Cadeaugidsen", "Cadeaus per sterrenbeeld", "Cadeaugebruiken wereldwijd", "In deze gids"),
+    "fr": ("Des cadeaux en lien avec ce guide", "Voir", "Guides cadeaux", "Cadeaux par signe du zodiaque", "Les cadeaux autour du monde", "Dans ce guide"),
+    "pl": ("Prezenty pasujące do tego poradnika", "Zobacz", "Poradniki prezentowe", "Prezenty według znaku zodiaku", "Zwyczaje prezentowe na świecie", "W tym poradniku"),
+    "it": ("Regali in tema con questa guida", "Vedi", "Guide ai regali", "Regali per segno zodiacale", "Regali e tradizioni nel mondo", "In questa guida"),
+    "es": ("Regalos que encajan con esta guía", "Ver", "Guías de regalos", "Regalos según el signo del zodiaco", "Regalos y costumbres del mundo", "En esta guía"),
+    "sv": ("Presenter som passar den här guiden", "Visa", "Presentguider", "Presenter efter stjärntecken", "Presenttraditioner världen över", "I den här guiden"),
+    "fi": ("Tähän oppaaseen sopivia lahjoja", "Katso", "Lahjaoppaat", "Lahjat horoskooppimerkin mukaan", "Lahjaperinteet maailmalla", "Tässä oppaassa"),
+    "da": ("Gaver, der passer til denne guide", "Se", "Gaveguides", "Gaver efter stjernetegn", "Gaveskikke verden over", "I denne guide"),
+    "pt": ("Presentes que combinam com este guia", "Ver", "Guias de presentes", "Presentes por signo", "Presentes e costumes pelo mundo", "Neste guia"),
+    "ro": ("Cadouri potrivite cu acest ghid", "Vezi", "Ghiduri de cadouri", "Cadouri în funcție de zodie", "Cadouri și obiceiuri din lume", "În acest ghid"),
+}
+for _l, _v in _MORE.items():
+    T[_l].update(zip(("picks", "view", "g_guides", "g_zodiac", "g_world", "toc"), _v))
 SEARCH_KEYS = {"gender", "age", "occasion", "personality", "category", "max", "min"}
 esc = lambda s: html.escape(str(s), quote=True)
 
@@ -227,13 +252,64 @@ def head(lang, title, description, url, alt, og_type="website", ld=None, robots=
 {ld_tags}"""
 
 
-def card(a, lang):
+def hue(i):
+    """A stable colour per article for its cover (an article without a picture gets its emoji on it)."""
+    return sum(ord(c) * (k + 1) for k, c in enumerate(i)) % 360
+
+
+def cover(a, pics, cls="pc-cover"):
+    if a["id"] in (pics or {}):
+        return f'<span class="{cls}"><img src="/blog/img/{a["id"]}.jpg" alt="" loading="lazy"></span>'
+    return f'<span class="{cls}" style="--h:{hue(a["id"])}" aria-hidden="true"><span>{EMOJI.get(a["id"], "🎁")}</span></span>'
+
+
+def card(a, lang, pics=None, feat=False):
     t = T[lang]
-    return (f'<a class="post-card" href="/blog/{lang}/{a["slug"]}/"><span class="pc-emoji" aria-hidden="true">{EMOJI.get(a["id"], "🎁")}</span>'
-            f'<h3>{esc(a["title"])}</h3><p>{esc(teaser(a["body"]))}</p><span class="pc-more">{esc(t["read"])}</span></a>')
+    return (f'<a class="post-card{" feat" if feat else ""}" href="/blog/{lang}/{a["slug"]}/">{cover(a, pics)}'
+            f'<span class="pc-body"><h3>{esc(a["title"])}</h3><p>{esc(teaser(a["body"], 220 if feat else 130))}</p><span class="pc-more">{esc(t["read"])}</span></span></a>')
 
 
-def article_page(a, lang, arts, by_id, pics=None):
+def search_args(spec):
+    """An article's `search` front matter as GiftSearch.search() arguments."""
+    f = dict(p.split("=", 1) for p in spec.split() if "=" in p)
+    many = lambda k: [x for x in f.get(k, "").split(",") if x]
+    return {"gender": f.get("gender"), "age": many("age"), "occasion": many("occasion"), "personality": many("personality"),
+            "category": many("category"), "price_max": float(f["max"]) if f.get("max", "").isdigit() else None}
+
+
+def picker(engine, links):
+    """picks(article, lang) -> the product cards under an article: what its own search finds in the
+    language's country. Articles with the same search get the next products, not the same ones."""
+    import list_pages                      # (list_pages imports this module)
+    used = {}
+
+    def picks(a, lang):
+        cc = LANG_COUNTRY[lang]
+        args = search_args(a.get("search", ""))
+        key = (cc, json.dumps(args, sort_keys=True))
+        skip = used.get(key, 0)
+        try:
+            rows = engine.search(cc, limit=skip + PICKS * 5, **args)["results"]
+            if len(rows) < skip + 4:           # a narrow search: the same without price and category
+                rows, skip = engine.search(cc, limit=PICKS * 5, **dict(args, category=[], price_max=None))["results"], 0
+        except ValueError:
+            return ""
+        seen, shops, kept = skip, {}, []
+        for r in rows[skip:]:                  # at most two products of a shop, so one shop's range does not fill the row
+            if len(kept) == PICKS:
+                break
+            seen += 1
+            if r.get("image") and shops.get(r["merchant"], 0) < 2:
+                shops[r["merchant"]] = shops.get(r["merchant"], 0) + 1
+                kept.append(r)
+        rows, used[key] = kept, seen
+        if len(rows) < 4:
+            return ""
+        return "".join(list_pages.card(r, links.get(r["id"], f"/p/{r['id']}"), T[lang]["view"]) for r in rows)
+    return picks
+
+
+def article_page(a, lang, arts, by_id, pics=None, picks=None):
     t = T[lang]
     pic = (pics or {}).get(a["id"])
     slugs = {x["id"]: x["slug"] for x in arts}
@@ -255,41 +331,61 @@ def article_page(a, lang, arts, by_id, pics=None):
             {"@type": "ListItem", "position": 1, "name": "giftdetect.com", "item": f"{SITE}/"},
             {"@type": "ListItem", "position": 2, "name": t["blog"], "item": f"{SITE}/blog/{lang}/"},
             {"@type": "ListItem", "position": 3, "name": a["title"], "item": url}]}]
-    figure = ""
     if pic:
         src = f"/blog/img/{a['id']}.jpg"
         ld[0]["image"] = SITE + src
         credit = " · ".join(x for x in (pic.get("credit"), pic.get("license"), "Wikimedia Commons") if x)
         figure = (f'<figure class="post-img"><img src="{src}" alt="{esc(a.get("image_alt") or a["title"])}" width="{pic.get("width", 1200)}" height="{pic.get("height", 800)}">'
                   f'<figcaption><a href="{esc(pic.get("source", ""))}" rel="noopener nofollow" target="_blank">{esc(credit)}</a></figcaption></figure>')
+    else:
+        figure = cover(a, None, "post-hero")
     if len(faq) >= 2:
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q_, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q_, ans in faq]})
+    heads = re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', body)
+    toc = (f'<nav class="post-toc" aria-label="{esc(t["toc"])}"><b>{esc(t["toc"])}</b>'
+           + "".join(f'<a href="#{i_}">{re.sub(r"<[^>]+>", "", h)}</a>' for i_, h in heads) + "</nav>") if len(heads) >= 3 else ""
+    cards = picks(a, lang) if picks else ""
+    shop = (f'<section class="post-picks"><h2>{esc(t["picks"])}</h2><div class="grid">{cards}</div>{main_cta}</section>' if cards else "")
     page = f"""<div class="blog gutter" id="blog-wrap"><div class="blog-in">
 <nav class="crumbs" aria-label="breadcrumb"><a href="/">giftdetect.com</a><span>›</span><a href="/blog/{lang}/">{esc(t['blog'])}</a><span>›</span><span aria-current="page">{esc(a['title'])}</span></nav>
 <article class="post">
 <p class="post-kicker"><span aria-hidden="true">{EMOJI.get(a['id'], '🎁')}</span> {esc(t['min'].format(n=minutes))} · <time datetime="{day}">{day}</time></p>
 <h1>{esc(a['title'])}</h1>
 {figure}
+{toc}
 {body}
-{main_cta}
+{'' if cards else main_cta}
 </article>
-<aside class="related"><h2>{esc(t['related'])}</h2><div class="post-grid">{''.join(card(x, lang) for x in related)}</div></aside>
+{shop}
+<aside class="related"><h2>{esc(t['related'])}</h2><div class="post-grid">{''.join(card(x, lang, pics) for x in related)}</div></aside>
 </div></div>"""
     og = f'\n<meta property="og:image" content="{SITE}/blog/img/{a["id"]}.jpg"><meta name="twitter:card" content="summary_large_image">' if pic else ""
     return head(lang, f"{a['title']} | giftdetect.com", a["description"], url, alt, "article", ld) + og, page
 
 
-def index_page(lang, arts, langs):
+def index_page(lang, arts, langs, pics=None):
     t = T[lang]
     url = f"{SITE}/blog/{lang}/"
     alt = alternates({l: f"{SITE}/blog/{l}/" for l in langs})
     ld = [{"@context": "https://schema.org", "@type": "Blog", "name": f"giftdetect.com {t['blog']}", "url": url, "inLanguage": lang,
            "blogPost": [{"@type": "BlogPosting", "headline": a["title"], "url": f"{url}{a['slug']}/"} for a in arts]}]
     others = " · ".join(f'<a href="/blog/{l}/" hreflang="{l}" lang="{l}">{esc(LANG_NAME[l])}</a>' for l in langs if l != lang)
+    by = {a["id"]: a for a in arts}
+    feat, done, sections, jump = arts[0], {arts[0]["id"]}, [], []
+    for key, ids in GROUPS + [("g_guides", [a["id"] for a in arts])]:        # the last one catches ids outside every group
+        group = [by[i] for i in ids if i in by and i not in done]
+        done.update(a["id"] for a in group)
+        if group:
+            first = key not in [k for k, _ in jump]
+            sections.append((f'<h2 id="{key[2:]}">{esc(t[key])}</h2>' if first else "") + f'<div class="post-grid">{"".join(card(a, lang, pics) for a in group)}</div>')
+            if first:
+                jump.append((key, len(group)))
+    nav = "".join(f'<a class="chip-link" href="#{k[2:]}">{esc(t[k])} <small>{n}</small></a>' for k, n in jump) if len(jump) > 1 else ""
     page = f"""<div class="blog gutter" id="blog-wrap"><div class="blog-in">
-<header class="blog-head"><h1>{esc(t['title'])}</h1><p>{esc(t['intro'])}</p></header>
-<div class="post-grid">{''.join(card(a, lang) for a in arts)}</div>
+<header class="blog-head"><h1>{esc(t['title'])}</h1><p>{esc(t['intro'])}</p><nav class="chips blog-jump">{nav}</nav></header>
+{card(feat, lang, pics, feat=True)}
+{''.join(sections)}
 <p class="blog-langs">{others}</p>
 </div></div>"""
     return head(lang, f"{t['title']} | giftdetect.com {t['blog']}", t["intro"], url, alt, ld=ld), page
@@ -306,8 +402,9 @@ def hub_page(langs):
     return head("en", "giftdetect.com Blog: gift guides", T["en"]["intro"], f"{SITE}/blog/", alt, robots="noindex, follow"), page
 
 
-def build(dest, render):
+def build(dest, render, engine=None, links=None):
     """Write every blog page with `render(lang, head_html, blog_html, blog_cfg) -> full page`.
+    With the search engine (and links: {product id: shop link}) an article ends with the products its search finds.
     Returns the sitemap file name (to add to sitemap.xml) or None when there is no content."""
     data = load()
     if not data:
@@ -326,6 +423,7 @@ def build(dest, render):
         open(path, "w", encoding="utf-8").write(text)
 
     pics = pictures()
+    picks = picker(engine, links or {}) if engine else None
     if pics:
         os.makedirs(os.path.join(root, "img"), exist_ok=True)
         for i in pics:
@@ -335,11 +433,11 @@ def build(dest, render):
     write("", render("en", h, p, {"lang": "en", "country": LANG_COUNTRY["en"], "hub": True}))
     for lang, arts in data.items():
         cfg = {"lang": lang, "country": LANG_COUNTRY[lang]}
-        h, p = index_page(lang, arts, langs)
+        h, p = index_page(lang, arts, langs, pics)
         write(lang, render(lang, h, p, cfg))
         urls.append((f"{SITE}/blog/{lang}/", {l: f"{SITE}/blog/{l}/" for l in langs}))
         for a in arts:
-            h, p = article_page(a, lang, arts, by_id, pics)
+            h, p = article_page(a, lang, arts, by_id, pics, picks)
             write(os.path.join(lang, a["slug"]), render(lang, h, p, cfg))
             urls.append((f"{SITE}/blog/{lang}/{a['slug']}/", {l: f"{SITE}/blog/{l}/{x['slug']}/" for l, x in by_id[a["id"]].items()}))
     with open(os.path.join(dest, "sitemap-blog.xml"), "w", encoding="utf-8") as f:

@@ -65,9 +65,13 @@
     const pool = rows.slice(), out = [], last = [];
     while (pool.length) {
       const ahead = pool.slice(0, SPREAD).map((r) => kind(r.it)), cats = last.slice(-2).map((k) => k[0]), prev = last[last.length - 1];
-      let j = ahead.findIndex((k) => !cats.includes(k[0]) && (!prev || (k[1] !== prev[1] && k[2] !== prev[2])));
-      if (j < 0) j = prev ? ahead.findIndex((k) => k[0] !== prev[0]) : 0;
-      if (j < 0) j = 0;
+      const block = last.slice(last.length - (last.length % BLOCK)), n = {};       // the shop cap of a block still holds
+      block.forEach((k) => { n[k[1]] = (n[k[1]] || 0) + 1; });
+      let ok = ahead.map((k, i) => i).filter((i) => (n[ahead[i][1]] || 0) < MERCHANT_CAP);
+      if (!ok.length) ok = ahead.map((k, i) => i);
+      let j = ok.find((i) => !cats.includes(ahead[i][0]) && (!prev || (ahead[i][1] !== prev[1] && ahead[i][2] !== prev[2])));
+      if (j === undefined) j = prev ? ok.find((i) => ahead[i][0] !== prev[0]) : ok[0];
+      if (j === undefined) j = ok[0];
       last.push(ahead[j]); out.push(pool.splice(j, 1)[0]);
     }
     return out;

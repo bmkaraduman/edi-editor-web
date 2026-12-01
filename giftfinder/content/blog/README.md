@@ -50,3 +50,15 @@ Text with **bold**, *italic* and [links](blog:gifts-for-dad).
   ids from `app/taxonomy.py`.
 * Links to other articles: `[text](blog:<id>)`; the export turns them into the same
   language's URL, so a translation keeps its links without knowing the other slugs.
+
+## What the export adds
+
+* The blog index groups the guides (gift guides, gifts by zodiac sign, gift customs around the
+  world; `GROUPS` in `scripts/blog_pages.py`) and shows each with a cover: its picture when it
+  has one, otherwise its emoji on a colour of its own.
+* An article gets a contents row from its `##` headings and, under the text, eight products:
+  what its `search` front matter finds in the language's main country (at most two per shop;
+  articles with the same search get the next products). So `search` decides both the big
+  button and the products; an empty `search` shows the country's general gift picks.
+* `max` is a price in the currency of the language's main country (de 50 = 50 EUR,
+  da 500 = 500 DKK), so a translation scales it and names the same figure on the button.
