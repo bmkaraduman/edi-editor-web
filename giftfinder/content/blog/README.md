@@ -38,6 +38,9 @@ Text with **bold**, *italic* and [links](blog:gifts-for-dad).
   search button under the article).
 * Body: `##` / `###` headings, paragraphs, `-` and `1.` lists, `**bold**`, `*italic*`,
   `[text](url)` links. No HTML.
+* Optional front matter: `emoji` (one emoji for the cover of an article that is not in
+  `EMOJI` of `scripts/blog_pages.py`; the weekly articles use it). How to write and translate
+  an article: WRITING.md.
 * Optional front matter: `sources` (the URLs an article was researched from, for our records,
   not shown) and `image_alt` (the description of the article's picture in its language).
   A picture is `content/blog/img/<id>.jpg` with its author, license and source page in

@@ -14,7 +14,10 @@ import json
 import os
 import re
 import shutil
-from datetime import date
+import urllib.parse
+from datetime import date, timedelta
+
+import art
 
 SITE = "https://giftdetect.com"
 CONTENT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "content", "blog")
@@ -89,6 +92,13 @@ _MORE = {
 }
 for _l, _v in _MORE.items():
     T[_l].update(zip(("picks", "view", "g_guides", "g_zodiac", "g_world", "toc"), _v))
+# g_news: the news group of the index; sources: the list under a news article
+_NEWS = {"en": ("Gift news", "Sources"), "de": ("Aktuelles rund ums Schenken", "Quellen"), "nl": ("Cadeaunieuws", "Bronnen"), "fr": ("Actualités cadeaux", "Sources"),
+         "pl": ("Aktualności prezentowe", "Źródła"), "it": ("Notizie dal mondo dei regali", "Fonti"), "es": ("Actualidad de regalos", "Fuentes"),
+         "sv": ("Presentnyheter", "Källor"), "fi": ("Lahjauutiset", "Lähteet"), "da": ("Gavenyheder", "Kilder"), "pt": ("Notícias de presentes", "Fontes"),
+         "ro": ("Noutăți despre cadouri", "Surse")}
+for _l, _v in _NEWS.items():
+    T[_l].update(zip(("g_news", "sources"), _v))
 SEARCH_KEYS = {"gender", "age", "occasion", "personality", "category", "max", "min"}
 esc = lambda s: html.escape(str(s), quote=True)
 
@@ -252,15 +262,20 @@ def head(lang, title, description, url, alt, og_type="website", ld=None, robots=
 {ld_tags}"""
 
 
+def emoji_of(a):
+    return EMOJI.get(a["id"]) or a.get("emoji") or "🎁"
+
+
 def hue(i):
-    """A stable colour per article for its cover (an article without a picture gets its emoji on it)."""
-    return sum(ord(c) * (k + 1) for k, c in enumerate(i)) % 360
+    """A stable colour per article (art.py draws its cover in it)."""
+    return art.hue(i)
 
 
 def cover(a, pics, cls="pc-cover"):
+    """An article's cover: its photo, or our own drawing (scripts/art.py; `art` front matter picks the motif)."""
     if a["id"] in (pics or {}):
         return f'<span class="{cls}"><img src="/blog/img/{a["id"]}.jpg" alt="" loading="lazy"></span>'
-    return f'<span class="{cls}" style="--h:{hue(a["id"])}" aria-hidden="true"><span>{EMOJI.get(a["id"], "🎁")}</span></span>'
+    return f'<span class="{cls}" aria-hidden="true">{art.svg(a["id"], a.get("art"))}</span>'
 
 
 def card(a, lang, pics=None, feat=False):
@@ -345,16 +360,22 @@ def article_page(a, lang, arts, by_id, pics=None, picks=None):
     heads = re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', body)
     toc = (f'<nav class="post-toc" aria-label="{esc(t["toc"])}"><b>{esc(t["toc"])}</b>'
            + "".join(f'<a href="#{i_}">{re.sub(r"<[^>]+>", "", h)}</a>' for i_, h in heads) + "</nav>") if len(heads) >= 3 else ""
+    sources = ""
+    if a.get("kind") == "news" and a.get("sources"):                 # a news article names where its facts come from
+        links = [u for u in a["sources"].split() if u.startswith("http")]
+        sources = (f'<p class="post-sources"><b>{esc(t["sources"])}:</b> '
+                   + ", ".join(f'<a href="{esc(u)}" rel="nofollow noopener" target="_blank">{esc(urllib.parse.urlparse(u).netloc.removeprefix("www."))}</a>' for u in links) + "</p>")
     cards = picks(a, lang) if picks else ""
     shop = (f'<section class="post-picks"><h2>{esc(t["picks"])}</h2><div class="grid">{cards}</div>{main_cta}</section>' if cards else "")
     page = f"""<div class="blog gutter" id="blog-wrap"><div class="blog-in">
 <nav class="crumbs" aria-label="breadcrumb"><a href="/">giftdetect.com</a><span>›</span><a href="/blog/{lang}/">{esc(t['blog'])}</a><span>›</span><span aria-current="page">{esc(a['title'])}</span></nav>
 <article class="post">
-<p class="post-kicker"><span aria-hidden="true">{EMOJI.get(a['id'], '🎁')}</span> {esc(t['min'].format(n=minutes))} · <time datetime="{day}">{day}</time></p>
+<p class="post-kicker"><span aria-hidden="true">{emoji_of(a)}</span> {esc(t['min'].format(n=minutes))} · <time datetime="{day}">{day}</time></p>
 <h1>{esc(a['title'])}</h1>
 {figure}
 {toc}
 {body}
+{sources}
 {'' if cards else main_cta}
 </article>
 {shop}
@@ -372,8 +393,11 @@ def index_page(lang, arts, langs, pics=None):
            "blogPost": [{"@type": "BlogPosting", "headline": a["title"], "url": f"{url}{a['slug']}/"} for a in arts]}]
     others = " · ".join(f'<a href="/blog/{l}/" hreflang="{l}" lang="{l}">{esc(LANG_NAME[l])}</a>' for l in langs if l != lang)
     by = {a["id"]: a for a in arts}
-    feat, done, sections, jump = arts[0], {arts[0]["id"]}, [], []
-    for key, ids in GROUPS + [("g_guides", [a["id"] for a in arts])]:        # the last one catches ids outside every group
+    recent = (date.today() - timedelta(days=14)).isoformat()         # a weekly article leads the page for two weeks
+    feat = max((a for a in arts if a["id"] not in EMOJI and a.get("date", "") >= recent), key=lambda a: a["date"], default=arts[0])
+    done, sections, jump = {feat["id"]}, [], []
+    news = sorted((a["id"] for a in arts if a.get("kind") == "news"), key=lambda i: by[i].get("date", ""), reverse=True)
+    for key, ids in [("g_news", news)] + GROUPS + [("g_guides", [a["id"] for a in arts])]:        # the last one catches ids outside every group
         group = [by[i] for i in ids if i in by and i not in done]
         done.update(a["id"] for a in group)
         if group:

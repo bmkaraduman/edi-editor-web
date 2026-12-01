@@ -19,6 +19,7 @@ import re
 import shutil
 import statistics
 
+import art
 import blog_pages
 
 SITE = "https://giftdetect.com"
@@ -91,6 +92,95 @@ ROOT_TEXT = {
     "description": "giftdetect.com is a gift search engine: choose who the gift is for, the occasion, their personality and your budget, and get matching ideas from shops in your country.",
 }
 esc = lambda s: html.escape(str(s), quote=True)
+
+# the showcase under the search bar of a home page: (coming up, see the gifts, gift guide, sign of the month,
+# from around the world, on a budget, new on the blog, all guides, show all)
+SHOW = {
+    "en": ("Coming up", "See the gifts", "Gift guide", "Star sign of the month", "From around the world", "On a budget", "New on the blog", "All gift guides", "Show all"),
+    "de": ("Bald ist es so weit", "Geschenke ansehen", "Ratgeber", "Sternzeichen des Monats", "Aus aller Welt", "Für kleines Budget", "Neu im Blog", "Alle Ratgeber", "Alle anzeigen"),
+    "nl": ("Binnenkort", "Bekijk de cadeaus", "Cadeaugids", "Sterrenbeeld van de maand", "Uit de hele wereld", "Voor een klein budget", "Nieuw op de blog", "Alle cadeaugidsen", "Alles tonen"),
+    "fr": ("Bientôt", "Voir les cadeaux", "Guide cadeaux", "Le signe du mois", "Autour du monde", "Petit budget", "Nouveau sur le blog", "Tous les guides", "Tout afficher"),
+    "pl": ("Już wkrótce", "Zobacz prezenty", "Poradnik", "Znak zodiaku miesiąca", "Z całego świata", "Na każdą kieszeń", "Nowości na blogu", "Wszystkie poradniki", "Pokaż wszystkie"),
+    "it": ("In arrivo", "Vedi i regali", "Guida ai regali", "Il segno del mese", "Dal mondo", "Per piccoli budget", "Novità dal blog", "Tutte le guide", "Mostra tutto"),
+    "es": ("Muy pronto", "Ver los regalos", "Guía de regalos", "El signo del mes", "Del mundo", "Con poco presupuesto", "Novedades del blog", "Todas las guías", "Ver todo"),
+    "sv": ("Snart är det dags", "Se presenterna", "Presentguide", "Månadens stjärntecken", "Från hela världen", "För liten budget", "Nytt på bloggen", "Alla presentguider", "Visa alla"),
+    "fi": ("Pian on aika", "Katso lahjat", "Lahjaopas", "Kuukauden horoskooppimerkki", "Maailmalta", "Pienellä budjetilla", "Uutta blogissa", "Kaikki lahjaoppaat", "Näytä kaikki"),
+    "da": ("Snart er det tid", "Se gaverne", "Gaveguide", "Månedens stjernetegn", "Fra hele verden", "Til det lille budget", "Nyt på bloggen", "Alle gaveguides", "Vis alle"),
+    "pt": ("Está chegando", "Ver os presentes", "Guia de presentes", "O signo do mês", "Pelo mundo", "Para gastar pouco", "Novidades do blog", "Todos os guias", "Mostrar tudo"),
+    "ro": ("În curând", "Vezi cadourile", "Ghid de cadouri", "Zodia lunii", "Din lume", "Pentru buget mic", "Noutăți pe blog", "Toate ghidurile", "Arată tot"),
+}
+OCCASION_LIST = {"christmas": "christmas", "valentines": "valentines", "mothers_day": "for-mom", "fathers_day": "for-dad"}
+# (month, day) a sign starts on, in calendar order; Capricorn runs over the new year
+SIGNS = [((1, 20), "aquarius"), ((2, 19), "pisces"), ((3, 21), "aries"), ((4, 20), "taurus"), ((5, 21), "gemini"), ((6, 21), "cancer"),
+         ((7, 23), "leo"), ((8, 23), "virgo"), ((9, 23), "libra"), ((10, 23), "scorpio"), ((11, 22), "sagittarius"), ((12, 22), "capricorn")]
+
+
+def sign_of(day):
+    """The zodiac sign of a date, as the blog article id of its gift guide."""
+    name = "capricorn"
+    for start, sign in SIGNS:
+        if (day.month, day.day) >= start:
+            name = sign
+    return f"gifts-for-{name}"
+
+
+def showcase(cc, lang, pages, h1_of, intro_of, articles, pics, today, up):
+    """The banners under the search bar of a country's home page: the next dated occasion (to its gift
+    list), tiles to its guide, the sign of the month, a guide from around the world and a budget list,
+    and, for the bottom of the page, the newest blog articles. Returns (banners html, blog html).
+    Built at export time, so the weekly run keeps it current."""
+    S = dict(zip(("coming", "see", "k_guide", "k_sign", "k_world", "k_budget", "new", "all"), SHOW.get(lang, SHOW["en"])))
+    by = {a["id"]: a for a in articles}
+    lid = OCCASION_LIST.get(up["occasion"], "birthday")
+    if (cc, lid, None) not in pages:
+        lid = next((x for x in ("birthday", "for-her", "for-him") if (cc, x, None) in pages), None)
+    parts, used = [], set()
+    if lid:
+        p, emoji = pages[(cc, lid, None)], BY_ID[lid][4]
+        dated = OCCASION_LIST.get(up["occasion"]) == lid
+        when = f'<time datetime="{up["date"]}" data-day></time>' if dated else ""
+        thumbs = "".join(f'<img src="{esc(r["image"])}" alt="" loading="lazy">' for r in [r for r in p["results"] if r.get("image")][:4])
+        parts.append(f'<a class="show-hero" href="{p["url"]}" data-show="hero"><span class="sh-text">'
+                     f'<span class="sh-kicker"><span aria-hidden="true">{emoji}</span> {esc(S["coming"]) if dated else ""}{when}</span>'
+                     f'<strong class="sh-title">{esc(h1_of(cc, lid, None))}</strong><span class="sh-sub">{esc(intro_of(lid))}</span>'
+                     f'<span class="sh-cta">{esc(S["see"])} →</span></span><span class="sh-pics" aria-hidden="true">{thumbs}</span></a>')
+    tiles = []
+
+    def tile(url, kicker, title, cover, name):
+        tiles.append(f'<a class="show-tile" href="{url}" data-show="{name}">{cover}<span class="st-body"><small>{esc(kicker)}</small><b>{esc(title)}</b></span></a>')
+
+    def article_tile(aid, kicker, name):
+        a = by.get(aid)
+        if a and aid not in used:
+            used.add(aid)
+            tile(f'/blog/{lang}/{a["slug"]}/', kicker, a["title"], blog_pages.cover(a, pics, "st-cover"), name)
+
+    article_tile(BY_ID[lid][3] if lid else None, S["k_guide"], "guide")
+    article_tile(sign_of(today), S["k_sign"], "sign")
+    world = [i for i in dict(blog_pages.GROUPS)["g_world"] if i in by]
+    if world:
+        article_tile(world[today.isocalendar()[1] % len(world)], S["k_world"], "world")
+    budget = next(((cc, x, 1) for x in ([lid] if lid else []) + BUDGET_LISTS if (cc, x, 1) in pages), None)
+    if budget:
+        tile(pages[budget]["url"], S["k_budget"], h1_of(*budget),
+             f'<span class="st-cover" aria-hidden="true">{art.svg("budget-" + budget[1], "piggy")}</span>', "budget")
+    if tiles:
+        parts.append(f'<div class="show-tiles">{"".join(tiles)}</div>')
+    week, group_of = today.isocalendar()[1], {i: g for g, ids in blog_pages.GROUPS for i in ids}
+    ranked = sorted((a for a in articles if a["id"] not in used),           # newest first, news before guides of the same day; the rest take turns by week
+                    key=lambda a: (a.get("date", ""), a.get("kind") == "news", (blog_pages.hue(a["id"]) + week * 37) % 360), reverse=True)
+    fresh, per = [], {}
+    for a in ranked:                                                        # at most two of a series, so a batch of new guides does not fill the row
+        g = group_of.get(a["id"], a["id"])
+        if per.get(g, 0) < 2 and len(fresh) < 4:
+            per[g] = per.get(g, 0) + 1
+            fresh.append(a)
+    news = ""
+    if fresh:
+        news = (f'<div class="show-in"><div class="show-head"><h2>{esc(S["new"])}</h2><a href="/blog/{lang}/">{esc(S["all"])} →</a></div>'
+                f'<div class="post-grid">{"".join(blog_pages.card(a, lang, pics) for a in fresh)}</div></div>')
+    return (f'<div class="show-in">{"".join(parts)}</div>' if parts else ""), news
+
 
 
 # ---------------------------------------------------------------- texts
@@ -290,6 +380,10 @@ def build(dest, render, engine, links, shown, countries, format_price):
         write(p["url"], render(lang, head, after, cfg, {"before_results": top, "results": cards, "title": ui["picks"]}))
 
     # 3) country home pages ----------------------------------------------------------------
+    import datetime
+    from app.occasions import upcoming
+    today, pics = datetime.date.today(), blog_pages.pictures()
+    os.makedirs(os.path.join(dest, "home"), exist_ok=True)
     for cc in shown:
         lang = countries[cc]["lang"]
         t = texts_for(cc, lang, texts)
@@ -302,20 +396,27 @@ def build(dest, render, engine, links, shown, countries, format_price):
         budget = list_chips(cc, [(cc, lid, i) for lid in BUDGET_LISTS for i in range(3)])
         if budget:
             groups += f'<h3>{esc(ui["budget"])}</h3><p class="chips">{budget}</p>'
-        hub = f"""<div class="blog gutter" id="blog-wrap"><div class="list-in"><aside class="hub">
+        show, news = showcase(cc, lang, pages, h1_of, lambda lid, t=t: t["lists"][lid]["intro"], blog.get(lang, []), pics, today, upcoming(cc, today))
+        more = SHOW.get(lang, SHOW["en"])[8]
+        # the bottom of the page: the newest articles, then the links to every list in a compact block (one row
+        # per group until "show all"; the links stay in the HTML for search engines)
+        hub = f"""<div class="blog gutter" id="blog-wrap"><div class="list-in"><section class="home-blog" id="home-blog">{news}</section>
+<aside class="hub compact">
 {f'<h2>{esc(ui["popular"])}</h2>{groups}' if groups else ''}
-{f'<p class="chips"><a class="chip-link" href="/blog/{lang}/">📖 {esc(ui["blog"])}</a></p>' if lang in blog else ''}
 <h3>{esc(ui['countries'])}</h3><p class="chips">{country_links}</p>
+<button type="button" class="hub-all" onclick="this.closest('.hub').classList.add('open')">{esc(more)} ▾</button>
 </aside></div></div>"""
         ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "giftdetect.com", "url": url, "inLanguage": lang}]
         head = blog_pages.head(lang, fill(H["title"], country=cname), fill(H["description"], country=cname), url, hreflang_tags(homes, f"{SITE}/"), ld=ld)
         cfg = {"lang": lang, "country": cc, "fixed": True, "home": True, "root": f"/{cc.lower()}/"}
-        write(f"/{cc.lower()}/", render(lang, head, hub, cfg, {"hero": (fill(H["h1"], country=cname), fill(H["sub"], country=cname))}))
+        # the detecting home page loads both parts from this file (web/ui.js loadShow)
+        open(os.path.join(dest, "home", f"{cc.lower()}.html"), "w", encoding="utf-8").write(f"{show}<!--blog-->{news}")
+        write(f"/{cc.lower()}/", render(lang, head, hub, cfg, {"hero": (fill(H["h1"], country=cname), fill(H["sub"], country=cname)), "show": show}))
 
     # 4) the detecting home page (x-default) -------------------------------------------------
     en = texts.get("en")
-    hub = (f'<div class="blog gutter" id="blog-wrap"><div class="list-in"><aside class="hub">'
-           f'<h3>{esc(en["ui"]["countries"] if en else "giftdetect.com")}</h3><p class="chips">{country_links}</p></aside></div></div>')
+    hub = (f'<div class="blog gutter" id="blog-wrap"><div class="list-in"><section class="home-blog" id="home-blog" hidden></section>'
+           f'<aside class="hub compact open"><h3>{esc(en["ui"]["countries"] if en else "giftdetect.com")}</h3><p class="chips">{country_links}</p></aside></div></div>')
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "giftdetect.com", "url": f"{SITE}/"}]
     head = blog_pages.head("en", ROOT_TEXT["title"], ROOT_TEXT["description"], f"{SITE}/", hreflang_tags(homes, f"{SITE}/"), ld=ld)
     with open(os.path.join(dest, "index.html"), "w", encoding="utf-8") as f:

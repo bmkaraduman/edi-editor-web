@@ -81,3 +81,21 @@ def test_build_writes_home_and_list_pages(tmp_path):
     assert 'href="/gb/"' in root and '<link rel="canonical" href="https://giftdetect.com/">' in root
     sitemap = (tmp_path / "sitemap-pages.xml").read_text(encoding="utf-8")
     assert "<loc>https://giftdetect.com/gb/gifts/for-dad/</loc>" in sitemap and "/p/" not in sitemap
+
+
+def test_home_showcase_follows_the_calendar(tmp_path):
+    import datetime as dt
+    assert list_pages.sign_of(dt.date(2026, 12, 1)) == "gifts-for-sagittarius"
+    assert list_pages.sign_of(dt.date(2026, 12, 22)) == "gifts-for-capricorn" == list_pages.sign_of(dt.date(2027, 1, 19))
+    assert list_pages.sign_of(dt.date(2027, 1, 20)) == "gifts-for-aquarius" and list_pages.sign_of(dt.date(2027, 3, 21)) == "gifts-for-aries"
+    assert set(list_pages.SHOW) == set(list_pages.blog_pages.LANG_COUNTRY) and all(len(v) == 9 for v in list_pages.SHOW.values())
+    render = lambda lang, head, html="", cfg=None, slots=None: (slots or {}).get("show", "")
+    list_pages.build(str(tmp_path), render, FakeEngine(), {}, ["GB", "DE", "FR"], COUNTRIES, format_price)
+    home = (tmp_path / "gb" / "index.html").read_text(encoding="utf-8")
+    top, low = (tmp_path / "home" / "gb.html").read_text(encoding="utf-8").split("<!--blog-->")   # what the detecting home page loads
+    assert home == top
+    assert home.startswith('<div class="show-in">') and 'class="show-hero" href="/gb/gifts/' in home
+    assert home.count('class="show-tile"') >= 3 and 'data-show="sign"' in home and 'href="/blog/en/' in home
+    assert "post-card" not in top and low.count("post-card") == 4 and "<svg" in top    # the newest articles go to the bottom of the page
+    fr = (tmp_path / "home" / "fr.html").read_text(encoding="utf-8")                    # no list pages in France: guides only
+    assert "show-hero" not in fr and "post-card" in fr.split("<!--blog-->")[1]

@@ -127,7 +127,7 @@ async function setCountry(cc, opts = {}) {
   renderSettings();
   const o = await GF.options(state.lang); state.labels = {}; Object.values(o.facets).flat().forEach((l) => { state.labels[l.id] = l.label; }); state.titles = o.titles; state.opts = o;
   applyI18n(o);
-  if (!BLOG || BLOG.home) loadUpcoming();
+  if (!BLOG || BLOG.home) { loadUpcoming(); loadShow(); }
   if (state.view === "product" && !opts.keepProduct) { showSearch(); }
   if (state.searched && state.view !== "product") search(true);
 }
@@ -136,6 +136,28 @@ function params() {
   if (state.sel.gender) p.gender = state.sel.gender;
   if (state.sel.budget) { const [a, b] = state.sel.budget.split("-"); if (a) p.price_min = parseFloat(a); if (b) p.price_max = parseFloat(b); }
   return p;
+}
+/* The banners under the search bar of a home page (scripts/list_pages.py showcase()): a country page has
+   them in its HTML; the detecting home page loads the visitor's country's. */
+function showDates() {
+  document.querySelectorAll("#show time[data-day]").forEach((el) => {
+    const d = new Date(el.dateTime + "T12:00:00");
+    el.textContent = d.getTime() < Date.now() - 864e5 ? "" : d.toLocaleDateString(state.lang, { day: "numeric", month: "long" });
+  });
+}
+async function loadShow() {
+  const box = $("show"); if (!box) return;
+  if (!BLOG) {
+    const cc = state.country; let html = "";
+    try { const r = await fetch(`/home/${cc.toLowerCase()}.html`); if (r.ok && (r.headers.get("content-type") || "").includes("html")) html = await r.text(); } catch (e) { /* no banners */ }
+    if (cc !== state.country) return;
+    if (!html.includes("<!--blog-->") || html.includes("<html")) html = "<!--blog-->";      // an unknown path answers with the home page itself
+    const [top, news] = html.split("<!--blog-->"), low = $("home-blog");
+    box.innerHTML = top; box.hidden = !top;
+    if (low) { low.innerHTML = news; low.hidden = !news; }
+  }
+  showDates();
+  if (!box.dataset.bound) { box.dataset.bound = "1"; box.addEventListener("click", (e) => { const a = e.target.closest("[data-show]"); if (a) track("home_banner", { banner: a.dataset.show }); }); }
 }
 async function loadUpcoming() {
   if (!GF.upcoming) return;

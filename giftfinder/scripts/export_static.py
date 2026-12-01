@@ -39,7 +39,7 @@ def page_renderer(dest=None):
     (on blog and list pages) content under the results.
 
     blog_cfg becomes window.BLOG (web/ui.js): the page's language and country and what kind of
-    page it is. slots fill the static parts of a landing page: {"hero": (h1, sub)},
+    page it is. slots fill the static parts of a landing page: {"hero": (h1, sub)}, {"show": banners html},
     {"before_results": html, "results": cards html, "title": heading of the results}.
     With dest, the styles and scripts are written once to dest/assets/ and linked (every page
     shares them from the browser cache); without it they are inlined."""
@@ -68,6 +68,8 @@ def page_renderer(dest=None):
         if slots.get("hero"):
             h1, sub = slots["hero"]
             b = b.replace('<h1 id="t-hero"></h1>', f'<h1 id="t-hero">{html.escape(h1)}</h1>', 1).replace('<p id="t-sub"></p>', f'<p id="t-sub">{html.escape(sub)}</p>', 1)
+        if slots.get("show"):                    # a home page: banners under the search bar (list_pages.showcase)
+            b = b.replace('<section class="show gutter" id="show" hidden></section>', f'<section class="show gutter" id="show">{slots["show"]}</section>', 1)
         if slots.get("product"):                 # a product page: the product is in the HTML, the search is one click away
             b = b.replace('<section class="product-page gutter" id="product-wrap" hidden>', '<section class="product-page gutter" id="product-wrap">', 1)
             b = b.replace('<div class="product" id="product"></div>', f'<div class="product" id="product">{slots["product"]}</div>', 1)

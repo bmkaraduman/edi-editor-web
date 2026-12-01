@@ -246,6 +246,32 @@ aynıdır, adres dilin kendi `slug`'ını kullanır (`/blog/de/geschenke-fuer-pa
 * `tests/test_blog.py` her dilde aynı yazıların, aynı filtrelerin ve bağlantıların olduğunu denetler
   (yalnızca `max=` para birimine göre değişir).
 
+### Anasayfa vitrini
+
+Ülke anasayfalarında (`/de/`, `/gb/` ...) ve ülkeyi kendisi bulan `/` sayfasında arama çubuğunun altında
+bir vitrin durur (`scripts/list_pages.py` içindeki `showcase()`):
+
+* **Büyük afiş:** o ülkede sıradaki tarihli özel gün (Noel, Sevgililer Günü, Anneler/Babalar Günü) ve o
+  günün hediye listesine bağlantı; listenin ilk dört ürün görseliyle.
+* **Kutular:** o özel günün blog rehberi, ayın burcu için hediye rehberi, her hafta değişen bir
+  "dünyadan" yazısı ve bütçe listesi (ör. "50 € altı Noel hediyeleri").
+* **Blogdan yeniler:** tarihi en yeni dört yazı, sayfanın en altında.
+
+Vitrin derleme sırasında üretilir; haftalık görev her pazartesi yeniden derlediği için özel gün, burç ve
+yeni yazılar kendiliğinden güncellenir. `/` sayfası ziyaretçinin ülkesinin vitrinini `dist/home/<cc>.html`
+dosyasından yükler.
+
+Fotoğrafı olmayan yazıların ve kutuların kapağı emoji değil, kendi çizimimizdir (`scripts/art.py`: hediye
+kutusu, ağaç, pasta, burç takımyıldızları ...; yeni bir yazı motifini `art:` alanıyla seçer).
+
+Haftalık görev her hafta iki **haber yazısı** yazar: hediye ve hediye alışverişiyle ilgili gerçek, güncel
+haberleri web'de araştırır, en az iki bağımsız kaynakla doğrular, kendi cümleleriyle yeniden yazar ve 12
+dile çevirir (`content/blog/WRITING.md`, `kind: news`). Kaynaklar yazının altında listelenir; resim yalnızca
+Wikimedia Commons'tan, lisansı denetlenerek alınır (`scripts/blog_image.py`). Blog ana sayfası haberleri en
+üstte ayrı bir grupta gösterir.
+Yetişkin ürünleri ingest sırasında ve motor yüklenirken süzülür; tek tek ürünleri siteden çıkarmak için
+`content/blocked.json` (ürün id listesi) kullanılır.
+
 ## Gerçek ürünleri bağlama
 
 1. `.env.example` → `.env`; affiliate kimliklerini doldur. `.env` uygulama ve
