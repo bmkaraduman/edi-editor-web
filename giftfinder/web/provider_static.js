@@ -56,6 +56,26 @@
     });
     return out.concat(deferred);
   }
+  /* neighbours differ (mirrors spread() in app/ml/search.py): the next card is the best-ranked of the
+     next SPREAD rows whose category is not among the last two shown and whose shop and title stem
+     differ from the last one; failing that another category than the last; failing that the best-ranked */
+  const SPREAD = 24;
+  const kind = (it) => [(it.lab && it.lab.category && it.lab.category[0]) || "-" + it.id, it.mid, norm(it.t).split(" ").slice(0, 2).join(" ")];
+  function spread(rows) {
+    const pool = rows.slice(), out = [], last = [];
+    while (pool.length) {
+      const ahead = pool.slice(0, SPREAD).map((r) => kind(r.it)), cats = last.slice(-2).map((k) => k[0]), prev = last[last.length - 1];
+      const block = last.slice(last.length - (last.length % BLOCK)), n = {};       // the shop cap of a block still holds
+      block.forEach((k) => { n[k[1]] = (n[k[1]] || 0) + 1; });
+      let ok = ahead.map((k, i) => i).filter((i) => (n[ahead[i][1]] || 0) < MERCHANT_CAP);
+      if (!ok.length) ok = ahead.map((k, i) => i);
+      let j = ok.find((i) => !cats.includes(ahead[i][0]) && (!prev || (ahead[i][1] !== prev[1] && ahead[i][2] !== prev[2])));
+      if (j === undefined) j = prev ? ok.find((i) => ahead[i][0] !== prev[0]) : ok[0];
+      if (j === undefined) j = ok[0];
+      last.push(ahead[j]); out.push(pool.splice(j, 1)[0]);
+    }
+    return out;
+  }
   function rank(p, docs) {
     if (!index || index.cc !== p.country) buildIndex(p.country, docs);
     const lang = DATA.countries[p.country].lang;
@@ -63,22 +83,27 @@
     const typed = norm(p.q || "");
     const qv = chosen.length || typed ? queryVec(`${typed} ${typed} ${chosen.length ? expand(chosen, lang) : ""}`) : null;
     const facets = [["age", p.age], ["occasion", p.occasion], ["personality", p.personality]];
-    const out = [];
+    const out = []; const cats = p.category || [];
     index.docs.forEach((it, i) => {
       if (p.price_min != null && it.p < p.price_min) return; if (p.price_max != null && it.p > p.price_max) return;
-      if (!typed && it.g < GIFT_FLOOR) return;
-      const g = (l) => it.s[l] || 0; let s = 0; const why = []; const parts = [];
+      const g = (l) => it.s[l] || 0;
+      /* category is a hard filter; picking one also lifts the gift floor (a 3-seater sofa under Furniture) */
+      if (cats.length && !cats.some((c) => g(c) >= 0.5)) return;
+      if (!typed && !cats.length && it.g < GIFT_FLOOR) return; let s = 0; const why = []; const parts = [];
       if (qv) s += cos(qv, index.vecs[i]) * (typed ? 2 : 1);
       if (p.gender === "female" || p.gender === "male") { const o = p.gender === "female" ? "male" : "female"; const v = Math.max(g(p.gender), 0.7 * g("unisex")); s += W.gender * (v - 0.8 * g(o)); parts.push(v); if (g(p.gender) >= 0.5) why.push(p.gender); }
       facets.forEach(([f, ls]) => { if (!ls.length) return; let best = 0; ls.forEach((l) => { best = Math.max(best, g(l)); if (g(l) >= 0.5) why.push(l); }); s += W[f] * best; parts.push(best); });
-      if (!chosen.length && !typed) s = (((i + 1) * 2654435761) % 1000) / 1000 * (it.g >= HOME_FLOOR ? it.g : 0); else s *= 0.3 + 0.7 * it.g;
+      if (cats.length) why.unshift(cats.reduce((a, c) => (g(c) > g(a) ? c : a), cats[0]));
+      if (cats.length && !chosen.length && !typed) s = Math.max(...cats.map(g)) * (0.3 + 0.7 * it.g) + 0.15 * ((((i + 1) * 2654435761) % 1000) / 1000);
+      else if (!chosen.length && !typed) s = (((i + 1) * 2654435761) % 1000) / 1000 * (it.g >= HOME_FLOOR ? it.g : 0); else s *= 0.3 + 0.7 * it.g;
       const match = parts.length ? Math.round(100 * parts.reduce((a, b) => a + b, 0) / parts.length) : null;
       out.push({ it, s, why: [...new Set(why)].slice(0, 4), match });
     });
     if (p.sort === "price_asc") out.sort((a, b) => a.it.p - b.it.p || b.s - a.s);
     else if (p.sort === "price_desc") out.sort((a, b) => b.it.p - a.it.p || b.s - a.s);
     else out.sort((a, b) => b.s - a.s);
-    return pick(out, [], (p.offset || 0) + (p.limit || 36) + BLOCK);
+    const need = (p.offset || 0) + (p.limit || 36) + BLOCK, picked = pick(out, [], need);
+    return p.sort && p.sort !== "relevance" ? picked : spread(picked.slice(0, need)).concat(picked.slice(need));
   }
   const lab = (l, lang) => (DATA.labels[l] || {})[lang] || l;
   const render = (it, lang, why = [], match = null) => ({ id: it.id, title: it.t, description: it.d, price: it.p, price_text: it.pt, rrp_text: it.rt || null, merchant: it.m, brand: it.b || "", emoji: it.e, image: it.i || "", gallery: it.i ? 1 + (it.imgs || []).length : 0, why: why.map((w) => lab(w, lang)), match, link: it.u, detail: `/p/${it.id}` });
@@ -99,7 +124,7 @@
       await ready; const cc = await countryOf(id); if (!cc) return null;
       const docs = await items(cc); const it = docs.find((x) => x.id === id); if (!it) return null;
       const lang = DATA.countries[it.c].lang; const d = render(it, lang);
-      Object.assign(d, { country: it.c, lang, images: it.i ? [it.i, ...(it.imgs || [])] : [], category: it.cat || "", product_type: "", keywords: it.kw || [], details: it.det || {}, rules: it.r || [], source: it.src || "feed",
+      Object.assign(d, { own: it.od || "", why_gift: it.why || "", why_title: (DATA.why || {})[lang] || (DATA.why || {}).en || "", country: it.c, lang, images: it.i ? [it.i, ...(it.imgs || [])] : [], category: it.cat || "", product_type: "", keywords: it.kw || [], details: it.det || {}, rules: it.r || [], source: it.src || "feed",
         labels: Object.fromEntries(Object.entries(it.lab || {}).filter(([f, ls]) => ls.length && !(f === "gender" && ls[0] === "unisex")).map(([f, ls]) => [f, ls.map((l) => ({ id: l, label: lab(l, lang) }))])) });
       if (!index || index.cc !== it.c) buildIndex(it.c, docs);
       const qv = queryVec([it.t, (it.kw || []).join(" "), it.cat || ""].join(" "));

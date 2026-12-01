@@ -29,6 +29,7 @@ from sklearn.preprocessing import normalize as l2
 from ..config import COUNTRIES, GIFT_WORDS, MERCHANT_BY_ID, format_price
 from ..data.rules import GIFT_FLOOR
 from ..taxonomy import FACETS, UI_LABELS
+from .labeling import rule_category
 from .preprocess import doc_text, normalize, product_doc
 from .train import THRESHOLD, lexicon_features
 from .weak_labels import expand_query, lexicon_scores
@@ -90,6 +91,35 @@ BLOCK = 12
 NEAR_TITLE = 0.33
 NEAR_FULL = 0.9
 HIDDEN_FILE = os.path.join(DATA, "hidden.jsonl")
+BLOCKED_FILE = os.path.join(os.path.dirname(DATA), "..", "content", "blocked.json")     # ids, kept in the repository
+
+
+SPREAD_WINDOW = 24    # how far down the ranking the next card may be fetched from to avoid a look-alike neighbour
+
+
+def spread(rows, kind, window=SPREAD_WINDOW):
+    """Reorder a ranking so that neighbours differ: no card next to one of the same category,
+    shop or product line when a different one is within reach.
+
+    kind(row) -> (category, shop, title stem). The next card is the best-ranked of the next
+    `window` rows whose category is not among the last two shown and whose shop and stem
+    differ from the last one; failing that one with another category than the last; failing
+    that the best-ranked. A shop that already has MERCHANT_CAP cards in the current block of
+    BLOCK results waits for the next block. Nothing is dropped and nothing moves up more than `window` places."""
+    pool, out, last = list(rows), [], []
+    while pool:
+        ahead = [kind(r) for r in pool[:window]]
+        cats = [c for c, _, _ in last[-2:]]
+        shop, stem = (last[-1][1], last[-1][2]) if last else (None, None)
+        block = last[len(last) - len(last) % BLOCK:]                    # the shop cap of a block of results still holds
+        full = {s for s in {k[1] for k in block} if sum(k[1] == s for k in block) >= MERCHANT_CAP}
+        ok = [i for i, k in enumerate(ahead) if k[1] not in full] or list(range(len(ahead)))
+        j = next((i for i in ok if ahead[i][0] not in cats and ahead[i][1] != shop and ahead[i][2] != stem), None)
+        if j is None:
+            j = next((i for i in ok if last and ahead[i][0] != last[-1][0]), ok[0])
+        last.append(ahead[j])
+        out.append(pool.pop(j))
+    return out
 
 
 class GiftSearch:
@@ -115,12 +145,18 @@ class GiftSearch:
         self.X = l2(Xraw)          # unit vectors for cosine retrieval
         self.label_cols = {}
         self.S = {}
-        for facet, head in self.heads.items():
-            classes = head["classes"]
-            P = head["clf"].predict_proba(Xraw)
+        heads = dict(self.heads)
+        heads.setdefault("category", None)     # a model trained before the facet: rules and stored labels only
+        for facet, head in heads.items():
+            classes = head["classes"] if head else FACETS[facet]
+            P = head["clf"].predict_proba(Xraw) if head else np.zeros((len(self.products), len(classes)))
             # stored labels override the classifier where they exist
             for i, p in enumerate(self.products):
                 given = p.get("labels", {}).get(facet)
+                if facet == "category" and not given and p.get("source", "feed") not in LABEL_TRUST:
+                    # rows ingested before the category facet: the rules still know
+                    cat = rule_category(p)
+                    given = [cat] if cat else None
                 if given:
                     trust = LABEL_TRUST.get(p.get("source", "feed"), RULE_LABEL_TRUST if p.get("rules") else FEED_LABEL_TRUST)
                     row = np.zeros(len(classes))
@@ -151,6 +187,14 @@ class GiftSearch:
         for pid in self.hidden:
             if pid in self.pos:
                 self.visible[self.pos[pid]] = False
+        # products taken off the site by hand or by the product text writers (adult-only, medical), and whatever
+        # the ingest's adult filter would drop today: gone at once, without waiting for the next ingest
+        from ..sources.awin import ADULT_SHOP, adult_row
+        self.blocked = set(json.load(open(BLOCKED_FILE, encoding="utf-8"))) if os.path.exists(BLOCKED_FILE) else set()
+        for i, p in enumerate(self.products):
+            if p["id"] in self.blocked or ADULT_SHOP.search(p.get("merchant_name") or "") or \
+                    adult_row(p["title"], p.get("description") or "", f"{p.get('category') or ''} > {p.get('category_path') or ''}"):
+                self.visible[i] = False
 
     def hide(self, product_id):
         """Hide a product whose picture failed to load in a visitor's browser (persisted)."""
@@ -186,13 +230,15 @@ class GiftSearch:
             classes = head["classes"]
             if facet == "gender":
                 out[facet] = [classes[int(P.argmax())]]
+            elif facet == "category":
+                out[facet] = [classes[int(P.argmax())]] if P.max() >= 0.5 else []
             else:
                 picked = [classes[j] for j in np.argsort(-P) if P[j] >= threshold][:3]
                 out[facet] = picked
         return out
 
     def _rank(self, country, q="", gender=None, age=(), occasion=(), personality=(),
-              price_min=None, price_max=None, exclude_key=None, allow_hidden=False):
+              price_min=None, price_max=None, exclude_key=None, allow_hidden=False, category=()):
         """Return (idx, score, why, match) over the visible products of a country."""
         lang = COUNTRIES[country]["lang"]
         mask = (self.country == country) & self.visible
@@ -202,8 +248,17 @@ class GiftSearch:
             mask &= self.price <= price_max
         text_query = normalize(q)
         selected = ([gender] if gender and gender != "unisex" else []) + list(age) + list(occasion) + list(personality)
-        if not text_query and not allow_hidden:
-            mask &= self.gifty >= GIFT_FLOOR      # office stock only surfaces through a typed search
+        # Category (advanced search) is a hard filter: "only furniture", "only perfume".
+        category = [c for c in category if c in self.label_cols.get("category", {})]
+        in_cat = None
+        if category:
+            in_cat = np.zeros(len(self.products), dtype=bool)
+            for c in category:
+                in_cat |= self.S["category"][:, self.label_cols["category"][c]] >= 0.5
+            mask &= in_cat
+        if not text_query and not allow_hidden and not category:
+            mask &= self.gifty >= GIFT_FLOOR      # office stock only surfaces through a typed search;
+                                                  # picking a category is asking for it (a 3-seater sofa under Furniture)
         idx = np.where(mask)[0]
         if len(idx) == 0:
             return idx, np.zeros(0), [], None
@@ -264,7 +319,17 @@ class GiftSearch:
         facet_boost("personality", list(personality), WEIGHTS["personality"], hinted.get("personality"))
 
         # 3) giftability --------------------------------------------------
-        if not selected and not text_query:
+        if category:
+            cols = self.label_cols["category"]
+            per_cat = np.array([self.S["category"][idx, cols[c]] for c in category])
+            cat_s = per_cat.max(axis=0)
+            for k, j in enumerate(per_cat.argmax(axis=0)):
+                why[k].insert(0, category[int(j)])
+        if category and not selected and not text_query:
+            # only a category picked: the whole category, most gift-like first
+            rng = np.random.default_rng(7)
+            score = cat_s * (0.3 + 0.7 * self.gifty[idx]) + 0.15 * rng.random(len(idx))
+        elif not selected and not text_query:
             # Nothing selected and nothing typed: a varied mix of clearly gift-like items.
             rng = np.random.default_rng(7)
             score = rng.random(len(idx)) * np.where(self.gifty[idx] >= 0.5, self.gifty[idx], 0.0)
@@ -281,6 +346,11 @@ class GiftSearch:
         if (self.T[gi].dot(self.T[same_shop].T).toarray() >= NEAR_TITLE).any():
             return True
         return (self.X[gi].dot(self.X[same_shop].T).toarray() >= NEAR_FULL).any()
+
+    def _kind(self, gi):
+        p = self.products[gi]
+        cats = (p.get("labels") or {}).get("category") or []
+        return (cats[0] if cats else f"-{gi}", p["merchant_id"], " ".join(normalize(p["title"]).split()[:2]))
 
     def _pick(self, idx, order, exclude_keys=(), need=None):
         """Order -> positions: never two listings of the same product or family, and
@@ -310,7 +380,7 @@ class GiftSearch:
         return picked + deferred
 
     def search(self, country, q="", gender=None, age=None, occasion=None, personality=None,
-               price_min=None, price_max=None, limit=24, offset=0, sort="relevance"):
+               price_min=None, price_max=None, limit=24, offset=0, sort="relevance", category=None):
         country = country.upper()
         if country not in COUNTRIES:
             raise ValueError("unknown country")
@@ -318,7 +388,8 @@ class GiftSearch:
         age = [a for a in (age or []) if a]
         occasion = [o for o in (occasion or []) if o]
         personality = [p for p in (personality or []) if p]
-        idx, score, why, match = self._rank(country, q, gender, age, occasion, personality, price_min, price_max)
+        category = [c for c in (category or []) if c]
+        idx, score, why, match = self._rank(country, q, gender, age, occasion, personality, price_min, price_max, category=category)
         demo = country not in self.real_countries
         if len(idx) == 0:
             return {"total": 0, "demo": demo, "results": []}
@@ -329,6 +400,9 @@ class GiftSearch:
         else:
             order = np.argsort(-score)
         picked = self._pick(idx, order, need=offset + limit + BLOCK)
+        if sort == "relevance":       # a page of results mixes categories and shops instead of showing look-alikes side by side
+            head = offset + limit + BLOCK
+            picked = spread(picked[:head], lambda k: self._kind(idx[k])) + picked[head:]
         total = len(picked)
         picked = picked[offset:offset + limit]
         results = [self._render(self.products[idx[k]], float(score[k]), why[k], lang,
