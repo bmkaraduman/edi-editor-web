@@ -178,6 +178,11 @@ Haftada bir kez katalog baştan kurulur (`scripts/weekly.sh`):
 3. **Eğitim, temizlik, derleme, kontrol:** katalogdan çıkan ürünlerin metinleri silinir
    (`product_texts.py prune`), `dist/` kurulur ve `check_dist.py` ile denetlenir.
 
+Görev ingest'ten önce, henüz katılmadığımız Awin programlarına da başvurur
+(`python3 scripts/awin_join_targets.py`: feed'i olan, sitenin ülkelerindeki, yetişkin ya da
+hediye dışı olmayan mağazalar; haftada en çok 40). Başvuru Chrome'daki açık Awin oturumuyla
+yapılır; oturum kapalıysa adım atlanır. Hemen onaylanan mağaza aynı hafta kataloğa girer.
+
 İşi her pazartesi masaüstü uygulamasındaki zamanlanmış Claude görevi başlatır
 ("giftdetect-weekly"): `weekly.sh` bittikten sonra yeni öne çıkan ürünlerin metinlerini
 yazar, yeniden derler, yayınlar ve `content/products/` değişikliklerini commit eder.

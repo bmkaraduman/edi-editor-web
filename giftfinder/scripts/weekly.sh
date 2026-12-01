@@ -17,6 +17,8 @@ set -e
 cd "$(dirname "$0")/.."
 PY=${PY:-.venv/bin/python}
 export INGEST_LIMITS="${INGEST_LIMITS:-US=40 GB=60 DE=200 NL=250 FR=400 IT=300}"
+rm -f "${TMPDIR:-/tmp}/giftdetect-awin-feedlist.csv"      # today's feed list, not a cached one
+$PY -c "import os, tempfile; p = os.path.join(tempfile.gettempdir(), 'giftdetect-awin-feedlist.csv'); os.path.exists(p) and os.remove(p)"
 $PY scripts/awin_feeds.py
 $PY scripts/ci_ingest.py
 $PY -m app.ml.train
