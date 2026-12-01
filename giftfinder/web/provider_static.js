@@ -56,6 +56,22 @@
     });
     return out.concat(deferred);
   }
+  /* neighbours differ (mirrors spread() in app/ml/search.py): the next card is the best-ranked of the
+     next SPREAD rows whose category is not among the last two shown and whose shop and title stem
+     differ from the last one; failing that another category than the last; failing that the best-ranked */
+  const SPREAD = 24;
+  const kind = (it) => [(it.lab && it.lab.category && it.lab.category[0]) || "-" + it.id, it.mid, norm(it.t).split(" ").slice(0, 2).join(" ")];
+  function spread(rows) {
+    const pool = rows.slice(), out = [], last = [];
+    while (pool.length) {
+      const ahead = pool.slice(0, SPREAD).map((r) => kind(r.it)), cats = last.slice(-2).map((k) => k[0]), prev = last[last.length - 1];
+      let j = ahead.findIndex((k) => !cats.includes(k[0]) && (!prev || (k[1] !== prev[1] && k[2] !== prev[2])));
+      if (j < 0) j = prev ? ahead.findIndex((k) => k[0] !== prev[0]) : 0;
+      if (j < 0) j = 0;
+      last.push(ahead[j]); out.push(pool.splice(j, 1)[0]);
+    }
+    return out;
+  }
   function rank(p, docs) {
     if (!index || index.cc !== p.country) buildIndex(p.country, docs);
     const lang = DATA.countries[p.country].lang;
@@ -82,7 +98,8 @@
     if (p.sort === "price_asc") out.sort((a, b) => a.it.p - b.it.p || b.s - a.s);
     else if (p.sort === "price_desc") out.sort((a, b) => b.it.p - a.it.p || b.s - a.s);
     else out.sort((a, b) => b.s - a.s);
-    return pick(out, [], (p.offset || 0) + (p.limit || 36) + BLOCK);
+    const need = (p.offset || 0) + (p.limit || 36) + BLOCK, picked = pick(out, [], need);
+    return p.sort && p.sort !== "relevance" ? picked : spread(picked.slice(0, need)).concat(picked.slice(need));
   }
   const lab = (l, lang) => (DATA.labels[l] || {})[lang] || l;
   const render = (it, lang, why = [], match = null) => ({ id: it.id, title: it.t, description: it.d, price: it.p, price_text: it.pt, rrp_text: it.rt || null, merchant: it.m, brand: it.b || "", emoji: it.e, image: it.i || "", gallery: it.i ? 1 + (it.imgs || []).length : 0, why: why.map((w) => lab(w, lang)), match, link: it.u, detail: `/p/${it.id}` });

@@ -43,3 +43,15 @@ def test_only_products_with_texts_get_a_page(tmp_path):
     assert 'href="/gb/gifts/for-coffee-and-tea-lovers/"' in page and 'rel="nofollow sponsored noopener"' in page
     assert not (tmp_path / "p" / "def456").exists()
     assert (tmp_path / "sitemap-products.xml").read_text(encoding="utf-8").count("<url>") == 1
+
+
+def test_results_are_spread_so_neighbours_differ():
+    from app.ml.search import spread
+    rows = [("toys", "a", "bean bag")] * 3 + [("home", "b", "candle set"), ("toys", "a", "bean bag"), ("food", "c", "tea box"), ("home", "b", "candle jar")]
+    out = spread(list(enumerate(rows)), lambda r: r[1])
+    kinds = [k for _, k in out]
+    assert sorted(i for i, _ in out) == list(range(len(rows)))            # nothing dropped
+    assert out[0][0] == 0                                                 # the best match stays first
+    assert all(a[0] != b[0] for a, b in zip(kinds[:5], kinds[1:5]))       # no two of a category side by side while others are in reach
+    same = [("toys", "a", "x")] * 4
+    assert [i for i, _ in spread(list(enumerate(same)), lambda r: r[1])] == [0, 1, 2, 3]   # one category only: the ranking as it was

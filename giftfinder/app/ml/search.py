@@ -93,6 +93,30 @@ NEAR_FULL = 0.9
 HIDDEN_FILE = os.path.join(DATA, "hidden.jsonl")
 
 
+SPREAD_WINDOW = 24    # how far down the ranking the next card may be fetched from to avoid a look-alike neighbour
+
+
+def spread(rows, kind, window=SPREAD_WINDOW):
+    """Reorder a ranking so that neighbours differ: no card next to one of the same category,
+    shop or product line when a different one is within reach.
+
+    kind(row) -> (category, shop, title stem). The next card is the best-ranked of the next
+    `window` rows whose category is not among the last two shown and whose shop and stem
+    differ from the last one; failing that one with another category than the last; failing
+    that the best-ranked. Nothing is dropped and nothing moves up more than `window` places."""
+    pool, out, last = list(rows), [], []
+    while pool:
+        ahead = [kind(r) for r in pool[:window]]
+        cats = [c for c, _, _ in last[-2:]]
+        shop, stem = (last[-1][1], last[-1][2]) if last else (None, None)
+        j = next((i for i, (c, s, t) in enumerate(ahead) if c not in cats and s != shop and t != stem), None)
+        if j is None:
+            j = next((i for i, (c, s, t) in enumerate(ahead) if last and c != last[-1][0]), 0)
+        last.append(ahead[j])
+        out.append(pool.pop(j))
+    return out
+
+
 class GiftSearch:
     def __init__(self, catalog_path=None, model_path=None):
         catalog_path = catalog_path or os.path.join(DATA, "catalog.json")
@@ -310,6 +334,11 @@ class GiftSearch:
             return True
         return (self.X[gi].dot(self.X[same_shop].T).toarray() >= NEAR_FULL).any()
 
+    def _kind(self, gi):
+        p = self.products[gi]
+        cats = (p.get("labels") or {}).get("category") or []
+        return (cats[0] if cats else f"-{gi}", p["merchant_id"], " ".join(normalize(p["title"]).split()[:2]))
+
     def _pick(self, idx, order, exclude_keys=(), need=None):
         """Order -> positions: never two listings of the same product or family, and
         no shop may fill more than MERCHANT_CAP slots of any 12-result block (its
@@ -358,6 +387,9 @@ class GiftSearch:
         else:
             order = np.argsort(-score)
         picked = self._pick(idx, order, need=offset + limit + BLOCK)
+        if sort == "relevance":       # a page of results mixes categories and shops instead of showing look-alikes side by side
+            head = offset + limit + BLOCK
+            picked = spread(picked[:head], lambda k: self._kind(idx[k])) + picked[head:]
         total = len(picked)
         picked = picked[offset:offset + limit]
         results = [self._render(self.products[idx[k]], float(score[k]), why[k], lang,
