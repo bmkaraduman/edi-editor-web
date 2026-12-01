@@ -126,7 +126,10 @@ def texts_for(cc, lang, texts):
 
 
 def country_name(cc, lang, countries):
-    return EN_COUNTRY.get(cc, countries[cc]["name"]) if lang == "en" else countries[cc]["name"]
+    """The country as the texts use it: after "in" ("in the United Kingdom", "in der Schweiz")."""
+    if lang == "en":
+        return EN_COUNTRY.get(cc, countries[cc]["name"])
+    return {("de", "CH"): "der Schweiz"}.get((lang, cc), countries[cc]["name"])
 
 
 def fill(s, **kw):
@@ -178,7 +181,9 @@ def sitemap_links(alts, default=None):
 
 # ---------------------------------------------------------------- build
 def build(dest, render, engine, links, shown, countries, format_price):
-    """Write the home pages, the list pages and sitemap-pages.xml; returns the sitemap's name.
+    """Write the home pages, the list pages and sitemap-pages.xml. Returns
+    {"sitemap": its name, "appears": {product id: [(list url, heading)]}, "queue": [{"id", "lists"}]}:
+    the products the lists show, most visible first (the order our own texts are written in).
 
     render(lang, head, blog_html, cfg, slots) -> page;  links: {product id: shop link};
     shown: the countries with products;  countries: app.config.COUNTRIES."""
@@ -324,6 +329,13 @@ def build(dest, render, engine, links, shown, countries, format_price):
         for loc, alts, default in urls:
             f.write(f"<url><loc>{loc}</loc>{sitemap_links(alts, default)}</url>\n")
         f.write("</urlset>\n")
+    appears, rank = {}, {}
+    for key, p in pages.items():
+        for i, r in enumerate(p["results"]):
+            if key[2] is None:
+                appears.setdefault(r["id"], []).append((p["url"], h1_of(*key)))
+            rank[r["id"]] = min(rank.get(r["id"], 99), i)
+    queue = [{"id": pid, "lists": [h for _, h in appears.get(pid, [])]} for pid in sorted(rank, key=lambda x: (rank[x], -len(appears.get(x, []))))]
     per = {cc: sum(1 for k in pages if k[0] == cc) for cc in shown}
     print(f"lists: {len(pages)} pages in {len(shown)} countries ({', '.join(f'{cc} {n}' for cc, n in per.items())})")
-    return "sitemap-pages.xml"
+    return {"sitemap": "sitemap-pages.xml", "appears": appears, "queue": queue}

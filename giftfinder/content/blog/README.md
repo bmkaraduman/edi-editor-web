@@ -37,7 +37,12 @@ Text with **bold**, *italic* and [links](blog:gifts-for-dad).
   `description` (140-160 characters), `date` (YYYY-MM-DD), `search` (the facets of the big
   search button under the article).
 * Body: `##` / `###` headings, paragraphs, `-` and `1.` lists, `**bold**`, `*italic*`,
-  `[text](url)` links. No HTML, no images.
+  `[text](url)` links. No HTML.
+* Optional front matter: `sources` (the URLs an article was researched from, for our records,
+  not shown) and `image_alt` (the description of the article's picture in its language).
+  A picture is `content/blog/img/<id>.jpg` with its author, license and source page in
+  `content/blog/img/credits.json`; only freely licensed pictures (Wikimedia Commons: public
+  domain, CC0, CC BY, CC BY-SA), always shown with the credit.
 * `[[search key=value ... | Button text]]` on a line of its own is a button that opens the
   gift search with those filters. Keys: `gender` (female, male), `age` (baby, child, teen,
   young_adult, adult, senior), `occasion`, `personality` (up to 3, comma-separated),

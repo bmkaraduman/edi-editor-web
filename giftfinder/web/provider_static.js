@@ -103,7 +103,7 @@
       await ready; const cc = await countryOf(id); if (!cc) return null;
       const docs = await items(cc); const it = docs.find((x) => x.id === id); if (!it) return null;
       const lang = DATA.countries[it.c].lang; const d = render(it, lang);
-      Object.assign(d, { country: it.c, lang, images: it.i ? [it.i, ...(it.imgs || [])] : [], category: it.cat || "", product_type: "", keywords: it.kw || [], details: it.det || {}, rules: it.r || [], source: it.src || "feed",
+      Object.assign(d, { own: it.od || "", why_gift: it.why || "", why_title: (DATA.why || {})[lang] || (DATA.why || {}).en || "", country: it.c, lang, images: it.i ? [it.i, ...(it.imgs || [])] : [], category: it.cat || "", product_type: "", keywords: it.kw || [], details: it.det || {}, rules: it.r || [], source: it.src || "feed",
         labels: Object.fromEntries(Object.entries(it.lab || {}).filter(([f, ls]) => ls.length && !(f === "gender" && ls[0] === "unisex")).map(([f, ls]) => [f, ls.map((l) => ({ id: l, label: lab(l, lang) }))])) });
       if (!index || index.cc !== it.c) buildIndex(it.c, docs);
       const qv = queryVec([it.t, (it.kw || []).join(" "), it.cat || ""].join(" "));

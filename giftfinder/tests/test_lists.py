@@ -60,8 +60,9 @@ class FakeEngine:
 def test_build_writes_home_and_list_pages(tmp_path):
     render = lambda lang, head, html="", cfg=None, slots=None: (
         f'<html lang="{lang}"><head>{head}</head><body>{(slots or {}).get("before_results", "")}{(slots or {}).get("results", "")}{html}<!--{cfg}--></body></html>')
-    name = list_pages.build(str(tmp_path), render, FakeEngine(), {"GB0": "https://shop.example/0"}, ["GB", "DE", "FR"], COUNTRIES, format_price)
-    assert name == "sitemap-pages.xml"
+    built = list_pages.build(str(tmp_path), render, FakeEngine(), {"GB0": "https://shop.example/0"}, ["GB", "DE", "FR"], COUNTRIES, format_price)
+    assert built["sitemap"] == "sitemap-pages.xml"
+    assert built["queue"][0]["id"] in ("GB0", "DE0") and ("/gb/gifts/for-dad/", "Gifts for dad") in built["appears"]["GB0"]
     page = (tmp_path / "gb" / "gifts" / "for-dad" / "index.html").read_text(encoding="utf-8")
     assert "<h1>" in page and "Gifts for dad" in page and page.count('<article class="card">') == 20
     assert 'href="https://shop.example/0"' in page and 'rel="nofollow sponsored noopener"' in page

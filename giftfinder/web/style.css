@@ -289,3 +289,10 @@ body.blog-mode .examples { display: none }
 .hub h3 { font: 700 1rem/1.3 var(--display); margin: 18px 0 8px; color: var(--muted) }
 .list-guide { margin: 24px 0 0 }
 .list-guide a { color: var(--berry); font-weight: 700 }
+.post-img { margin: 0 0 22px }
+.post-img img { width: 100%; height: auto; max-height: 460px; object-fit: cover; border-radius: 16px; display: block }
+.post-img figcaption { font-size: .76rem; color: var(--muted); margin-top: 6px; text-align: right }
+.post-img figcaption a { color: var(--muted); font-weight: 500 }
+.whygift { background: var(--berry-soft); border-radius: 16px; padding: 14px 16px; margin: 16px 0 }
+.whygift h3 { font: 700 1rem/1.3 var(--display); margin: 0 0 6px }
+.whygift p { margin: 0; line-height: 1.6 }

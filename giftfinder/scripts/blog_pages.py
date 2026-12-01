@@ -13,6 +13,7 @@ import html
 import json
 import os
 import re
+import shutil
 from datetime import date
 
 SITE = "https://giftdetect.com"
@@ -28,7 +29,27 @@ EMOJI = {"christmas-gift-ideas": "🎄", "secret-santa-gifts": "🎅", "gifts-fo
          "valentines-day-gifts": "❤️", "birthday-gifts-for-her": "🎂", "birthday-gifts-for-him": "🎉", "gifts-for-teenagers": "🎧",
          "gifts-for-grandparents": "👵", "new-baby-gifts": "🍼", "housewarming-gifts": "🏡", "anniversary-gifts": "💑",
          "graduation-gifts": "🎓", "retirement-gifts": "🏖️", "gifts-for-gamers": "🎮", "coffee-and-tea-gifts": "☕",
-         "gifts-for-travelers": "✈️", "gifts-for-gardeners": "🌱", "gifts-for-pet-lovers": "🐾", "how-to-choose-a-gift": "🎁"}
+         "gifts-for-travelers": "✈️", "gifts-for-gardeners": "🌱", "gifts-for-pet-lovers": "🐾", "how-to-choose-a-gift": "🎁",
+         # series 2: gifts and gift customs around the world
+         "gift-giving-in-japan": "🎎", "gift-giving-in-china": "🧧", "gift-giving-in-korea": "🎏", "gift-giving-in-india": "🪔",
+         "german-gift-traditions": "🥨", "dutch-gift-traditions": "🌷", "nordic-gift-traditions": "📚",
+         "italian-and-spanish-gift-traditions": "🧹", "gift-giving-in-turkey-and-the-middle-east": "🧿",
+         "latin-american-gift-traditions": "🪅", "gift-taboos-around-the-world": "🚫", "lucky-gifts-around-the-world": "🍀",
+         "wedding-gift-traditions-around-the-world": "💒", "new-baby-traditions-around-the-world": "🍼",
+         "housewarming-traditions-around-the-world": "🍞", "new-year-gifts-around-the-world": "🎆", "gift-wrapping-traditions": "🎀",
+         "why-we-give-gifts": "🤝", "strangest-gifts-in-history": "🗽", "gift-exchange-games": "🎲",
+         "handmade-gifts-from-around-the-world": "🪆", "food-gifts-around-the-world": "🍊", "tea-and-coffee-gift-traditions": "🍵",
+         "valentines-day-around-the-world": "💘", "mothers-day-around-the-world": "🌸",
+         "christmas-gift-bringers-around-the-world": "🎅", "birthday-traditions-around-the-world": "🎂",
+         "coming-of-age-gifts-around-the-world": "🎓", "flowers-as-gifts-around-the-world": "💐",
+         "business-gift-etiquette-around-the-world": "💼"}
+IMG = os.path.join(CONTENT, "img")          # <id>.jpg plus credits.json: {id: {credit, license, source, width, height}}
+
+
+def pictures():
+    path = os.path.join(IMG, "credits.json")
+    credits = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else {}
+    return {i: c for i, c in credits.items() if os.path.exists(os.path.join(IMG, f"{i}.jpg"))}
 T = {
     "en": {"blog": "Blog", "title": "Gift guides and gift ideas", "intro": "Practical gift guides for every occasion and every kind of person, each with a direct way into the gift search.", "read": "Read the guide →", "min": "{n} min read", "related": "More gift guides", "cta": "Find matching gifts →", "home": "Gift search", "lead": "Find a gift right away"},
     "de": {"blog": "Blog", "title": "Geschenkratgeber und Geschenkideen", "intro": "Praktische Geschenkratgeber für jeden Anlass und jeden Typ Mensch, jeweils mit direktem Weg in die Geschenksuche.", "read": "Ratgeber lesen →", "min": "{n} Min. Lesezeit", "related": "Weitere Geschenkratgeber", "cta": "Passende Geschenke finden →", "home": "Geschenksuche", "lead": "Gleich ein Geschenk finden"},
@@ -212,8 +233,9 @@ def card(a, lang):
             f'<h3>{esc(a["title"])}</h3><p>{esc(teaser(a["body"]))}</p><span class="pc-more">{esc(t["read"])}</span></a>')
 
 
-def article_page(a, lang, arts, by_id):
+def article_page(a, lang, arts, by_id, pics=None):
     t = T[lang]
+    pic = (pics or {}).get(a["id"])
     slugs = {x["id"]: x["slug"] for x in arts}
     body, faq = to_html(a["body"], lang, slugs)
     url = f"{SITE}/blog/{lang}/{a['slug']}/"
@@ -233,6 +255,13 @@ def article_page(a, lang, arts, by_id):
             {"@type": "ListItem", "position": 1, "name": "giftdetect.com", "item": f"{SITE}/"},
             {"@type": "ListItem", "position": 2, "name": t["blog"], "item": f"{SITE}/blog/{lang}/"},
             {"@type": "ListItem", "position": 3, "name": a["title"], "item": url}]}]
+    figure = ""
+    if pic:
+        src = f"/blog/img/{a['id']}.jpg"
+        ld[0]["image"] = SITE + src
+        credit = " · ".join(x for x in (pic.get("credit"), pic.get("license"), "Wikimedia Commons") if x)
+        figure = (f'<figure class="post-img"><img src="{src}" alt="{esc(a.get("image_alt") or a["title"])}" width="{pic.get("width", 1200)}" height="{pic.get("height", 800)}">'
+                  f'<figcaption><a href="{esc(pic.get("source", ""))}" rel="noopener nofollow" target="_blank">{esc(credit)}</a></figcaption></figure>')
     if len(faq) >= 2:
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q_, "acceptedAnswer": {"@type": "Answer", "text": ans}} for q_, ans in faq]})
@@ -241,12 +270,14 @@ def article_page(a, lang, arts, by_id):
 <article class="post">
 <p class="post-kicker"><span aria-hidden="true">{EMOJI.get(a['id'], '🎁')}</span> {esc(t['min'].format(n=minutes))} · <time datetime="{day}">{day}</time></p>
 <h1>{esc(a['title'])}</h1>
+{figure}
 {body}
 {main_cta}
 </article>
 <aside class="related"><h2>{esc(t['related'])}</h2><div class="post-grid">{''.join(card(x, lang) for x in related)}</div></aside>
 </div></div>"""
-    return head(lang, f"{a['title']} | giftdetect.com", a["description"], url, alt, "article", ld), page
+    og = f'\n<meta property="og:image" content="{SITE}/blog/img/{a["id"]}.jpg"><meta name="twitter:card" content="summary_large_image">' if pic else ""
+    return head(lang, f"{a['title']} | giftdetect.com", a["description"], url, alt, "article", ld) + og, page
 
 
 def index_page(lang, arts, langs):
@@ -287,15 +318,18 @@ def build(dest, render):
         for a in arts:
             by_id.setdefault(a["id"], {})[lang] = a
     root = os.path.join(dest, "blog")
-    if os.path.isdir(root):
-        import shutil
-        shutil.rmtree(root)
+    shutil.rmtree(root, ignore_errors=True)
 
     def write(rel, text):
         path = os.path.join(root, rel, "index.html")
         os.makedirs(os.path.dirname(path), exist_ok=True)
         open(path, "w", encoding="utf-8").write(text)
 
+    pics = pictures()
+    if pics:
+        os.makedirs(os.path.join(root, "img"), exist_ok=True)
+        for i in pics:
+            shutil.copyfile(os.path.join(IMG, f"{i}.jpg"), os.path.join(root, "img", f"{i}.jpg"))
     urls = []
     h, p = hub_page(langs)
     write("", render("en", h, p, {"lang": "en", "country": LANG_COUNTRY["en"], "hub": True}))
@@ -305,7 +339,7 @@ def build(dest, render):
         write(lang, render(lang, h, p, cfg))
         urls.append((f"{SITE}/blog/{lang}/", {l: f"{SITE}/blog/{l}/" for l in langs}))
         for a in arts:
-            h, p = article_page(a, lang, arts, by_id)
+            h, p = article_page(a, lang, arts, by_id, pics)
             write(os.path.join(lang, a["slug"]), render(lang, h, p, cfg))
             urls.append((f"{SITE}/blog/{lang}/{a['slug']}/", {l: f"{SITE}/blog/{l}/{x['slug']}/" for l, x in by_id[a["id"]].items()}))
     with open(os.path.join(dest, "sitemap-blog.xml"), "w", encoding="utf-8") as f:

@@ -17,3 +17,4 @@ dist/
 .dev.vars*
 !.dev.vars.example
 !.env.example
+app/data/product_queue.json

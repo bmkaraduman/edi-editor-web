@@ -30,8 +30,9 @@ const PAGE = 36;
 const BLOG = window.BLOG || null;
 const BLOG_LANGS = ["en", "de", "nl", "fr", "pl", "it", "es", "sv", "fi", "da", "pt", "ro"];
 const BLOG_WORD = { sv: "Blogg", fi: "Blogi" };
-const BASE = BLOG ? location.pathname : "/", TITLE0 = BLOG ? document.title : "giftdetect.com";   // where "back" returns to
-if (/^\/p\//.test(location.pathname)) { const m = document.createElement("meta"); m.name = "robots"; m.content = "noindex"; document.head.appendChild(m); }   // product pages stay out of the index
+const ON_PRODUCT = !!(BLOG && BLOG.product);             // a product page of its own (it has our own texts)
+const BASE = ON_PRODUCT ? BLOG.root : BLOG ? location.pathname : "/", TITLE0 = BLOG && !ON_PRODUCT ? document.title : "giftdetect.com";   // where "back" returns to
+if (/^\/p\//.test(location.pathname) && !ON_PRODUCT) { const m = document.createElement("meta"); m.name = "robots"; m.content = "noindex"; document.head.appendChild(m); }   // product pages stay out of the index
 let LIST_KEY = null;                                   // a list page's own filters; its heading shows only while they are set
 const selKey = () => JSON.stringify([state.sel.gender, state.sel.age, state.sel.occasion, state.sel.personality, state.sel.budget, state.sel.category]);
 function listHead() { const h = document.getElementById("list-head"); if (h) h.hidden = state.view === "product" || LIST_KEY !== selKey(); }
@@ -237,7 +238,8 @@ function renderProduct(d) {
       <div class="priceline"><span class="price">${esc(d.price_text)}</span>${was}</div>
       <a class="cta" href="${esc(d.link)}" target="_blank" rel="nofollow sponsored noopener">${esc(t("shop", { shop: d.merchant }))}</a>
       ${labels ? `<div class="fits"><h3>${esc(t("fits"))}</h3>${labels}</div>` : ""}
-      <p class="longdesc">${esc(longDesc)}</p>
+      ${d.why_gift ? `<div class="whygift"><h3>${esc(d.why_title)}</h3><p>${esc(d.why_gift)}</p></div>` : ""}
+      <p class="longdesc">${esc(d.own || longDesc)}</p>
       ${kws}
       ${meta || details ? `<dl class="details"><h3>${esc(t("details"))}</h3>${meta}${details}</dl>` : ""}
     </div>`;

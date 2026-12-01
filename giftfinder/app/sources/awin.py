@@ -31,8 +31,10 @@ import csv
 import gzip
 import html
 import io
+import itertools
 import os
 import random
+import re
 
 import requests
 
@@ -40,6 +42,7 @@ from ..config import COUNTRIES, GIFT_WORDS, MERCHANTS
 from ..data.rules import GIFT_FLOOR, KEEP_STEMS, kept_for_category, match_rules
 from ..ml.labeling import strong_text
 from ..ml.preprocess import normalize
+from . import awin_feeds
 from .base import Product, Source
 from .csv_feed import parse_price, pick
 from .images import is_placeholder
@@ -60,6 +63,8 @@ NOT_GIFT_CATEGORIES = {
     450: "Tables", 448: "Chairs", 449: "Sofas", 424: "Furniture", 452: "Storage", 469: "Furniture Accessories",
     459: "Garden Tools", 425: "Garden", 457: "Garden & Leisure", 458: "Sheds & Garden Furniture", 428: "DIY",
 }
+# shops whose whole range is adult products: nothing of theirs is listed (see the `adult` rule for single products)
+ADULT_SHOP = re.compile(r"\b(sex|sexual|sextoys?|erotic|erotik|erotiek|pleasure|intimat\w*|adult toys?)\b", re.I)
 # furniture is no classic present but has a category page of its own: rows in these Awin
 # categories pass when a `keep` rule in app/data/rules.py names them (sofa, armchair, wardrobe)
 FURNITURE_CATEGORIES = {450, 448, 449, 424}
@@ -132,13 +137,30 @@ class AwinSource(Source):
         self.feeds = {m["id"]: os.environ.get(f"AWIN_FEED_{m['id']}")
                       for m in MERCHANTS[country] if m["network"] == "awin"}
         self.feeds = {k: v for k, v in self.feeds.items() if v}
-        combined = os.environ.get(f"AWIN_FEED_ALL_{country}")
-        for i, url in enumerate((combined or "").split()):
+        # Awin's feed list knows which shops have approved us (awin_feeds.py); the fixed
+        # AWIN_FEED_ALL_<CC> list is the fallback when it cannot be read
+        found = awin_feeds.feeds_for(country) if country in COUNTRIES else []
+        combined = [url for _, _, url in found] or (os.environ.get(f"AWIN_FEED_ALL_{country}") or "").split()
+        if found:
+            print(f"  awin feed list: {len({a for a, _, _ in found})} active advertisers, {len(found)} feeds for {country}")
+        for i, url in enumerate(combined):
             self.feeds[f"*{i}"] = url
         self.by_mid = {m["mid"]: m["id"] for m in MERCHANTS[country] if m["network"] == "awin"}
 
     def available(self):
         return bool(self.feeds)
+
+    @staticmethod
+    def _rows(reader, max_rows):
+        """The feed's rows, at most max_rows; a download that breaks off keeps what it had."""
+        try:
+            for n, row in enumerate(reader):
+                if n >= max_rows:
+                    print(f"  awin feed cut at {max_rows} rows")
+                    return
+                yield row
+        except Exception as e:
+            print(f"  awin feed broke off: {type(e).__name__}")
 
     def fetch(self, queries, limit=50):
         """Yield up to `limit` products per advertiser from every configured feed."""
@@ -146,10 +168,22 @@ class AwinSource(Source):
         words = {w for q in queries for w in q.lower().split()}
         gift_words = GIFT_WORDS.get(cinfo["lang"], []) + GIFT_WORDS["en"]
         rng = random.Random(7)
+        max_rows = int(os.environ.get("AWIN_MAX_ROWS", "150000"))      # of one feed; some shops list a million posters
+        failed = 0
         for feed_merchant, url in self.feeds.items():
             # merchant -> (rows mentioning a gift word, other matching rows)
             pools = {}
-            for row in csv.DictReader(open_feed(url)):
+            try:
+                reader = csv.DictReader(open_feed(url))
+                rows = self._rows(reader, max_rows)
+                first = next(rows, None)
+            except Exception as e:                 # one shop's feed is down: the others still load
+                failed += 1
+                print(f"  awin feed {feed_merchant} failed: {type(e).__name__}")
+                if failed == len(self.feeds):
+                    raise
+                continue
+            for row in itertools.chain([first] if first else [], rows):
                 title = html.unescape(pick(row, "product_name", "title")).strip()
                 desc = html.unescape(pick(row, "description", "product_short_description"))
                 # main picture: the first real one; a stand-in ("noimage.gif") falls back to the gallery
@@ -158,6 +192,8 @@ class AwinSource(Source):
                 candidates += [u.strip() for u in pick(row, "additional_image_link").split(",")]
                 image = next((u for u in candidates if u and not is_placeholder(u)), "")
                 if not title or not image:          # rule: a product without a picture is never shown
+                    continue
+                if ADULT_SHOP.search(pick(row, "merchant_name", "advertiser_name")):
                     continue
                 cid = int(pick(row, "category_id")) if pick(row, "category_id").isdigit() else None
                 if cid in NOT_GIFT_CATEGORIES and cid not in FURNITURE_CATEGORIES:

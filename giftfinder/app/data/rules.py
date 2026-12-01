@@ -126,6 +126,14 @@ RULES = [
                       "mesa", "sapateira*"],
       personality=["homebody"], occasion=["housewarming"], gift=0.1),
     # fitted kitchens and wall panels are building work, not furniture someone gives
+    # adult products are no part of a gift site that also lists presents for children (the model
+    # read "toy" in a sex-toy shop's category and put its range under teenagers)
+    R("adult", ["vibrator*", "dildo*", "sex toy*", "sextoy*", "sexspielzeug*", "sexleksak*", "seksspeeltje*", "sexlegetoj*", "masturbat*",
+                "butt plug*", "anal plug*", "anal beads", "analplug*", "cock ring*", "cockring*", "penisring*", "penis ring*", "penis pump*",
+                "bondage*", "bdsm*", "g spot*", "g punkt*", "clitor*", "klitoris*", "strap on*", "sex doll*", "love doll*", "fleshlight*",
+                "erotic*", "erotik*", "erotisch*", "erotique*", "erotico*", "erotyczn*", "lubricant*", "gleitgel*", "glijmiddel*",
+                "nipple clamp*", "vibrating ring*", "intimate massager*", "intim massager*", "loverspremium*", "love egg*", "kegel ball*", "sexual wellness", "sex game*", "sexspiel*"],
+      gift=0.0, veto=True),
     R("kitchen_units", ["balcao*", "balcoes", "torre quente", "paneleiro*", "cozinha compacta", "cozinha modulada", "conjunto de cozinha", "area gourmet",
                         "painel ripado", "gabinete*", "kitchen cabinet*", "base cabinet*", "wall cabinet*", "kitchen base unit*", "kitchen wall unit*",
                         "kitchen unit*", "cabinet carcass*", "carcass*", "worktop*", "arbeitsplatte*", "einbaukuche*", "kuchenzeile*", "unterschrank*",

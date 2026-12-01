@@ -23,6 +23,7 @@ from app.config import ACTIVE_COUNTRIES, COUNTRIES, GA_MEASUREMENT_ID, MERCHANT_
 from app.i18n import web_script  # noqa: E402
 import blog_pages  # noqa: E402
 import list_pages  # noqa: E402
+import product_texts  # noqa: E402
 from app.ml.preprocess import normalize  # noqa: E402
 from app.ml.search import GiftSearch  # noqa: E402
 from app.occasions import upcoming  # noqa: E402
@@ -67,10 +68,14 @@ def page_renderer(dest=None):
         if slots.get("hero"):
             h1, sub = slots["hero"]
             b = b.replace('<h1 id="t-hero"></h1>', f'<h1 id="t-hero">{html.escape(h1)}</h1>', 1).replace('<p id="t-sub"></p>', f'<p id="t-sub">{html.escape(sub)}</p>', 1)
+        if slots.get("product"):                 # a product page: the product is in the HTML, the search is one click away
+            b = b.replace('<section class="product-page gutter" id="product-wrap" hidden>', '<section class="product-page gutter" id="product-wrap">', 1)
+            b = b.replace('<div class="product" id="product"></div>', f'<div class="product" id="product">{slots["product"]}</div>', 1)
+            b = b.replace('<div class="bar-wrap gutter" id="bar-wrap">', '<div class="bar-wrap gutter" id="bar-wrap" hidden>', 1)
         if blog_html:
             b = b.replace('<section class="product-page gutter" id="product-wrap" hidden>', blog_html + '\n<section class="product-page gutter" id="product-wrap" hidden>', 1)
         cfg = f"window.BLOG={json.dumps(blog_cfg)};" if blog_cfg else ""
-        mode = ' class="blog-mode"' if blog_cfg and not blog_cfg.get("home") else ""
+        mode = ' class="blog-mode product-mode"' if slots.get("product") else ' class="blog-mode"' if blog_cfg and not blog_cfg.get("home") else ""
         return f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 {head}
@@ -87,6 +92,7 @@ def main(dest):
     engine = GiftSearch()
     rows = [i for i, p in enumerate(engine.products) if engine.visible[i] and p["country"] in ACTIVE_COUNTRIES]
     items = []
+    texts = product_texts.load()
     for i in rows:
         p = engine.products[i]
         scores = {}
@@ -104,6 +110,9 @@ def main(dest):
             "u": affiliate_link(p["merchant_id"], product_url=p.get("url") or None, query=p["title"]),
             "s": scores, "lab": p.get("labels", {}), "src": p.get("source", "feed"),
         }
+        own = product_texts.current(texts, p["id"], p["title"])
+        if own:                                   # our own description and "why it makes a good gift"
+            item["od"], item["why"] = own["d"], own["w"]
         if p.get("concept_id"):
             item["cid"] = p["concept_id"]
         for key, field in (("i", "image"), ("imgs", "images"), ("b", "brand"), ("r", "rules"), ("det", "details")):
@@ -127,7 +136,7 @@ def main(dest):
         "countries": {cc: {k: c[k] for k in ("name", "lang", "currency", "flag", "locale")} for cc, c in COUNTRIES.items() if cc in shown},
         "real": sorted(engine.real_countries & set(shown)),
         "upcoming": {cc: dict(upcoming(cc), label=UI_LABELS[upcoming(cc)["occasion"]][COUNTRIES[cc]["lang"]]) for cc in shown},
-        "facets": FACETS, "titles": FACET_TITLES, "clashes": clashes(), "labels": UI_LABELS, "lexicon": lex,
+        "facets": FACETS, "titles": FACET_TITLES, "clashes": clashes(), "labels": UI_LABELS, "lexicon": lex, "why": product_texts.WHY,
         "counts": {cc: sum(it["c"] == cc for it in items) for cc in shown},
         "report": json.load(open(report_path)) if os.path.exists(report_path) else {},
     }
@@ -146,17 +155,24 @@ def main(dest):
     dump("where.json", {cc: "".join(it["id"] for it in items if it["c"] == cc) for cc in shown})
     render = page_renderer(dest)
     with open(os.path.join(dest, "_redirects"), "w") as f:
-        f.write("/p/*  /index.html  200\n")
-    # product pages repeat the shops' texts: usable, but not for the index; assets never change under their name
+        # a product with our own texts has a page of its own (p/<id>/index.html); every other
+        # /p/<id> has no file and gets index.html (Cloudflare Pages serves it for unknown paths),
+        # which opens the product in the browser and keeps itself out of the index (web/ui.js)
+        f.write("# /p/<id> without a page of its own falls back to /index.html\n")
     with open(os.path.join(dest, "_headers"), "w") as f:
-        f.write("/p/*\n  X-Robots-Tag: noindex\n/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n")
+        f.write("/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n")
     with open(os.path.join(dest, "robots.txt"), "w") as f:
         f.write("User-agent: *\nAllow: /\nSitemap: https://giftdetect.com/sitemap.xml\n")
     for name in os.listdir(dest):
         if name.startswith("sitemap-") and name.endswith(".xml"):
             os.remove(os.path.join(dest, name))
     # the home pages and gift lists (they also write index.html), then the blog; sitemap.xml indexes both
-    parts = [list_pages.build(dest, render, engine, {it["id"]: it["u"] for it in items}, shown, COUNTRIES, format_price)]
+    lists = list_pages.build(dest, render, engine, {it["id"]: it["u"] for it in items}, shown, COUNTRIES, format_price)
+    parts = [lists["sitemap"]]
+    json.dump(lists["queue"], open(product_texts.QUEUE, "w", encoding="utf-8"), ensure_ascii=False)     # for product_texts.py todo
+    products_map = product_texts.build_pages(dest, render, items, lists["appears"], COUNTRIES, UI_LABELS)
+    if products_map:
+        parts.append(products_map)
     blog_map = blog_pages.build(dest, lambda lang, head, html, cfg: render(lang, head, html, cfg))
     if blog_map:
         parts.append(blog_map)

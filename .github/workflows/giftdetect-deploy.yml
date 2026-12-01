@@ -1,25 +1,27 @@
-# Builds giftdetect.com from the affiliate feeds and publishes it to Cloudflare Pages,
-# so a release no longer depends on one computer.
+# Builds giftdetect.com from the affiliate feeds and publishes it to Cloudflare Pages.
 #
-#   every day      fresh feeds -> label -> train -> export -> deploy
-#   push to main   (giftfinder/** changed) rebuild with the catalog of the last run -> deploy
-#   by hand        Actions -> "giftdetect: build and deploy" -> Run workflow
+# The weekly refresh runs on the owner's Mac (giftfinder/scripts/weekly.sh, started by a
+# scheduled Claude task that also writes the product texts), because it needs the feed key and
+# the Cloudflare login that live there. This workflow is the same build without that computer;
+# it is started by hand until its secrets are set:
+#
+#   by hand   Actions -> "giftdetect: build and deploy" -> Run workflow
+#
+# To let GitHub run it every week instead, set the secrets and add under `on:`
+#   schedule:
+#     - cron: "17 3 * * 1"        # Mondays 03:17 UTC
+# (and stop the scheduled task on the Mac, so that only one of the two publishes).
 #
 # Repository secrets (Settings -> Secrets and variables -> Actions):
 #   GIFTDETECT_ENV         the whole giftfinder/.env file (AWIN_AFFILIATE_ID, AWIN_FEED_ALL_<CC> ...)
 #   CLOUDFLARE_API_TOKEN   token with "Cloudflare Pages: Edit"
 #   CLOUDFLARE_ACCOUNT_ID  the account id shown on the Cloudflare dashboard
 # Optional repository variables:
-#   INGEST_LIMITS   products per advertiser, per country: "US=60 GB=120 DE=270" (others: 500)
+#   INGEST_LIMITS   products per advertiser, per country: "US=40 GB=60 DE=200" (others: 500)
 #   MIN_PRODUCTS    refuse to deploy a catalog smaller than this (default 3000)
 name: "giftdetect: build and deploy"
 
 on:
-  schedule:
-    - cron: "17 3 * * *"          # 03:17 UTC, after the shops' nightly feed updates
-  push:
-    branches: [main]
-    paths: ["giftfinder/**", ".github/workflows/giftdetect-deploy.yml"]
   workflow_dispatch:
     inputs:
       ingest:
@@ -46,7 +48,7 @@ jobs:
       run:
         working-directory: giftfinder
     env:
-      INGEST_LIMITS: ${{ vars.INGEST_LIMITS || 'US=60 GB=120 DE=270' }}
+      INGEST_LIMITS: ${{ vars.INGEST_LIMITS || 'US=40 GB=60 DE=200 NL=250 FR=400 IT=300' }}
       MIN_PRODUCTS: ${{ vars.MIN_PRODUCTS || '3000' }}
     steps:
       - uses: actions/checkout@v4

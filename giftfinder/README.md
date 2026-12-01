@@ -162,10 +162,52 @@ düğmesi kategori kutucuklarını açar; seçilen kategori **kesin filtredir**
   ve vetolu ürünler (yedek parça, ofis mobilyası) katalogda yoktur. Genel "mobilya" kuralı
   (raf, "Möbel" kategorisi) kategoriyi etiketler ama ürünü tek başına kataloğa almaz.
 
+### Haftalık güncelleme
+
+Haftada bir kez katalog baştan kurulur (`scripts/weekly.sh`):
+
+1. **Hangi mağazalar açık:** Awin'in feed listesi okunur (`app/sources/awin_feeds.py`).
+   Üyeliği "active" olan her mağazanın feed'i, ana bölgesi olan ülkeye ve o ülkenin diline
+   göre seçilir. Yeni onaylanan mağaza o hafta kataloğa girer, ayrılan mağaza çıkar; bir
+   ülke ilk mağazası onaylanınca kendiliğinden açılır (`ACTIVE_COUNTRIES` içindeyse).
+   `.env` içindeki `AWIN_FEED_ALL_<CC>` listeleri artık yalnızca yedektir (liste okunamazsa)
+   ve feed anahtarının kaynağıdır. `python3 scripts/awin_feeds.py` durumu yazar.
+2. **Taze ingest:** her ülkenin feed ürünleri o günkü feed'lerden yeniden kurulur; mağazanın
+   artık satmadığı ürün silinir. Feed'i çöken ülke bir önceki haftanın ürünlerini korur.
+   Bir feed'den en çok `AWIN_MAX_ROWS` (150.000) satır okunur.
+3. **Eğitim, temizlik, derleme, kontrol:** katalogdan çıkan ürünlerin metinleri silinir
+   (`product_texts.py prune`), `dist/` kurulur ve `check_dist.py` ile denetlenir.
+
+İşi her pazartesi masaüstü uygulamasındaki zamanlanmış Claude görevi başlatır
+("giftdetect-weekly"): `weekly.sh` bittikten sonra yeni öne çıkan ürünlerin metinlerini
+yazar, yeniden derler, yayınlar ve `content/products/` değişikliklerini commit eder.
+Görev bu Mac'te çalışır; feed anahtarı ve Cloudflare oturumu burada olduğu için.
+`.github/workflows/giftdetect-deploy.yml` aynı derlemeyi GitHub'da yapar, ama secret'lar
+girilene kadar yalnızca elle başlatılır.
+
+### Ürün metinleri
+
+Mağazaların ürün açıklamaları aynı feed'i okuyan her sitede aynıdır. Listelerde en önde
+çıkan ürünler için iki metni kendimiz tutarız (`content/products/<CC>.json`, Claude
+yazar): kendi cümlelerimizle bir açıklama ve "neden iyi bir hediye". Metni olan ürünün
+kendi statik sayfası vardır (`/p/<id>/`, canonical kendisi, Product yapısal verisi,
+`sitemap-products.xml`); metni olmayan ürün mağazanın metniyle açılır ve dizine girmez.
+
+```bash
+python3 scripts/product_texts.py todo /tmp/texts --limit 600   # sıradaki ürünler: batch-<n>.json
+# ... her batch için out-<n>.json yazılır: {"<id>": {"d": "...", "w": "..."}} ...
+python3 scripts/product_texts.py merge /tmp/texts              # denetler ve kaydeder
+```
+
+Sıra `export_static.py` tarafından yazılır (`app/data/product_queue.json`): liste
+sayfalarında en üstte çıkan ürünler önce. Mağaza ürünün adını değiştirirse metin
+yeniden yazılır. `merge` çok kısa/uzun, bağlantı içeren ya da mağazanın cümlesini
+kopyalayan metni reddeder.
+
 ### Arama motorları için sayfalar
 
-Ürün sayfaları (`/p/<id>`) mağazaların kendi metinlerini tekrarlar; bu yüzden dizine
-alınmaz (`_headers` ile `X-Robots-Tag: noindex`, site haritasında yoklar). Bulunmasını
+Kendi metnimiz olmayan ürün sayfaları (`/p/<id>`) mağazaların metinlerini tekrarlar; bu
+yüzden dizine alınmaz (ana sayfanın HTML'i ile açılırlar, site haritasında yoklar). Bulunmasını
 istediğimiz sayfaları `scripts/list_pages.py` üretir:
 
 * `/<ülke>/` (ör. `/de/`, `/gb/`): ülkenin kendi dilinde ana sayfası; `/` ziyaretçinin

@@ -22,7 +22,7 @@ def filters(article):
 
 def test_every_language_has_the_english_guides_with_the_same_filters():
     en = {a["id"]: a for a in DATA["en"]}
-    assert len(en) == 20
+    assert len(en) == 50
     for lang, arts in DATA.items():
         assert lang in blog_pages.LANG_COUNTRY and lang in blog_pages.T
         assert {a["id"] for a in arts} == set(en), lang
@@ -60,11 +60,11 @@ def test_build_writes_pages_with_alternates(tmp_path):
     langs = list(DATA)
     for lang in langs:
         page = (tmp_path / "blog" / lang / "index.html").read_text(encoding="utf-8")
-        assert f'<html lang="{lang}">' in page and page.count("post-card") == 20
+        assert f'<html lang="{lang}">' in page and page.count("post-card") == len(DATA[lang])
         first = DATA[lang][0]
         art = (tmp_path / "blog" / lang / first["slug"] / "index.html").read_text(encoding="utf-8")
         assert f'<link rel="canonical" href="https://giftdetect.com/blog/{lang}/{first["slug"]}/">' in art
         assert art.count('rel="alternate" hreflang=') == len(langs) + 1          # every language + x-default
         assert '"@type": "BlogPosting"' in art and 'class="blog-cta"' in art
     sitemap = (tmp_path / "sitemap-blog.xml").read_text(encoding="utf-8")
-    assert sitemap.count("<url>") == len(langs) * 21
+    assert sitemap.count("<url>") == sum(len(a) + 1 for a in DATA.values())
