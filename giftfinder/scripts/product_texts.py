@@ -159,6 +159,9 @@ def prune():
 
 
 # ---------------------------------------------------------------- static product pages
+NEW = re.compile(r"\s*(new|neu|nieuw|ny|nouveau|neuf|nuovo|nuevo|novo|nowy|uusi|nou)\b", re.I)
+
+
 def build_pages(dest, render, items, appears, countries, labels):
     """dist/p/<id>/index.html for every product that has our texts (item["od"], item["why"]);
     appears: {product id: [(list url, list heading)]}. Returns the sitemap's name or None."""
@@ -177,21 +180,36 @@ def build_pages(dest, render, items, appears, countries, labels):
                    else f'<div class="gallery"><div class="main emoji">{icons.use("gift")}</div></div>')
         chips = "".join(f'<span class="chip {f}">{esc(labels.get(l, {}).get(lang, l))}</span>' for f, ls in (it.get("lab") or {}).items() for l in ls if l != "unisex")
         lists = "".join(f'<a class="chip-link" href="{u}">{esc(h)}</a>' for u, h in appears.get(it["id"], [])[:6])
+        deal, det = it.get("dl") or {}, it.get("det") or {}
+        voucher = (f'<div class="voucher">{icons.use("deal")}<span>{f"<b><code>{esc(deal["code"])}</code></b>" if deal.get("code") else ""}'
+                   f'<small>{esc(deal["text"])}</small></span></div>' if deal.get("text") else "")
         body = f"""{gallery}
 <div class="info">
 <div class="shopline"><span class="badge shop">{esc(it['m'])}</span>{f'<span class="brand">{esc(it["b"])}</span>' if it.get('b') else ''}</div>
 <h1>{esc(it['t'])}</h1>
-<div class="priceline"><span class="price">{esc(it['pt'])}</span></div>
+<div class="priceline"><span class="price">{esc(it['pt'])}</span>{f'<s class="was">{esc(it["rt"])}</s>' if it.get('rt') else ''}{f'<span class="off">−{deal["off"]}%</span>' if deal.get('off') else ''}</div>
+{voucher}
 <a class="cta" href="{esc(it['u'])}" target="_blank" rel="nofollow sponsored noopener">{esc(it['m'])} →</a>
 <div class="whygift"><h3>{esc(WHY.get(lang, WHY['en']))}</h3><p>{esc(it['why'])}</p></div>
 {f'<div class="fits">{chips}</div>' if chips else ''}
 <p class="longdesc">{esc(it['od'])}</p>
 {f'<p class="chips"><b>{esc(ALSO.get(lang, ALSO["en"]))}</b> {lists}</p>' if lists else ''}
 </div>"""
+        # what the shop's feed states and nothing more: stock and the article's numbers only when the feed gives them,
+        # the former price as the struck-through price when it lies in the range we show as a reduction
+        cur = countries[cc]["currency"]
+        offer = {"@type": "Offer", "price": f"{it['p']:.2f}", "priceCurrency": cur, "url": url, "seller": {"@type": "Organization", "name": it["m"]}}
+        if deal.get("off") and it.get("rp"):
+            offer["priceSpecification"] = {"@type": "UnitPriceSpecification", "priceType": "https://schema.org/StrikethroughPrice",
+                                           "price": f"{it['rp']:.2f}", "priceCurrency": cur}
+        if det.get("stock"):
+            offer["availability"] = "https://schema.org/" + ("InStock" if det["stock"] == "in" else "OutOfStock")
+        if NEW.match(det.get("condition") or ""):
+            offer["itemCondition"] = "https://schema.org/NewCondition"
         ld = [{"@context": "https://schema.org", "@type": "Product", "name": it["t"], "description": it["od"], "url": url,
                **({"image": imgs[:3]} if imgs else {}), **({"brand": {"@type": "Brand", "name": it["b"]}} if it.get("b") else {}),
-               "offers": {"@type": "Offer", "price": f"{it['p']:.2f}", "priceCurrency": countries[cc]["currency"], "url": url,
-                          "seller": {"@type": "Organization", "name": it["m"]}}},
+               **({"gtin": det["gtin"]} if det.get("gtin") else {}), **({"mpn": det["mpn"]} if det.get("mpn") else {}),
+               "offers": offer},
               {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                   {"@type": "ListItem", "position": 1, "name": "giftdetect.com", "item": f"{SITE}/{cc.lower()}/"},
                   {"@type": "ListItem", "position": 2, "name": it["t"], "item": url}]}]

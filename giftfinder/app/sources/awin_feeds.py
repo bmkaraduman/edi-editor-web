@@ -44,8 +44,20 @@ def template():
     """A configured Create-a-Feed URL with our column set; its feed ids and language are swapped per feed."""
     for u in _configured():
         if re.search(r"/datafeed/download/apikey/[^/]+/language/[a-z]{2}/fid/[\d,]+/", u):
-            return u
+            return with_columns(u)
     return None
+
+
+# asked for on top of the configured columns: the article's numbers and stock, for the product pages' structured data
+EXTRA_COLUMNS = ["ean", "mpn", "upc", "isbn", "product_GTIN", "in_stock", "stock_status"]
+
+
+def with_columns(url):
+    m = re.search(r"/columns/([^/]+)/", url)
+    if not m:
+        return url
+    cols = m.group(1).split(",")
+    return url[:m.start(1)] + ",".join(cols + [c for c in EXTRA_COLUMNS if c not in cols]) + url[m.end(1):]
 
 
 def read_list():

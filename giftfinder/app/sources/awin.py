@@ -246,6 +246,15 @@ class AwinSource(Source):
                     ("delivery_cost", "delivery_cost"), ("promotion", "promotional_text"),
                     ("short_description", "product_short_description"))}
                 details = {k: v[:400] for k, v in details.items() if v}
+                # for the product page's structured data: the article's numbers and whether the shop has it
+                gtin = re.sub(r"\D", "", pick(row, "ean", "product_GTIN", "gtin", "upc", "isbn"))
+                if len(gtin) in (8, 12, 13, 14):
+                    details["gtin"] = gtin
+                if pick(row, "mpn"):
+                    details["mpn"] = pick(row, "mpn")[:70]
+                stock = pick(row, "in_stock", "stock_status", "availability").strip().lower()
+                if stock:
+                    details["stock"] = "out" if stock in ("0", "no", "false") or "out" in stock or "sold" in stock else "in"
                 product = Product(
                     id=Product.make_id(merchant_id, external_id(self.country, pick(row, "aw_product_id", "merchant_product_id", "id"))),
                     country=self.country, lang=cinfo["lang"], merchant_id=merchant_id, title=title,

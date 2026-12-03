@@ -132,7 +132,7 @@ def main(dest):
             if p.get(field):
                 item[key] = p[field]
         if p.get("rrp"):
-            item["rt"] = format_price(p["rrp"], p["country"])
+            item["rt"], item["rp"] = format_price(p["rrp"], p["country"]), p["rrp"]
         deal = engine.deals[i]
         if deal:                                  # a campaign product: percent off and/or the shop's voucher text
             item["dl"] = {k: v for k, v in deal.items() if v}

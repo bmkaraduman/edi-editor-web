@@ -33,6 +33,7 @@ def test_texts_follow_the_title_they_were_written_for():
 def test_only_products_with_texts_get_a_page(tmp_path):
     item = {"id": "abc123", "c": "GB", "t": "Stoneware mug", "p": 12.5, "pt": "£12.50", "m": "Mug Shop", "u": "https://shop.example/mug",
             "i": "https://img.example/mug.jpg", "lab": {"personality": ["coffee_tea"]}, "od": GOOD["d"], "why": GOOD["w"]}
+    item.update(rt="£15.00", rp=15.0, dl={"off": 17, "text": "10% off with code MUG10", "code": "MUG10"}, det={"condition": "new", "stock": "in", "gtin": "4006381333931"})
     plain = dict(item, id="def456", od="", why="")
     render = lambda lang, head, html="", cfg=None, slots=None: f'<html lang="{lang}"><head>{head}</head><body>{slots["product"]}<!--{cfg}--></body></html>'
     name = product_texts.build_pages(str(tmp_path), render, [item, plain], {"abc123": [("/gb/gifts/for-coffee-and-tea-lovers/", "Gifts for coffee and tea lovers")]}, COUNTRIES, UI_LABELS)
@@ -41,6 +42,9 @@ def test_only_products_with_texts_get_a_page(tmp_path):
     assert '<link rel="canonical" href="https://giftdetect.com/p/abc123/">' in page and "<h1>Stoneware mug</h1>" in page
     assert "Why it makes a good gift" in page and GOOD["w"] in page and '"@type": "Product"' in page
     assert 'href="/gb/gifts/for-coffee-and-tea-lovers/"' in page and 'rel="nofollow sponsored noopener"' in page
+    assert '"priceType": "https://schema.org/StrikethroughPrice", "price": "15.00"' in page and '"availability": "https://schema.org/InStock"' in page
+    assert '"itemCondition": "https://schema.org/NewCondition"' in page and '"gtin": "4006381333931"' in page
+    assert '<s class="was">£15.00</s><span class="off">−17%</span>' in page and "<code>MUG10</code>" in page
     assert not (tmp_path / "p" / "def456").exists()
     assert (tmp_path / "sitemap-products.xml").read_text(encoding="utf-8").count("<url>") == 1
 
