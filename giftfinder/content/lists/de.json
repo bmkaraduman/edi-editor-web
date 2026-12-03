@@ -24,9 +24,18 @@
     "home": "Geschenksuche",
     "countries": "giftdetect.com in anderen Ländern",
     "blog": "Geschenkratgeber im Blog",
-    "view": "Ansehen"
+    "view": "Ansehen",
+    "deal": "Angebote",
+    "deal_stats": "{n} Geschenke im Angebot, bis zu {off} % günstiger"
   },
   "lists": {
+    "deals": {
+      "slug": "im-angebot",
+      "h1": "Geschenke im Angebot",
+      "title": "Geschenke im Angebot: reduzierte Preise und Gutscheine",
+      "description": "Geschenkideen, die gerade reduziert sind oder für die es einen Gutscheincode gibt, aus den aktuellen Aktionen der Shops in deinem Land.",
+      "intro": "Diese Geschenke gehören zu einer laufenden Aktion eines Shops: Der Preis ist reduziert oder der Shop gibt einen Gutscheincode. Aktionen enden, deshalb ändert sich die Liste jede Woche. Gib oben in der Suche an, für wen das Geschenk ist."
+    },
     "for-her": {
       "slug": "fuer-sie",
       "h1": "Geschenke für sie",

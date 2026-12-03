@@ -398,3 +398,42 @@ body.blog-mode .examples { display: none }
 .whygift { background: var(--berry-soft); border-radius: 16px; padding: 14px 16px; margin: 16px 0 }
 .whygift h3 { font: 700 1rem/1.3 var(--display); margin: 0 0 6px }
 .whygift p { margin: 0; line-height: 1.6 }
+
+/* ---- campaign products (app/deals.py): the pill beside "Advanced search", the switch inside it, the strip on a home page, the mark on a card */
+.adv-row { gap: 8px; flex-wrap: wrap; align-items: center }
+.deal-toggle { position: relative; overflow: hidden; display: inline-flex; align-items: center; gap: 7px; border: 0; cursor: pointer; padding: 7px 16px 7px 8px; border-radius: 999px; font: 800 .9rem/1 var(--display); letter-spacing: .01em; color: #fff; background: linear-gradient(120deg, #ff4d5e, #ff8a3d 70%, #ffb020); box-shadow: 0 6px 16px rgba(255,90,70,.35); transition: transform .15s, box-shadow .15s }
+.deal-toggle .gi { width: 26px; height: 26px; background: #fff; border-radius: 50%; padding: 3px }
+.deal-toggle::after { content: ""; position: absolute; top: 0; bottom: 0; left: -60%; width: 40%; background: linear-gradient(100deg, transparent, rgba(255,255,255,.55), transparent); transform: skewX(-20deg); animation: deal-shine 3.6s ease-in-out infinite }
+.deal-toggle:hover { transform: translateY(-1px); box-shadow: 0 9px 20px rgba(255,90,70,.45) }
+.deal-toggle.on { box-shadow: 0 0 0 3px var(--surface), 0 0 0 6px #ff6a4d }
+.deal-toggle.on::before { content: "✓"; order: 2; font-weight: 900 }
+@keyframes deal-shine { 0%, 55% { left: -60% } 100% { left: 130% } }
+.deal-card { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; cursor: pointer; margin: 0 0 14px; padding: 12px 16px 12px 12px; border-radius: 16px; border: 2px solid #ff8a6b; background: linear-gradient(120deg, rgba(255,77,94,.13), rgba(255,176,32,.16)); color: var(--ink); font: inherit }
+.deal-card .gi { width: 44px; height: 44px; flex: none }
+.dc-text { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px }
+.dc-text b { font: 800 1rem/1.2 var(--display) } .dc-text small { color: var(--muted); font-size: .82rem }
+.deal-card .switch { flex: none; width: 46px; height: 26px; border-radius: 999px; background: var(--line-2); position: relative; transition: background .15s }
+.deal-card .switch::after { content: ""; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,.3); transition: transform .15s }
+.deal-card.on { border-color: #ff4d5e; background: linear-gradient(120deg, rgba(255,77,94,.22), rgba(255,176,32,.24)) }
+.deal-card.on .switch { background: #ff4d5e } .deal-card.on .switch::after { transform: translateX(20px) }
+.badge.deal { right: 10px; top: auto; bottom: 10px; background: #ff3d57; color: #fff; font-weight: 800; box-shadow: 0 3px 8px rgba(255,61,87,.35) }
+.priceline .off { align-self: center; background: #ff3d57; color: #fff; font-weight: 800; font-size: .85rem; border-radius: 999px; padding: 4px 10px }
+.voucher { display: flex; align-items: center; gap: 12px; margin: 12px 0 4px; padding: 10px 14px; border: 2px dashed #ff8a6b; border-radius: 14px; background: linear-gradient(120deg, rgba(255,77,94,.08), rgba(255,176,32,.12)) }
+.voucher .gi { width: 34px; height: 34px; flex: none } .voucher span { display: flex; flex-direction: column; gap: 2px; min-width: 0 }
+.voucher code { font: 800 .95rem/1 ui-monospace, monospace; background: var(--surface); border: 1px solid var(--line-2); border-radius: 6px; padding: 2px 7px; user-select: all }
+.voucher small { color: var(--muted); font-size: .82rem }
+.show-deal { position: relative; overflow: hidden; display: flex; align-items: center; gap: 16px; margin-bottom: 14px; padding: 12px 18px 12px 14px; border-radius: 22px; text-decoration: none; color: #fff; background: linear-gradient(110deg, #ff3d57 0%, #ff7a3d 55%, #ffb020 100%); box-shadow: var(--shadow); transition: transform .15s }
+.show-deal:hover { transform: translateY(-2px) }
+.show-deal::before { content: ""; position: absolute; inset: 0; background: radial-gradient(40% 120% at 0% 0%, rgba(255,255,255,.22), transparent 60%); pointer-events: none }
+.sd-icon { position: relative; flex: none; width: 58px; height: 58px; border-radius: 50%; background: #fff; display: grid; place-items: center; transform: rotate(-8deg) } .sd-icon .gi { width: 42px; height: 42px }
+.sd-text { position: relative; flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 2px }
+.sd-kicker { font: 700 .72rem/1 var(--display); letter-spacing: .1em; text-transform: uppercase; opacity: .92 }
+.sd-title { font: 800 clamp(1.1rem, 2.2vw, 1.5rem)/1.15 var(--display) }
+.sd-sub { font-size: .9rem; opacity: .95 }
+.sd-pics { position: relative; flex: none; display: flex; gap: 8px } .sd-pic:nth-child(n+6) { display: none }
+.sd-pic { position: relative; width: 60px; height: 60px } .sd-pic img { width: 100%; height: 100%; object-fit: contain; background: #fff; border-radius: 12px; padding: 3px; box-shadow: 0 4px 12px rgba(0,0,0,.18) }
+.sd-pic .badge.deal { right: -5px; bottom: -5px; font-size: .62rem; padding: 2px 5px; border: 2px solid #fff; box-shadow: none }
+.sd-cta { position: relative; flex: none; background: #fff; color: #d62a45; font-weight: 700; padding: 10px 18px; border-radius: 999px; box-shadow: 0 6px 18px rgba(0,0,0,.18); white-space: nowrap }
+@media (max-width: 1000px) { .sd-pic:nth-child(n+4) { display: none } }
+@media (max-width: 700px) { .show-deal { flex-wrap: wrap; gap: 12px; border-radius: 18px } .sd-icon { width: 46px; height: 46px } .sd-icon .gi { width: 34px; height: 34px } .sd-text { flex: 1 1 60% } .sd-pics { display: none } .sd-cta { margin-left: auto; padding: 8px 14px; font-size: .9rem } }
+@media (prefers-reduced-motion: reduce) { .deal-toggle::after { animation: none; display: none } .deal-toggle, .show-deal, .deal-card .switch, .deal-card .switch::after { transition: none } .show-deal:hover, .deal-toggle:hover { transform: none } }

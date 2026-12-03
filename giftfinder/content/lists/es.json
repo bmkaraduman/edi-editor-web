@@ -24,9 +24,18 @@
     "home": "Buscador de regalos",
     "countries": "giftdetect.com en otros países",
     "blog": "Guías de regalos en el blog",
-    "view": "Ver"
+    "view": "Ver",
+    "deal": "Ofertas",
+    "deal_stats": "{n} regalos en oferta, hasta un {off}% de descuento"
   },
   "lists": {
+    "deals": {
+      "slug": "en-oferta",
+      "h1": "Regalos en oferta",
+      "title": "Regalos en oferta: precios rebajados y códigos",
+      "description": "Ideas de regalo que ahora están rebajadas o tienen un código de descuento, de las promociones actuales de las tiendas de tu país.",
+      "intro": "Estos regalos forman parte de una promoción en curso de una tienda: el precio está rebajado o la tienda ofrece un código de descuento. Las promociones terminan, así que la lista cambia cada semana. Indica arriba para quién es el regalo."
+    },
     "for-her": {
       "slug": "para-ella",
       "h1": "Regalos para ella",

@@ -24,9 +24,18 @@
     "home": "Căutare de cadouri",
     "countries": "giftdetect.com în alte țări",
     "blog": "Ghiduri de cadouri pe blog",
-    "view": "Vezi"
+    "view": "Vezi",
+    "deal": "Oferte",
+    "deal_stats": "{n} cadouri la ofertă, cu până la {off}% reducere"
   },
   "lists": {
+    "deals": {
+      "slug": "la-oferta",
+      "h1": "Cadouri la ofertă",
+      "title": "Cadouri la ofertă: prețuri reduse și coduri de reducere",
+      "description": "Idei de cadouri care au acum preț redus sau vin cu un cod de reducere, din campaniile actuale ale magazinelor din țara ta.",
+      "intro": "Aceste cadouri fac parte dintr-o campanie în desfășurare a unui magazin: prețul este redus sau magazinul oferă un cod de reducere. Campaniile se termină, așa că lista se schimbă săptămânal. Spune mai sus pentru cine este cadoul."
+    },
     "for-her": {
       "slug": "pentru-ea",
       "h1": "Cadouri pentru ea",

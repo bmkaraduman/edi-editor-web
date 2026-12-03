@@ -24,9 +24,18 @@
     "home": "Presentsök",
     "countries": "giftdetect.com i andra länder",
     "blog": "Presentguider i bloggen",
-    "view": "Visa"
+    "view": "Visa",
+    "deal": "Erbjudanden",
+    "deal_stats": "{n} presenter på kampanj, upp till {off} % rabatt"
   },
   "lists": {
+    "deals": {
+      "slug": "pa-kampanj",
+      "h1": "Presenter på kampanj",
+      "title": "Presenter på kampanj: sänkta priser och rabattkoder",
+      "description": "Presenttips som just nu har sänkt pris eller en rabattkod, hämtade från de aktuella kampanjerna hos butiker i ditt land.",
+      "intro": "De här presenterna ingår i en pågående kampanj hos en butik: priset är sänkt eller så ger butiken en rabattkod. Kampanjer tar slut, så listan ändras varje vecka. Ange ovan vem presenten är till."
+    },
     "for-her": {
       "slug": "till-henne",
       "h1": "Presenter till henne",

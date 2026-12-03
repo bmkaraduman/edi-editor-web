@@ -24,9 +24,18 @@
     "home": "Lahjahaku",
     "countries": "giftdetect.com muissa maissa",
     "blog": "Lahjaoppaat blogissa",
-    "view": "Katso"
+    "view": "Katso",
+    "deal": "Tarjoukset",
+    "deal_stats": "{n} tarjouslahjaa, jopa {off} % alennusta"
   },
   "lists": {
+    "deals": {
+      "slug": "tarjouksessa",
+      "h1": "Lahjat tarjouksessa",
+      "title": "Lahjat tarjouksessa: alennetut hinnat ja koodit",
+      "description": "Lahjaideoita, jotka ovat juuri nyt alennuksessa tai joihin saa alennuskoodin, maasi kauppojen ajankohtaisista kampanjoista.",
+      "intro": "Nämä lahjat kuuluvat jonkin kaupan käynnissä olevaan kampanjaan: hinta on alennettu tai kauppa antaa alennuskoodin. Kampanjat päättyvät, joten lista muuttuu joka viikko. Kerro yllä, kenelle lahja on."
+    },
     "for-her": {
       "slug": "naiselle",
       "h1": "Lahja naiselle",

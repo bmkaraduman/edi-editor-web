@@ -89,7 +89,10 @@
       const g = (l) => it.s[l] || 0;
       /* category is a hard filter; picking one also lifts the gift floor (a 3-seater sofa under Furniture) */
       if (cats.length && !cats.some((c) => g(c) >= 0.5)) return;
-      if (!typed && !cats.length && it.g < GIFT_FLOOR) return; let s = 0; const why = []; const parts = [];
+      if (!typed && !cats.length && it.g < GIFT_FLOOR) return;
+      /* only campaign products (app/deals.py); on its own: the clearly gift-like ones */
+      if (p.deal && (!it.dl || (!chosen.length && !typed && !cats.length && it.g < HOME_FLOOR))) return;
+      let s = 0; const why = []; const parts = [];
       if (qv) s += cos(qv, index.vecs[i]) * (typed ? 2 : 1);
       if (p.gender === "female" || p.gender === "male") { const o = p.gender === "female" ? "male" : "female"; const v = Math.max(g(p.gender), 0.7 * g("unisex")); s += W.gender * (v - 0.8 * g(o)); parts.push(v); if (g(p.gender) >= 0.5) why.push(p.gender); }
       facets.forEach(([f, ls]) => { if (!ls.length) return; let best = 0; ls.forEach((l) => { best = Math.max(best, g(l)); if (g(l) >= 0.5) why.push(l); }); s += W[f] * best; parts.push(best); });
@@ -106,7 +109,7 @@
     return p.sort && p.sort !== "relevance" ? picked : spread(picked.slice(0, need)).concat(picked.slice(need));
   }
   const lab = (l, lang) => (DATA.labels[l] || {})[lang] || l;
-  const render = (it, lang, why = [], match = null) => ({ id: it.id, title: it.t, description: it.d, price: it.p, price_text: it.pt, rrp_text: it.rt || null, merchant: it.m, brand: it.b || "", emoji: it.e, image: it.i || "", gallery: it.i ? 1 + (it.imgs || []).length : 0, why: why.map((w) => lab(w, lang)), match, link: it.u, detail: `/p/${it.id}` });
+  const render = (it, lang, why = [], match = null) => ({ id: it.id, title: it.t, description: it.d, price: it.p, price_text: it.pt, rrp_text: it.rt || null, deal: it.dl || null, merchant: it.m, brand: it.b || "", emoji: it.e, image: it.i || "", gallery: it.i ? 1 + (it.imgs || []).length : 0, why: why.map((w) => lab(w, lang)), match, link: it.u, detail: `/p/${it.id}` });
   window.GF = {
     countries: async () => (await ready).countries,
     options: async (lang) => { await ready; return { facets: Object.fromEntries(Object.entries(DATA.facets).map(([f, ls]) => [f, ls.map((l) => ({ id: l, label: lab(l, lang) }))])), titles: Object.fromEntries(Object.entries(DATA.titles).map(([f, v]) => [f, v[lang]])), clashes: DATA.clashes || [] }; },

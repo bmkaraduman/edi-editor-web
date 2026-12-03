@@ -24,9 +24,18 @@
     "home": "Gavesøgning",
     "countries": "giftdetect.com i andre lande",
     "blog": "Gaveguides på bloggen",
-    "view": "Se gaven"
+    "view": "Se gaven",
+    "deal": "Tilbud",
+    "deal_stats": "{n} gaver på tilbud, op til {off} % rabat"
   },
   "lists": {
+    "deals": {
+      "slug": "paa-tilbud",
+      "h1": "Gaver på tilbud",
+      "title": "Gaver på tilbud: nedsatte priser og rabatkoder",
+      "description": "Gaveidéer, der lige nu er sat ned i pris eller har en rabatkode, fra de aktuelle kampagner hos butikker i dit land.",
+      "intro": "Disse gaver er med i en igangværende kampagne hos en butik: prisen er sat ned, eller butikken giver en rabatkode. Kampagner slutter, så listen ændrer sig hver uge. Angiv ovenfor, hvem gaven er til."
+    },
     "for-her": {
       "slug": "til-hende",
       "h1": "Gaver til hende",

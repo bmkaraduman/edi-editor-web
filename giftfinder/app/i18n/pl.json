@@ -55,6 +55,10 @@
   "adv": "Wyszukiwanie zaawansowane",
   "advTitle": "Szukaj w kategorii",
   "advSub": "Pokazywane są tylko prezenty z wybranych kategorii. Zostaw puste, aby szukać wszędzie.",
+  "deal": "Promocje",
+  "dealTitle": "Tylko prezenty w promocji",
+  "dealSub": "Obniżone ceny i kody rabatowe z aktualnych promocji sklepów.",
+  "dealCode": "Kod rabatowy",
   "clear": "Wyczyść"
  },
  "consent": [

@@ -24,9 +24,18 @@
     "home": "Gift search",
     "countries": "giftdetect.com in other countries",
     "blog": "Gift guides on the blog",
-    "view": "View"
+    "view": "View",
+    "deal": "Deals",
+    "deal_stats": "{n} gifts on offer, up to {off}% off"
   },
   "lists": {
+    "deals": {
+      "slug": "deals",
+      "h1": "Gifts on offer",
+      "title": "Gifts on offer: reduced prices and voucher codes",
+      "description": "Gift ideas that are reduced right now or come with a voucher code, from the current campaigns of shops in your country.",
+      "intro": "These gifts are part of a shop's current campaign: the price is reduced or the shop gives a voucher code. Campaigns end, so the list changes every week. Add who the gift is for in the search above."
+    },
     "for-her": {
       "slug": "for-her",
       "h1": "Gifts for her",

@@ -55,6 +55,10 @@
   "adv": "Căutare avansată",
   "advTitle": "Caută într-o categorie",
   "advSub": "Sunt afișate doar cadourile din categoriile alese. Lasă gol pentru a căuta peste tot.",
+  "deal": "Oferte",
+  "dealTitle": "Doar cadouri la ofertă",
+  "dealSub": "Prețuri reduse și coduri de reducere din campaniile actuale ale magazinelor.",
+  "dealCode": "Cod de reducere",
   "clear": "Șterge"
  },
  "consent": [

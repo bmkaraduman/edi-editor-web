@@ -24,9 +24,18 @@
     "home": "Hediye arama",
     "countries": "Diğer ülkelerde giftdetect.com",
     "blog": "Blogdaki hediye rehberleri",
-    "view": "İncele"
+    "view": "İncele",
+    "deal": "Kampanyalar",
+    "deal_stats": "{n} kampanyalı hediye, %{off} varan indirim"
   },
   "lists": {
+    "deals": {
+      "slug": "kampanyali-hediyeler",
+      "h1": "Kampanyalı hediyeler",
+      "title": "Kampanyalı hediyeler: indirimli fiyatlar ve kuponlar",
+      "description": "Şu anda indirimde olan ya da kupon kodu verilen hediye fikirleri, ülkendeki mağazaların güncel kampanyalarından derlendi.",
+      "intro": "Bu hediyeler bir mağazanın süren kampanyasına dahil: fiyatı indirimli ya da mağaza kupon kodu veriyor. Kampanyalar biter, bu yüzden liste her hafta değişir. Yukarıdaki aramaya hediyenin kime olduğunu ekleyebilirsin."
+    },
     "for-her": {
       "slug": "kadina-hediye",
       "h1": "Kadına hediye",

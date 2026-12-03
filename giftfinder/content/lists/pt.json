@@ -24,9 +24,18 @@
     "home": "Busca de presentes",
     "countries": "giftdetect.com em outros países",
     "blog": "Guias de presentes no blog",
-    "view": "Ver"
+    "view": "Ver",
+    "deal": "Ofertas",
+    "deal_stats": "{n} presentes em oferta, até {off}% de desconto"
   },
   "lists": {
+    "deals": {
+      "slug": "em-oferta",
+      "h1": "Presentes em oferta",
+      "title": "Presentes em oferta: preços reduzidos e cupons",
+      "description": "Ideias de presente que estão com preço reduzido agora ou têm cupom de desconto, das promoções atuais das lojas do seu país.",
+      "intro": "Estes presentes fazem parte de uma promoção em andamento de uma loja: o preço está reduzido ou a loja oferece um cupom. As promoções acabam, então a lista muda toda semana. Informe acima para quem é o presente."
+    },
     "for-her": {
       "slug": "para-ela",
       "h1": "Presentes para ela",

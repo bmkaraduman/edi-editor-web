@@ -162,6 +162,21 @@ düğmesi kategori kutucuklarını açar; seçilen kategori **kesin filtredir**
   ve vetolu ürünler (yedek parça, ofis mobilyası) katalogda yoktur. Genel "mobilya" kuralı
   (raf, "Möbel" kategorisi) kategoriyi etiketler ama ürünü tek başına kataloğa almaz.
 
+### Kampanyalı ürünler
+
+Bir ürün şu üç durumdan birinde "kampanyalı" sayılır (`app/deals.py`):
+
+- mağazanın feed'i bugünkü fiyatın %5–%80 üstünde bir eski fiyat veriyorsa (kartta `−25%` rozeti),
+- feed satırında tutar içeren bir kupon metni varsa ("10% Rabatt mit Gutscheincode X"; "ücretsiz kargo" sayılmaz),
+- mağazanın, katıldığımız bir Awin programında süren bir teklifi/kuponu varsa (Awin Offers API; mağazaların
+  kampanyaları yayıncıya bu teklifler olarak gelir). Bunun için `.env` içine `AWIN_API_TOKEN` gerekir
+  (ui.awin.com/awin-api); yoksa bu kısım boş kalır, ilk ikisi çalışır. Export başında `deals.refresh()`
+  teklifleri `app/data/offers.json` dosyasına yazar; arama motoru yalnızca bu dosyayı okur.
+
+Sitede: arama çubuğunun altındaki **Kampanyalar** düğmesi ve gelişmiş aramadaki anahtar (`deal=1`), her ülkede
+yeterli ürün varsa bir kampanya listesi (`/de/geschenke/im-angebot/`) ve ana sayfada, yaklaşan vesile bannerının
+üstünde kampanya şeridi. Ürün sayfasında kupon kodu kutusu gösterilir.
+
 ### Günlük blog
 
 Masaüstü uygulamasındaki "giftdetect-daily-blog" zamanlanmış görevi her gün 09:40'ta dünyadan hediye

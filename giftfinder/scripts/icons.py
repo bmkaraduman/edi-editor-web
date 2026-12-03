@@ -194,6 +194,13 @@ ICONS = {
     "globe": art.MOTIFS["globe"],
     "star": f'<path d="M60 8l15 34 37 4-28 25 8 37-32-19-32 19 8-37L8 46l37-4z" fill="{A}"/><path d="M60 26l9 21 22 3-17 15 5 22-19-11z" fill="{SAND}"/>',
 }
+# a price tag with a percent sign: campaign products (app/deals.py)
+ICONS["deal"] = (f'<path d="M58 10h44a8 8 0 0 1 8 8v44a8 8 0 0 1-2.3 5.7l-46 46a8 8 0 0 1-11.4 0L8.3 71.7a8 8 0 0 1 0-11.4l46-46A8 8 0 0 1 58 10z" fill="#ff5a5f"/>'
+                 f'<path d="M58 10h44a8 8 0 0 1 8 8v22L40 110 8.3 71.7a8 8 0 0 1 0-11.4l46-46A8 8 0 0 1 58 10z" fill="#ff7a6b"/>'
+                 f'<circle cx="90" cy="30" r="8" fill="#fff"/>'
+                 f'<circle cx="42" cy="56" r="8" fill="none" stroke="#fff" stroke-width="6"/><circle cx="64" cy="82" r="8" fill="none" stroke="#fff" stroke-width="6"/>'
+                 f'<path d="M70 50L36 88" stroke="#fff" stroke-width="7" stroke-linecap="round"/>'
+                 + _spark(22, 24, .9) + _spark(104, 96, .7, SAND))
 ICONS.update({f"m-{k}": v for k, v in art.MOTIFS.items()})          # the blog covers' motifs, for an article's label
 # the labels of the search bar's five fields
 FIELD = {"gender": "heart", "age": "cake", "occasion": "popper", "personality": "sparkle", "budget": "budget-1"}

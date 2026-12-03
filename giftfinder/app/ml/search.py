@@ -30,6 +30,7 @@ from ..config import COUNTRIES, GIFT_WORDS, MERCHANT_BY_ID, format_price
 from ..data.rules import GIFT_FLOOR
 from ..taxonomy import FACETS, UI_LABELS
 from .labeling import rule_category
+from .. import deals
 from .preprocess import doc_text, normalize, product_doc
 from .train import THRESHOLD, lexicon_features
 from .weak_labels import expand_query, lexicon_scores
@@ -175,6 +176,9 @@ class GiftSearch:
         self.real_countries = real
         self.visible = np.array([bool(p.get("image")) or (p.get("source") in LABEL_TRUST and p["country"] not in real)
                                  for p in self.products])
+        shop_offers = deals.offers()
+        self.deals = [deals.of(p, shop_offers) for p in self.products]
+        self.deal = np.array([d is not None for d in self.deals], dtype=bool)
         self.keys = [dedupe_keys(p) for p in self.products]
         self.merchant = [p["merchant_id"] for p in self.products]
         titles = [normalize(p["title"]) for p in self.products]
@@ -238,7 +242,7 @@ class GiftSearch:
         return out
 
     def _rank(self, country, q="", gender=None, age=(), occasion=(), personality=(),
-              price_min=None, price_max=None, exclude_key=None, allow_hidden=False, category=()):
+              price_min=None, price_max=None, exclude_key=None, allow_hidden=False, category=(), deal=False):
         """Return (idx, score, why, match) over the visible products of a country."""
         lang = COUNTRIES[country]["lang"]
         mask = (self.country == country) & self.visible
@@ -248,6 +252,10 @@ class GiftSearch:
             mask &= self.price <= price_max
         text_query = normalize(q)
         selected = ([gender] if gender and gender != "unisex" else []) + list(age) + list(occasion) + list(personality)
+        if deal:                                  # only campaign products (app/deals.py); on its own: the clearly gift-like ones
+            mask &= self.deal
+            if not selected and not text_query and not category:
+                mask &= self.gifty >= 0.5
         # Category (advanced search) is a hard filter: "only furniture", "only perfume".
         category = [c for c in category if c in self.label_cols.get("category", {})]
         in_cat = None
@@ -380,7 +388,7 @@ class GiftSearch:
         return picked + deferred
 
     def search(self, country, q="", gender=None, age=None, occasion=None, personality=None,
-               price_min=None, price_max=None, limit=24, offset=0, sort="relevance", category=None):
+               price_min=None, price_max=None, limit=24, offset=0, sort="relevance", category=None, deal=False):
         country = country.upper()
         if country not in COUNTRIES:
             raise ValueError("unknown country")
@@ -389,7 +397,7 @@ class GiftSearch:
         occasion = [o for o in (occasion or []) if o]
         personality = [p for p in (personality or []) if p]
         category = [c for c in (category or []) if c]
-        idx, score, why, match = self._rank(country, q, gender, age, occasion, personality, price_min, price_max, category=category)
+        idx, score, why, match = self._rank(country, q, gender, age, occasion, personality, price_min, price_max, category=category, deal=deal)
         demo = country not in self.real_countries
         if len(idx) == 0:
             return {"total": 0, "demo": demo, "results": []}
@@ -456,6 +464,7 @@ class GiftSearch:
             "price": p["price"],
             "price_text": format_price(p["price"], p["country"]),
             "rrp_text": format_price(p["rrp"], p["country"]) if p.get("rrp") else None,
+            "deal": self.deals[self.pos[p["id"]]],
             "currency": p["currency"],
             "merchant": m["name"],
             "merchant_domain": m["domain"],

@@ -24,9 +24,18 @@
     "home": "Cadeau zoeken",
     "countries": "giftdetect.com in andere landen",
     "blog": "Cadeaugidsen op het blog",
-    "view": "Bekijken"
+    "view": "Bekijken",
+    "deal": "Aanbiedingen",
+    "deal_stats": "{n} cadeaus in de aanbieding, tot {off}% korting"
   },
   "lists": {
+    "deals": {
+      "slug": "in-de-aanbieding",
+      "h1": "Cadeaus in de aanbieding",
+      "title": "Cadeaus in de aanbieding: lagere prijzen en kortingscodes",
+      "description": "Cadeau-ideeën die nu in prijs verlaagd zijn of waar een kortingscode bij hoort, uit de lopende acties van winkels in jouw land.",
+      "intro": "Deze cadeaus horen bij een lopende actie van een winkel: de prijs is verlaagd of de winkel geeft een kortingscode. Acties lopen af, dus de lijst verandert elke week. Vul hierboven in voor wie het cadeau is."
+    },
     "for-her": {
       "slug": "voor-haar",
       "h1": "Cadeaus voor haar",

@@ -55,6 +55,10 @@
   "adv": "Tarkennettu haku",
   "advTitle": "Hae kategoriasta",
   "advSub": "Vain valittujen kategorioiden lahjat näytetään. Jätä tyhjäksi hakeaksesi kaikesta.",
+  "deal": "Tarjoukset",
+  "dealTitle": "Vain tarjouksessa olevat lahjat",
+  "dealSub": "Alennettuja hintoja ja alennuskoodeja kauppojen ajankohtaisista kampanjoista.",
+  "dealCode": "Alennuskoodi",
   "clear": "Tyhjennä"
  },
  "consent": [

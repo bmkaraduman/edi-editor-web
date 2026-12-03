@@ -24,9 +24,18 @@
     "home": "Wyszukiwarka prezentów",
     "countries": "giftdetect.com w innych krajach",
     "blog": "Poradniki prezentowe na blogu",
-    "view": "Zobacz"
+    "view": "Zobacz",
+    "deal": "Promocje",
+    "deal_stats": "{n} prezentów w promocji, do {off}% taniej"
   },
   "lists": {
+    "deals": {
+      "slug": "w-promocji",
+      "h1": "Prezenty w promocji",
+      "title": "Prezenty w promocji: niższe ceny i kody rabatowe",
+      "description": "Pomysły na prezent, które są teraz przecenione albo mają kod rabatowy, z aktualnych promocji sklepów w twoim kraju.",
+      "intro": "Te prezenty są częścią trwającej promocji sklepu: cena jest obniżona albo sklep daje kod rabatowy. Promocje się kończą, więc lista zmienia się co tydzień. Wpisz powyżej, dla kogo jest prezent."
+    },
     "for-her": {
       "slug": "dla-niej",
       "h1": "Prezenty dla niej",

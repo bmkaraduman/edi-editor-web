@@ -32,6 +32,7 @@ POOL = 1000              # how deep we look for good matches
 
 # (id, group, search filters, blog article id or None, icon: a drawing of icons.py)
 LISTS = [
+    ("deals", "deal", {"deal": True}, None, "deal"),          # campaign products: reduced or with a voucher (app/deals.py)
     ("for-her", "who", {"gender": "female"}, "birthday-gifts-for-her", "female"),
     ("for-him", "who", {"gender": "male"}, "birthday-gifts-for-him", "male"),
     ("for-mom", "who", {"gender": "female", "occasion": "mothers_day"}, "gifts-for-mom", "mothers_day"),
@@ -77,7 +78,7 @@ LISTS = [
     ("wellness", "interest", {"personality": "wellness"}, None, "wellness"),
     ("maker", "interest", {"personality": "maker"}, None, "maker"),
 ]
-GROUPS = ["who", "occasion", "combo", "interest"]
+GROUPS = ["deal", "who", "occasion", "combo", "interest"]
 BY_ID = {l[0]: l for l in LISTS}
 # lists that also get "under <price>" pages, and the three price ceilings per currency
 # (the first three steps of the search bar's budget picker, web/ui.js BUDGETS)
@@ -126,9 +127,9 @@ def sign_of(day):
     return f"gifts-for-{name}"
 
 
-def showcase(cc, lang, pages, h1_of, intro_of, articles, pics, today, up):
-    """The banners under the search bar of a country's home page: the next dated occasion (to its gift
-    list), tiles to its guide, the sign of the month, a guide from around the world and a budget list,
+def showcase(cc, lang, pages, h1_of, intro_of, articles, pics, today, up, ui=None):
+    """The banners under the search bar of a country's home page: the campaign products (when the country
+    has enough of them), the next dated occasion (to its gift list), tiles to its guide, the sign of the month, a guide from around the world and a budget list,
     and, for the bottom of the page, the newest blog articles. Returns (banners html, blog html).
     Built at export time, so the weekly run keeps it current."""
     S = dict(zip(("coming", "see", "k_guide", "k_sign", "k_world", "k_budget", "new", "all"), SHOW.get(lang, SHOW["en"])))
@@ -137,6 +138,14 @@ def showcase(cc, lang, pages, h1_of, intro_of, articles, pics, today, up):
     if (cc, lid, None) not in pages:
         lid = next((x for x in ("birthday", "for-her", "for-him") if (cc, x, None) in pages), None)
     parts, used = [], set()
+    deal = pages.get((cc, "deals", None))
+    if deal:                                     # the campaign strip, above the occasion banner
+        thumbs = "".join(f'<span class="sd-pic"><img src="{esc(r["image"])}" alt="" loading="lazy" onerror="this.parentNode.remove()">{off_badge(r)}</span>'
+                         for r in sorted((r for r in deal["results"] if r.get("image")), key=lambda r: -((r.get("deal") or {}).get("off") or 0))[:8])
+        parts.append(f'<a class="show-deal" href="{deal["url"]}" data-show="deals"><span class="sd-icon" aria-hidden="true">{icons.use("deal")}</span>'
+                     f'<span class="sd-text"><span class="sd-kicker">{esc(ui["deal"])}</span><strong class="sd-title">{esc(h1_of(cc, "deals", None))}</strong>'
+                     f'<span class="sd-sub">{esc(fill(ui["deal_stats"], n=deal["n"], shops=deal["shops"], off=deal["off"]) if deal["off"] else intro_of("deals"))}</span></span>'
+                     f'<span class="sd-pics" aria-hidden="true">{thumbs}</span><span class="sd-cta">{esc(S["see"])} →</span></a>')
     if lid:
         p, emoji = pages[(cc, lid, None)], BY_ID[lid][4]
         dated = OCCASION_LIST.get(up["occasion"]) == lid
@@ -231,20 +240,26 @@ def fill(s, **kw):
 
 
 def search_qs(filters, price_max=None):
-    q = [f"{k}={v}" for k, v in filters.items()]
+    q = [f"{k}={1 if v is True else v}" for k, v in filters.items()]
     if price_max:
         q.append(f"max={price_max}")
     return "&".join(q)
 
 
 # ---------------------------------------------------------------- html pieces
+def off_badge(r):
+    """The campaign mark of a card: "-25%", or a percent sign for a voucher code."""
+    d = r.get("deal")
+    return f'<span class="badge deal">{"−%d%%" % d["off"] if d.get("off") else "%"}</span>' if d else ""
+
+
 def card(r, link, view, eager=False):
     """The search's result card (web/ui.js card()), as static HTML."""
     pid = esc(r["id"])
     thumb = (f'<img src="{esc(r["image"])}" alt="{esc(r["title"])}"{"" if eager else " loading=\"lazy\""} '
              f'onerror="this.closest(\'article\').remove()">' if r.get("image") else f'<span class="noimg" aria-hidden="true">{icons.use("gift")}</span>')
     was = f' <s class="was">{esc(r["rrp_text"])}</s>' if r.get("rrp_text") else ""
-    return (f'<article class="card"><a class="thumb" href="/p/{pid}" data-id="{pid}">{thumb}<span class="badge shop">{esc(r["merchant"])}</span></a>'
+    return (f'<article class="card"><a class="thumb" href="/p/{pid}" data-id="{pid}">{thumb}<span class="badge shop">{esc(r["merchant"])}</span>{off_badge(r)}</a>'
             f'<div class="body"><h4><a href="/p/{pid}" data-id="{pid}">{esc(r["title"])}</a></h4><div class="desc">{esc((r.get("description") or "")[:300])}</div>'
             f'<div class="foot"><span class="price">{esc(r["price_text"])}{was}</span>'
             f'<a class="buy" href="{esc(link)}" target="_blank" rel="nofollow sponsored noopener">{esc(view)} →</a></div></div></article>')
@@ -295,8 +310,11 @@ def build(dest, render, engine, links, shown, countries, format_price):
             for ti in [None] + (list(range(len(tiers))) if lid in BUDGET_LISTS else []):
                 ceiling = None if ti is None else tiers[ti]
                 res = engine.search(cc, gender=filters.get("gender"), age=[filters.get("age")], occasion=[filters.get("occasion")],
-                                    personality=[filters.get("personality")], price_max=ceiling, limit=POOL)
-                good = [r for r in res["results"] if (r.get("match") or 0) >= MIN_MATCH]
+                                    personality=[filters.get("personality")], price_max=ceiling, limit=POOL, **({"deal": True} if filters.get("deal") else {}))
+                # a campaign list has no person or occasion to match: every gift-like campaign product counts
+                good = [r for r in res["results"] if filters.get("deal") or (r.get("match") or 0) >= MIN_MATCH]
+                if filters.get("deal"):
+                    good = [r for r in good if r.get("deal")]
                 if len(good) < MIN_PRODUCTS:
                     continue
                 url = f"/{cc.lower()}/{t['root']}/{t['lists'][lid]['slug']}/"
@@ -306,7 +324,7 @@ def build(dest, render, engine, links, shown, countries, format_price):
                 pages[(cc, lid, ti)] = {
                     "url": url, "results": good[:SHOWN], "n": len(good), "shops": len({r["merchant"] for r in good}),
                     "min": format_price(prices[0], cc), "max": format_price(prices[-1], cc),
-                    "median": format_price(statistics.median(prices), cc), "price": None if ti is None else re.sub(r"[.,]00(?!\d)", "", format_price(ceiling, cc)),     # "under £40", not "£40.00"
+                    "median": format_price(statistics.median(prices), cc), "off": max(((r.get("deal") or {}).get("off") or 0) for r in good), "price": None if ti is None else re.sub(r"[.,]00(?!\d)", "", format_price(ceiling, cc)),     # "under £40", not "£40.00"
                 }
     # an "under" page needs its base page (breadcrumb, budget links)
     pages = {k: v for k, v in pages.items() if k[2] is None or (k[0], k[1], None) in pages}
@@ -399,7 +417,7 @@ def build(dest, render, engine, links, shown, countries, format_price):
         budget = list_chips(cc, [(cc, lid, i) for lid in BUDGET_LISTS for i in range(3)])
         if budget:
             groups += f'<h3>{esc(ui["budget"])}</h3><p class="chips">{budget}</p>'
-        show, news = showcase(cc, lang, pages, h1_of, lambda lid, t=t: t["lists"][lid]["intro"], blog.get(lang, []), pics, today, upcoming(cc, today))
+        show, news = showcase(cc, lang, pages, h1_of, lambda lid, t=t: t["lists"][lid]["intro"], blog.get(lang, []), pics, today, upcoming(cc, today), ui)
         more = SHOW.get(lang, SHOW["en"])[8]
         # the bottom of the page: the newest articles, then the links to every list in a compact block (one row
         # per group until "show all"; the links stay in the HTML for search engines)

@@ -55,6 +55,10 @@
   "adv": "Ricerca avanzata",
   "advTitle": "Cerca in una categoria",
   "advSub": "Vengono mostrati solo i regali delle categorie scelte. Lascia vuoto per cercare ovunque.",
+  "deal": "Offerte",
+  "dealTitle": "Solo regali in offerta",
+  "dealSub": "Prezzi ridotti e codici sconto dalle promozioni in corso dei negozi.",
+  "dealCode": "Codice sconto",
   "clear": "Cancella"
  },
  "consent": [

@@ -24,9 +24,18 @@
     "home": "Recherche de cadeaux",
     "countries": "giftdetect.com dans d'autres pays",
     "blog": "Guides cadeaux sur le blog",
-    "view": "Voir"
+    "view": "Voir",
+    "deal": "Promos",
+    "deal_stats": "{n} cadeaux en promotion, jusqu'à -{off} %"
   },
   "lists": {
+    "deals": {
+      "slug": "en-promotion",
+      "h1": "Cadeaux en promotion",
+      "title": "Cadeaux en promotion : prix réduits et codes promo",
+      "description": "Des idées cadeaux à prix réduit en ce moment ou accompagnées d'un code promo, issues des offres en cours des boutiques de votre pays.",
+      "intro": "Ces cadeaux font partie d'une offre en cours d'une boutique : le prix est réduit ou la boutique donne un code promo. Les offres se terminent, la liste change donc chaque semaine. Indiquez ci-dessus à qui le cadeau est destiné."
+    },
     "for-her": {
       "slug": "pour-femme",
       "h1": "Cadeaux pour femme",

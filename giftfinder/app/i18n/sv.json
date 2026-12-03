@@ -55,6 +55,10 @@
   "adv": "Avancerad sökning",
   "advTitle": "Sök inom en kategori",
   "advSub": "Bara presenter från de valda kategorierna visas. Lämna tomt för att söka i allt.",
+  "deal": "Erbjudanden",
+  "dealTitle": "Bara presenter på kampanj",
+  "dealSub": "Sänkta priser och rabattkoder från butikernas aktuella kampanjer.",
+  "dealCode": "Rabattkod",
   "clear": "Rensa"
  },
  "consent": [

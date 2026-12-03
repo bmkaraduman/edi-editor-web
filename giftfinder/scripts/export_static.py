@@ -22,6 +22,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 
 from app.config import ACTIVE_COUNTRIES, COUNTRIES, GA_MEASUREMENT_ID, MERCHANT_BY_ID, affiliate_link, format_price  # noqa: E402
 from app.i18n import web_script  # noqa: E402
+from app import deals  # noqa: E402
 import blog_pages  # noqa: E402
 import icons  # noqa: E402
 import list_pages  # noqa: E402
@@ -98,6 +99,9 @@ def page_renderer(dest=None):
 
 
 def main(dest):
+    n = deals.refresh()                           # Awin offers of joined shops, when AWIN_API_TOKEN is set (app/deals.py)
+    if n:
+        print(f"deals: {n} shops with an active Awin offer")
     engine = GiftSearch()
     rows = [i for i, p in enumerate(engine.products) if engine.visible[i] and p["country"] in ACTIVE_COUNTRIES]
     items = []
@@ -129,6 +133,9 @@ def main(dest):
                 item[key] = p[field]
         if p.get("rrp"):
             item["rt"] = format_price(p["rrp"], p["country"])
+        deal = engine.deals[i]
+        if deal:                                  # a campaign product: percent off and/or the shop's voucher text
+            item["dl"] = {k: v for k, v in deal.items() if v}
         if p.get("category_path") or p.get("category"):
             item["cat"] = p.get("category_path") or p.get("category")
         if p.get("product_type"):

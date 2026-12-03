@@ -37,7 +37,7 @@ def test_lists_use_real_facet_ids():
     for lid, group, filters, guide, emoji in list_pages.LISTS:
         assert group in list_pages.GROUPS
         for k, v in filters.items():
-            assert v in FACETS[k], (lid, k, v)
+            assert (k, v) == ("deal", True) or v in FACETS[k], (lid, k, v)
     assert set(list_pages.BUDGET_LISTS) <= set(list_pages.BY_ID)
 
 
@@ -52,7 +52,10 @@ class FakeEngine:
     def search(self, country, price_max=None, limit=24, **filters):
         n = 5 if country == "FR" else 20
         rows = [{"id": f"{country}{i}", "title": f"Gift {i}", "description": "A nice thing", "price": 10.0 + i, "price_text": format_price(10.0 + i, country),
-                 "rrp_text": None, "merchant": f"Shop {i % 3}", "image": f"https://img.example/{i}.jpg", "emoji": "🎁", "match": 90} for i in range(n)]
+                 "rrp_text": None, "merchant": f"Shop {i % 3}", "image": f"https://img.example/{i}.jpg", "emoji": "🎁", "match": 90,
+                 "deal": {"off": 10 + i, "text": "", "code": ""} if i % 3 else None} for i in range(n)]
+        if filters.get("deal"):
+            rows = [dict(r, match=None) for r in rows if r["deal"]][:14 if country == "GB" else 3]   # enough campaign products in GB only
         rows = [r for r in rows if price_max is None or r["price"] <= price_max]
         return {"total": len(rows), "demo": False, "results": rows[:limit]}
 
@@ -62,7 +65,7 @@ def test_build_writes_home_and_list_pages(tmp_path):
         f'<html lang="{lang}"><head>{head}</head><body>{(slots or {}).get("before_results", "")}{(slots or {}).get("results", "")}{html}<!--{cfg}--></body></html>')
     built = list_pages.build(str(tmp_path), render, FakeEngine(), {"GB0": "https://shop.example/0"}, ["GB", "DE", "FR"], COUNTRIES, format_price)
     assert built["sitemap"] == "sitemap-pages.xml"
-    assert built["queue"][0]["id"] in ("GB0", "DE0") and ("/gb/gifts/for-dad/", "Gifts for dad") in built["appears"]["GB0"]
+    assert built["queue"][0]["id"] in ("GB0", "GB1", "DE0") and ("/gb/gifts/for-dad/", "Gifts for dad") in built["appears"]["GB0"]
     page = (tmp_path / "gb" / "gifts" / "for-dad" / "index.html").read_text(encoding="utf-8")
     assert "<h1>" in page and "Gifts for dad" in page and page.count('<article class="card">') == 20
     assert 'href="https://shop.example/0"' in page and 'rel="nofollow sponsored noopener"' in page
@@ -97,6 +100,10 @@ def test_home_showcase_follows_the_calendar(tmp_path):
     assert home.startswith('<div class="show-in">') and 'class="show-hero" href="/gb/gifts/' in home
     assert home.count('class="show-tile"') >= 3 and 'data-show="sign"' in home and 'href="/blog/en/' in home
     assert "post-card" not in top and low.count("post-card") == 4 and "<svg" in top    # the newest articles go to the bottom of the page
+    # the campaign strip stands above the occasion banner and leads to the campaign list; no strip where a country has too few
+    assert home.index('class="show-deal" href="/gb/gifts/deals/"') < home.index('class="show-hero"') and "up to 29% off" in home
+    deals = (tmp_path / "gb" / "gifts" / "deals" / "index.html")
+    assert deals.exists() and "show-deal" not in (tmp_path / "home" / "de.html").read_text(encoding="utf-8")
     fr = (tmp_path / "home" / "fr.html").read_text(encoding="utf-8")                    # no list pages in France: guides only
     assert "show-hero" not in fr and "post-card" in fr.split("<!--blog-->")[1]
 
@@ -118,3 +125,28 @@ def test_every_search_option_has_a_drawing():
     for name in ("ui.js", "body.html", "style.css"):                                        # no stock emoji left in the interface
         text = open(os.path.join(web, name), encoding="utf-8").read().replace("\u2713", "")       # the check mark of the country menu is type
         assert not re.search("[\U0001F300-\U0001FAFF☀-➿]", text), name
+
+
+def test_deals_come_from_reductions_vouchers_and_awin_offers(tmp_path):
+    from app import deals
+    assert deals.percent_off({"price": 75.0, "rrp": 100.0}) == 25
+    assert deals.percent_off({"price": 99.0, "rrp": 100.0}) == 0 and deals.percent_off({"price": 5.0, "rrp": 100.0}) == 0   # too small, too good to be true
+    assert deals.voucher_text("10% Rabatt mit Gutscheincode: BLAZES") and not deals.voucher_text("Free shipping on orders over £50")
+    assert not deals.voucher_text("$$PLACEHOLDER_1$$") and deals.of({"price": 10.0, "details": {"promotion": "Free gift card"}}) is None
+    rows = [{"advertiser": {"id": 111, "joined": True}, "title": "15% off everything", "endDate": "2026-12-31T23:59:59", "regions": {"all": True}, "voucher": {"code": "GIFT15"}},
+            {"advertiser": {"id": 222, "joined": True}, "title": "Free delivery this week", "regions": {"all": True}},
+            {"advertiser": {"id": 333, "joined": True}, "title": "20% off", "endDate": "2026-11-30", "regions": {"all": True}},
+            {"advertiser": {"id": 444, "joined": True}, "title": "Save 5€ on toys", "regions": {"all": False, "list": [{"countryCode": "DE"}]}}]
+    path, calls = str(tmp_path / "offers.json"), []
+    os.environ["AWIN_API_TOKEN"], os.environ["AWIN_AFFILIATE_ID"] = "t", os.environ.get("AWIN_AFFILIATE_ID") or "1"
+    try:
+        assert deals.refresh(path, post=lambda body: calls.append(body) or {"data": rows}) >= 2
+    finally:
+        del os.environ["AWIN_API_TOKEN"]
+    assert calls[0]["filters"] == {"membership": "joined", "status": "active", "type": "all"}
+    assert deals.refresh(path, post=lambda body: 1 / 0) == 0                    # no token: nothing fetched, the file stays
+    offers = deals.offers(path, today="2026-12-03")
+    assert set(offers) == {"awin_111", "awin_444"} and offers["awin_111"][0]["code"] == "GIFT15"
+    assert deals.of({"price": 10.0, "merchant_id": "awin_111", "country": "GB"}, offers) == {"off": 0, "text": "15% off everything", "code": "GIFT15"}
+    assert deals.of({"price": 10.0, "merchant_id": "awin_444", "country": "GB"}, offers) is None       # a German offer
+    assert deals.of({"price": 10.0, "merchant_id": "awin_444", "country": "DE"}, offers)["text"] == "Save 5€ on toys"

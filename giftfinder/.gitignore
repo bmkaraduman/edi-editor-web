@@ -19,3 +19,4 @@ dist/
 !.env.example
 app/data/product_queue.json
 .texts-run/
+app/data/offers.json
