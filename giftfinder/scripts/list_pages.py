@@ -139,12 +139,13 @@ def showcase(cc, lang, pages, h1_of, intro_of, articles, pics, today, up, ui=Non
         lid = next((x for x in ("birthday", "for-her", "for-him") if (cc, x, None) in pages), None)
     parts, used = [], set()
     deal = pages.get((cc, "deals", None))
-    if deal:                                     # the campaign strip, above the occasion banner
+    if deal:                                     # the campaign strip, above the occasion banner (vouchers only, no reduced price:
+                                                 # the line's first part, "143 gifts on offer")
         thumbs = "".join(f'<span class="sd-pic"><img src="{esc(r["image"])}" alt="" loading="lazy" onerror="this.parentNode.remove()">{off_badge(r)}</span>'
                          for r in sorted((r for r in deal["results"] if r.get("image")), key=lambda r: -((r.get("deal") or {}).get("off") or 0))[:8])
         parts.append(f'<a class="show-deal" href="{deal["url"]}" data-show="deals"><span class="sd-icon" aria-hidden="true">{icons.use("deal")}</span>'
                      f'<span class="sd-text"><span class="sd-kicker">{esc(ui["deal"])}</span><strong class="sd-title">{esc(h1_of(cc, "deals", None))}</strong>'
-                     f'<span class="sd-sub">{esc(fill(ui["deal_stats"], n=deal["n"], shops=deal["shops"], off=deal["off"]) if deal["off"] else intro_of("deals"))}</span></span>'
+                     f'<span class="sd-sub">{esc(fill(ui["deal_stats"] if deal["off"] else ui["deal_stats"].split(",")[0], n=deal["n"], off=deal["off"]))}</span></span>'
                      f'<span class="sd-pics" aria-hidden="true">{thumbs}</span><span class="sd-cta">{esc(S["see"])} →</span></a>')
     if lid:
         p, emoji = pages[(cc, lid, None)], BY_ID[lid][4]

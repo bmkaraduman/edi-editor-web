@@ -4,9 +4,10 @@ A product is a deal when one of these holds:
   - its shop's feed gives a former price MIN_OFF..MAX_OFF percent above today's price;
   - its feed row carries a voucher text with a number in it ("10% Rabatt mit Gutscheincode X");
   - its shop runs an active offer in Awin's Offers API for a programme we have joined
-    (advertiser campaigns reach publishers as these offers and voucher codes).
+    (advertiser campaigns reach publishers as these offers): one with a voucher code and an
+    amount in its title ("15% off everything"), shown on the shop's products.
 
-The third needs AWIN_API_TOKEN in giftfinder/.env (created at ui.awin.com/awin-api). Without
+The third needs AWIN_API_TOKEN and AWIN_PUBLISHER_ID in giftfinder/.env (created at ui.awin.com/awin-api). Without
 it that part is empty and the first two still work. refresh() fetches the offers and stores
 them in app/data/offers.json; everything else only reads that file, so the search engine and
 the tests never touch the network.
@@ -26,6 +27,16 @@ MIN_OFF, MAX_OFF = 5, 80          # percent; more than MAX_OFF is a feed error f
 AMOUNT = re.compile(r"\d\s*(%|€|£|\$|eur\b|gbp\b|usd\b|zł|kr\b|lei\b|r\$)", re.I)
 WORD = re.compile(r"code|gutschein|rabatt|spar|coupon|voucher|promo|r[ée]duc|remise|sconto|korting|descuento|descont|cup[oó]n|cupom|"
                   r"kod\b|rabat|zniżk|alennus|reducere|indirim|kupon|\boff\b|save|discount|sale\b", re.I)
+
+
+# a shop's voucher is shown on all its products, so the one for the whole shop goes first
+WIDE = re.compile(r"sitewide|site-wide|everything|all orders|all products|entire|any order|auf alles|gesamte|alle produkte|tout le site|"
+                  r"todo el|tutto il|hele assortiment|op alles|wszystk", re.I)
+MINIMUM = re.compile(r"\bover\b|\bab\b|\bmin|\bspend|\+|\bfirst\b|new customer|neukunden|erst", re.I)
+
+
+GIFT_CARD = re.compile(r"gift ?card|gift voucher|e-?gift|cadeaubon|cadeaukaart|gutschein|geschenkkarte|carte cadeau|ch[eè]que cadeau|"
+                       r"buono regalo|tarjeta regalo|presentkort|lahjakortti|gavekort|karta podarunkowa|vale[- ]presente|card cadou", re.I)
 
 
 def percent_off(p):
@@ -68,16 +79,19 @@ def parse(rows, today=None):
             continue
         code = ((o.get("voucher") or {}).get("code") or "").strip()
         title = " ".join((o.get("title") or "").split())
-        if not code and not (AMOUNT.search(title) and WORD.search(title)):
-            continue                                   # "free delivery", a new collection: not a campaign price
-        out.setdefault(str(adv["id"]), []).append({"text": title[:160], "code": code[:40], "end": end, "regions": _regions(o)})
-    return out
+        if not code or not AMOUNT.search(title):
+            continue                                   # a sale without a code, "free delivery", a new collection: nothing the visitor can redeem
+        text = title + " " + (o.get("description") or "")
+        rank = (not WIDE.search(text), bool(MINIMUM.search(text)))     # for the whole shop first, then without a minimum spend
+        out.setdefault(str(adv["id"]), []).append((rank, {"text": title[:160], "code": code[:40], "end": end, "regions": _regions(o)}))
+    return {adv: [o for _, o in sorted(rows, key=lambda r: r[0])][:5] for adv, rows in out.items()}
 
 
 def refresh(path=OFFERS, post=None):
     """Fetch the active offers of joined programmes and store them. Returns how many shops have one;
     without a token, or when Awin does not answer, the stored file stays as it is and 0 is returned."""
-    token, pid = os.environ.get("AWIN_API_TOKEN", "").strip(), os.environ.get("AWIN_AFFILIATE_ID", "").strip()
+    token = os.environ.get("AWIN_API_TOKEN", "").strip()
+    pid = (os.environ.get("AWIN_PUBLISHER_ID") or os.environ.get("AWIN_AFFILIATE_ID") or "").strip()
     if not token or not pid:
         return 0
     if post is None:
@@ -128,7 +142,7 @@ def of(p, shop_offers=None):
     """The deal of a product: {"off": percent or 0, "text": voucher or offer text, "code"} or None."""
     off = percent_off(p)
     text, code = voucher_text((p.get("details") or {}).get("promotion")), ""
-    if not text:
+    if not text and not GIFT_CARD.search(p.get("title") or ""):      # shops do not take a voucher code for a gift card
         for o in (shop_offers or {}).get(p.get("merchant_id"), []):
             if o.get("regions") is None or p.get("country") in o["regions"]:
                 text, code = o["text"], o.get("code", "")

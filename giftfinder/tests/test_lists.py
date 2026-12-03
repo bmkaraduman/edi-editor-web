@@ -136,9 +136,11 @@ def test_deals_come_from_reductions_vouchers_and_awin_offers(tmp_path):
     rows = [{"advertiser": {"id": 111, "joined": True}, "title": "15% off everything", "endDate": "2026-12-31T23:59:59", "regions": {"all": True}, "voucher": {"code": "GIFT15"}},
             {"advertiser": {"id": 222, "joined": True}, "title": "Free delivery this week", "regions": {"all": True}},
             {"advertiser": {"id": 333, "joined": True}, "title": "20% off", "endDate": "2026-11-30", "regions": {"all": True}},
-            {"advertiser": {"id": 444, "joined": True}, "title": "Save 5€ on toys", "regions": {"all": False, "list": [{"countryCode": "DE"}]}}]
+            {"advertiser": {"id": 444, "joined": True}, "title": "Save 5€ on toys", "regions": {"all": False, "list": [{"countryCode": "DE"}]}, "voucher": {"code": "TOY5"}},
+            {"advertiser": {"id": 111, "joined": True}, "title": "20% off orders over 200", "regions": {"all": True}, "voucher": {"code": "BIG20"}},
+            {"advertiser": {"id": 555, "joined": True}, "title": "Christmas sale: 30% off", "regions": {"all": True}}]       # no code to redeem
     path, calls = str(tmp_path / "offers.json"), []
-    os.environ["AWIN_API_TOKEN"], os.environ["AWIN_AFFILIATE_ID"] = "t", os.environ.get("AWIN_AFFILIATE_ID") or "1"
+    os.environ["AWIN_API_TOKEN"], os.environ["AWIN_PUBLISHER_ID"] = "t", os.environ.get("AWIN_PUBLISHER_ID") or "1"
     try:
         assert deals.refresh(path, post=lambda body: calls.append(body) or {"data": rows}) >= 2
     finally:
@@ -147,6 +149,7 @@ def test_deals_come_from_reductions_vouchers_and_awin_offers(tmp_path):
     assert deals.refresh(path, post=lambda body: 1 / 0) == 0                    # no token: nothing fetched, the file stays
     offers = deals.offers(path, today="2026-12-03")
     assert set(offers) == {"awin_111", "awin_444"} and offers["awin_111"][0]["code"] == "GIFT15"
-    assert deals.of({"price": 10.0, "merchant_id": "awin_111", "country": "GB"}, offers) == {"off": 0, "text": "15% off everything", "code": "GIFT15"}
+    assert deals.of({"price": 10.0, "merchant_id": "awin_111", "country": "GB"}, offers) == {"off": 0, "text": "15% off everything", "code": "GIFT15"}   # the shop-wide one first
     assert deals.of({"price": 10.0, "merchant_id": "awin_444", "country": "GB"}, offers) is None       # a German offer
     assert deals.of({"price": 10.0, "merchant_id": "awin_444", "country": "DE"}, offers)["text"] == "Save 5€ on toys"
+    assert [o["code"] for o in offers["awin_111"]] == ["GIFT15", "BIG20"]
