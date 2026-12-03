@@ -29,6 +29,11 @@
 "w": "This is team equipment rather than a personal present, so it fits a club, school or coach who trains football players. It could mark an anniversary or a season, but it is not a gift for an individual.",
 "t": "Traîneau de blocage Brute avec coussins"
 },
+"0396bfe2e5fad3ce": {
+"d": "The Oates TAP Baseball Pitcher's Target is a 17 inch by 17 inch frame made of 2 inch steel tubing, finished with a durable vinyl wrap. It is easy to assemble, and it gives pitchers a clear spot to aim at during practice, whether that is in a backyard, a bullpen or a training facility. The sturdy steel construction means it stays put rather than blowing over.",
+"w": "A good present for a baseball pitcher, a coach or a parent who helps a young player practise throwing at home. It is a birthday or Christmas gift that makes backyard practice more focused, and it suits any baseball fan.",
+"t": "Oates TAP™ Baseball Pitcher's Target"
+},
 "03fd445c5ffa7542": {
 "d": "The Lenz 9.0 women's heated mittens use Finger Cap technology, in which a heating element wraps each finger from above and below. They are built in two layers: a removable heated inner glove and a windproof, water-repellent goatskin overmitten. PrimaLoft, Hipora and Lavalan European wool add warmth and breathability. Details include a goggle wiper on the thumb, reinforced leather inserts and safety loops. With Lenz rcB batteries, which are sold separately, the heat can be adjusted over Bluetooth in the Lenz Heat App.",
 "w": "A generous Christmas gift for a woman whose hands are always cold on the ski hill or on winter walks. For a skier, snowshoer or anyone who spends hours outside in a Canadian winter, warm fingers change the whole day. Remember the batteries are sold separately.",
@@ -84,20 +89,50 @@
 "w": "For someone who likes to look after their skin at home and enjoys beauty gadgets. It is a larger present for a birthday, and works for a person who already has a skincare routine and wants to add a device.",
 "t": "Plasma & LED ProCare"
 },
+"0bc66b3eecef53b4": {
+"d": "The LED MASK 3.0 is a phototherapy facial mask sold under the WAU brand. Its main selling point is deep infrared light at 1070 nm, which the maker says reaches 4 to 5 cm into the tissue and supports lymphatic drainage, with a promised glow often described as glazed donut skin. It is a home skincare device meant for regular sessions as part of a beauty routine.",
+"w": "A treat for someone into skincare gadgets and wellness routines, suited to a big birthday, Christmas or a self-care gift. It is a considered purchase, so it is best for someone who has mentioned wanting a light therapy mask.",
+"t": "Complete rejuvenation"
+},
 "0d6b956d96153df1": {
 "d": "A women's open back sports bra made of spandex and nylon, aimed at people with a smaller bust. It is described as suitable for yoga, running and other training, and it lets the wearer move freely. The material is meant to be very comfortable, and the open back gives it a sporty look that can be worn for workouts or every day.",
 "w": "A practical present for a woman who does yoga, runs or goes to the gym, suiting a birthday or Christmas. It is a good pick when you already know her size and her preference for lighter support.",
 "t": "Women's Open Back Sports Bra"
+},
+"0d7fcab696d76b74": {
+"d": "A set of four corner flags to give any field a proper look, for indoor, outdoor or synthetic surfaces. Each weather-resistant PVC pole stands 4.5 feet tall on a 1.2 kg rubber base for stability, so no digging is needed. They are meant for soccer and similar sports where the pitch corners need clear marking.",
+"w": "A practical gift for a coach, a volunteer running a local club or anyone who lays out a pitch for kids' football. It suits a birthday for a sports organiser, and would also be a neat donation to a school or team.",
+"t": "Corner Flag Set"
 },
 "0e67c63c3254d0ea": {
 "d": "This women's sporty crossover tank top is made from 85% polyester and 15% spandex, so it stretches, breathes and dries quickly. It is intended for yoga, gym work and running, and also for everyday wear, and it lets you move freely without feeling restricted. It comes in white, black and grey, with sizes from S to XL.",
 "w": "A light, quick-drying top is useful for a woman who runs, does yoga or goes to the gym. It is a modest gift for a birthday, a Christmas stocking or a thank-you, though it helps to know her size and favourite colour.",
 "t": "Women's Lightweight Sporty Crossover Tank Top"
 },
+"0f97d444991d080f": {
+"d": "A threaded rod splice for 16RT roller track. It joins two pieces of rail using a threaded rod, locked with a 3/16 inch hex wrench, so the channel for the carts stays seamless. It includes a 2.5 inch steel plate with a pre-drilled 0.39 inch hole, and it requires the separate nut N3/816CZ to complete the installation.",
+"w": "This is a technical fitting for a track installer rather than a personal gift, so it only suits someone who is already working with this type of rail. It is not a natural Father's Day or birthday present.",
+"t": "Threaded Rod Splice"
+},
+"0fe0ceff76fa2104": {
+"d": "An ultrasonic facial scrubber from WAU's REN range, made for skin care at home. It combines ultrasonic vibration at 25 kHz with ionic technology to clean pores deeply, boost microcirculation and help skin care products work better. The vibration gently removes dirt, dead skin cells and cosmetic residue, and it has a Deep Cleansing mode.",
+"w": "A pampering present for someone who enjoys a skin care routine, for Christmas or a treat when they need cheering up. It suits wellness fans who like beauty gadgets. It is a personal item, so it is best for someone who likes such tools.",
+"t": "REN - Ultrasonic Facial Scrubber"
+},
+"117c68c8bb4efdfd": {
+"d": "A replacement net for an L-screen baseball protector, designed to replace a worn net without changing the frame. The double-layer pillowcase design makes quick installation possible, and the edges are reinforced with a 3/4 in cord for durability. The net is made from UV-stabilised material. It is a replacement part rather than a full protector, which makes it a cost-conscious way to keep a screen going when only the netting has worn out.",
+"w": "A practical present for a baseball coach or a parent who runs batting practice at home and has a worn screen. It only suits someone who already owns an L-screen, so check before buying.",
+"t": "FORTRESS Replacement Net for L-Screen Baseball Protector"
+},
 "11cb021174092f25": {
 "d": "The Garmin Venu 3 is a GPS smartwatch for keeping an eye on health, fitness and everyday activity from the wrist. It has a bright AMOLED colour touchscreen in a 45 mm case with a stainless steel bezel and a Corning Gorilla Glass 3 lens. The watch tracks sleep, heart rate, stress and recovery, and its Body Battery feature gives an idea of energy levels through the day. Animated workouts, built-in training programs and profiles for many sports are included, along with smart notifications and positioning by GPS, GLONASS and Galileo.",
 "w": "A generous present for someone who runs, trains or simply likes numbers about their sleep and energy. It suits him or her equally, and works well as a big Christmas or birthday gift for a tech lover who would wear it all day and not only at the gym.",
 "t": "Garmin Venu 3 Smartwatch"
+},
+"130b2f455c3261ab": {
+"d": "The TUFFframe Professional Batting Station System is designed to create safe training areas in batting cages and sports facilities. Several stations can run at once, so more players can practise at the same time. It uses professional-grade netting and durable components to define hitting areas and protect players, coaches and equipment, and works with TUFFframe cage systems. It is described as fitting into academies, schools, training centres and sports complexes where space is limited and many players need to practise at once.",
+"w": "This is facility equipment, so it suits a club, school or academy rather than a typical personal present. A baseball coach or someone who manages a training centre would appreciate it, perhaps as a shared gift from the team.",
+"t": "TUFFframe Professional Batting Station System"
 },
 "164242122a3147ff": {
 "d": "The RENGA Gold cosmetic bag from WAU is compact on the outside and roomy inside. It was designed to hold the brand's beauty devices along with skincare, makeup and brushes, and it even takes a YUTO hair dryer, kept in place by elastic holders. Compared with the earlier version it is more rigid, so it keeps its shape, and two pockets for small items have been added to the back. It is made of polyurethane, which looks much like leather but is more durable, and two sturdy handles make it easy to carry.",
@@ -109,10 +144,20 @@
 "w": "Best for a young football player, or a parent buying for a child who has just joined a team. As a gift it works for a birthday or to cheer up an active kid recovering from a setback and eager to get back on the field.",
 "t": "Schutt F7 Air Football Helmet"
 },
+"167a48b93cecf8a3": {
+"d": "A size 5 training ball designed to improve balance and passing accuracy while moving. An elastic system returns the ball after every throw, so you can practise alone. It suits all skill levels and develops hand-eye coordination and catching and passing skills for ball sports. It is a size 5 ball and can be used without a partner, which makes short sessions in a garden or hall possible.",
+"w": "A practical gift for a sporty friend or team member who wants to train alone, as a birthday or thank-you present. It is a good choice for coaches, parents of young players and anyone working on their handling.",
+"t": "Reflex Catch Trainer Ball"
+},
 "16fc4e0c3971ca61": {
 "d": "The Glossy Hair & Silk Kit from WAU pairs two styling tools for home use. The KINU is a cordless straightener that runs for up to 40 minutes and has 4 temperature settings for different hair types. The YUTO + is a hair dryer with 3 speeds, 3 temperature levels, ionization to reduce static, a cold air function to set a style and an auto cleaning mode. It weighs only 360 g, comes apart for storage and travel, and includes a diffuser for curls and volume.",
 "w": "For someone who enjoys doing their own hair and trying new styles at home, this is a generous Christmas or birthday present. It gives them a dryer and a straightener in one go, and suits a person who travels or styles on the move.",
 "t": "Glossy Hair & Silk Kit"
+},
+"177a2ed9b7fcd029": {
+"d": "The Cannice Low Balance Beam is made for learning and improving gymnastics skills. Its low height lets gymnasts practise technical elements and routines with more confidence, and the 10 cm wide surface matches the width of a competition beam. That makes it useful for training at home or in a club. It is an equipment piece for practice, and its low height keeps early training controlled and less intimidating.",
+"w": "A good present for a young gymnast or a family with a child who is learning, as it lets them practise safely at a low height. Also useful for a club, and less so for general fitness fans who do not train gymnastics.",
+"t": "Cannice Low Balance Beam"
 },
 "17e9441a51928ab9": {
 "d": "A NEO device from WAU that uses cold plasma technology in a cosmetic routine. The description explains that plasma is a gas with charged particles that interacts with electromagnetic fields, and presents the device as a skin care tool for use at home. It is a specialist beauty gadget rather than an everyday cosmetic, and it comes from the brand WAU.",
@@ -124,6 +169,11 @@
 "w": "A lively present for a toddler or young child, ideal for a birthday or Christmas, and a cheerful housewarming gift for a family with little ones. It encourages them to be active rather than sit still.",
 "t": "Farm Hoppers Pink Pig Inflatable Hopper"
 },
+"190b2979b3792502": {
+"d": "Portable volleyball posts that need no ground anchors, made of steel with a red two-component polyurethane acrylic finish. The set weighs 200 lbs thanks to six weight plates, rolls on 5-inch wheels with floor protection, and can be used indoors or outdoors. The tubes are 2 3/8 inches in diameter and the total height is 97.5 inches.",
+"w": "Suited to a school, club, community hall or a family with a big yard who plays volleyball often. It is a significant purchase better suited to a shared group present than a personal one, and it would delight an active organiser who coaches or hosts games.",
+"t": "Volleyb﻿all Posts Without Anchor"
+},
 "191d38883f9a011d": {
 "d": "The Garmin Forerunner 570 is a connected running watch for runners and triathletes, with a bright AMOLED display and a light aluminium bezel. It offers built-in GPS, adaptive Garmin Coach training plans for running, triathlon, cycling and strength, plus tracking of performance, recovery and health metrics. A speaker and microphone are built in, and the battery is long-lasting.",
 "w": "For a man who runs, this is a serious tool that tracks training and recovery and builds plans around his goals. It is a considerable gift, best kept for a milestone birthday, a graduation or an anniversary for someone who loves the sport.",
@@ -134,10 +184,30 @@
 "w": "A practical gift for a man who likes to look after his beard and hair himself instead of booking the barber. It could be a thank-you for a brother or friend, or something useful for a guy setting up his first own bathroom after a move.",
 "t": "HIGE PRO - UNIVERSAL 6-IN-1 TRIMMER"
 },
+"1b8c77fba0dc51bb": {
+"d": "These 12 by 12 inch tiles are made for quick and easy installation and removal, indoors or outdoors. They suit sports, industrial, commercial and residential surfaces. The grid surface drains water well and dries quickly, which helps prevent puddles and reduces the risk of slipping. They are described as durable and long-lasting, and can cover a garage, a gym corner or a patio.",
+"w": "These tiles are practical flooring for someone setting up a home gym, a garage or an outdoor area. They could suit a housewarming for a fitness fan, though they are more a useful home improvement than a classic gift.",
+"t": "12\"x12\" Multi-Purpose Tiles"
+},
 "1c9c46c7341baf27": {
 "d": "An exercise ball from Gymnic, the Plus Arte model, made for fitness, physiotherapy, balance and muscle-strengthening exercises. The multicoloured pattern is added during manufacturing, so every ball is a unique combination of colours. It has a burst-resistant design that lets it deflate slowly if punctured. It is made from quality PVC and free from latex and phthalates, so it suits people with sensitivities too.",
 "w": "A good gift for someone building a home workout routine, doing core exercises or recovering with physiotherapy. The colourful pattern makes it more cheerful than a plain ball, so it suits a Christmas or birthday present for a fitness fan.",
 "t": "Gymnic Plus Arte Exercise Ball"
+},
+"1cfaab07b92787c3": {
+"d": "This base cart is designed for baseball and softball fields, making it easier to carry and store professional bases. It has a sturdy steel frame and inflatable tires, and the bases sit in positions that make cleaning simple. It is compatible with both male and female anchors, and a digging tool is part of the setup for field preparation.",
+"w": "This is a gift for someone who looks after a ball field, such as a coach, a club volunteer or a groundskeeper. A buyer shopping for a man who is passionate about baseball or softball would find it a very practical present for a birthday, although it is a niche item.",
+"t": "Baseball and Softball Base Cart"
+},
+"1e49a1cb132e166c": {
+"d": "A carpeted flex mat, 6 ft by 42 ft, meant for floor gymnastics and cheerleading. The surface gives the grip athletes need, and the carpet is laminated onto cross-linked polyethylene foam for lasting cushioning. Seven mats can be joined to cover a 42 ft by 42 ft area, and the flex system lets the mat roll up for storage and transport, with a strap fastener included. It comes in blue, grey, red or black, in two foam thicknesses.",
+"w": "Best for a gym owner, coach or club that trains tumbling or cheer and wants a proper practice surface. It is a big, practical purchase, so it suits a team or a shared gift for an organisation rather than a small personal present.",
+"t": "Mat flex surface mat"
+},
+"1ed0e832d2265fe8": {
+"d": "A pack of twelve official STX lacrosse balls approved by the Canadian Lacrosse Association, each one stamped for verification. They are regulation size and made of high-quality rubber for professional use, and their size and density also make them handy for massage and easing muscle pain. Because the balls are official and verified, they work for practice and games alike, and a dozen means a bag of them is ready for a full training session.",
+"w": "A sound gift for a lacrosse player or coach who always needs spare balls, for a birthday or Christmas. Also useful for anyone who rolls out sore muscles, such as runners.",
+"t": "12 Official STX Lacrosse Balls"
 },
 "208b50173a42a4ce": {
 "d": "A folding nap mat for children made from 1 1/2 inch thick high-density urethane foam, covered in an 18oz anti-bacterial vinyl to protect against germs. It folds in the middle and has a carry handle, so it is easy to store or take along. It comes in 2 by 4 and 2 by 5 foot sizes and in blue, pink, red or black, and also works for simple stretches and exercises.",
@@ -149,6 +219,16 @@
 "w": "A big gift for a football-loving family, club or school, or someone with a large yard. It is a stretch as a gift for grandparents unless they have grandchildren who play often.",
 "t": "Forza ALU110 Soccer Goal"
 },
+"230d269721d749d8": {
+"d": "The Knapper AK7 v1 is an equipment bag for dek hockey, made to carry all of your game gear. It has a large capacity for a complete kit, a reinforced interior, and a fabric that resists water and mildew. It is a practical way to transport and store equipment between games and practices, and the water and mildew resistance helps with kit that often goes into the bag damp after a hard session.",
+"w": "A useful gift for a dek hockey or hockey player who is always carrying pads, sticks and gear to the rink. It suits a birthday for an active adult, and the large size will be welcomed by anyone tired of a bag that is too small.",
+"t": "AK7 v1 Dek Hockey Equipment Bag"
+},
+"24c7d7e9cdf8ccb8": {
+"d": "Ball hockey shoes from Knapper, the AK4 V1, made for players who want speed, agility and control. The light construction helps with quick starts and changes of direction, and the new shape gives better arch support and more room in the forefoot. A toe reinforcement made from Hyperfabric adds durability where ball hockey shoes wear out first.",
+"w": "A fitting present for an adult or young adult who plays ball hockey and is due a new pair, for a birthday or Christmas. It is a specialist item, so it only makes sense for a player. Check the shoe size before buying.",
+"t": "Knapper AK4 V1 Ball Hockey Shoes"
+},
 "24d7c595150d08df": {
 "d": "A basketball with a premium composite leather cover and deep grooves, meant for use indoors and outdoors. It comes in three sizes: #5 (junior, 27.5 inches), #6 (intermediate, 28.5 inches) and #7 (regular, 29.5 inches). The listing offers one ball or larger quantities, which suits clubs and teams as well as individual players.",
 "w": "A solid gift for a basketball player or fitness fan, whether for a birthday or Christmas. Pick the size carefully, because #7 is the regular ball while #5 and #6 suit younger or smaller players. For a single present, choose the one-ball option.",
@@ -159,10 +239,20 @@
 "w": "This is a gift for someone who actually plays dek hockey, whether a grown-up son, a partner or an active grandparent still in a league. Check their flex, curve and which way they shoot first. For the right player, it is a present that goes straight into the next game.",
 "t": "AK Kevlar 390G Dek Hockey Stick Knapper 2024"
 },
+"26dd3d5b86fb0912": {
+"d": "MIGA is a portable oral irrigator for oral hygiene. It is lightweight, has a storage case and charges magnetically. It aims to remove plaque and food debris from hard to reach areas of the mouth, giving a deep clean between teeth and along the gums. The case keeps it tidy when not in use, and the magnetic charging makes it easy to top up, so it is simple to take on trips as well as use at home.",
+"w": "A practical health gift for anyone who looks after their teeth, such as parents or grandparents who have gaps or braces to clean. It is small, and appeals to a wellness minded person who wants a more thorough clean than brushing alone.",
+"t": "MIGA - Oral irrigator for healthy teeth and gums"
+},
 "2739af2b3ce8a1f0": {
 "d": "The Double Carpet Cart is a storage and transport cart for light carpets. It holds between 20 and 40 of them, keeping them tidy in one place and letting you roll the whole stack to where it is needed. The cart is made of high-quality PVC that resists rust and UV, it has rounded edges for safe use, and it is quick and easy to assemble. It measures 51 by 20 by 37 inches.",
 "w": "This is equipment, not a typical present. It suits someone who runs a gym, a sports club or a daycare and is tired of piles of mats and carpets on the floor. For that coach or club organizer, it is a practical birthday gift that makes cleanup faster.",
 "t": "Double Carpet Cart"
+},
+"276ec940ee24f88f": {
+"d": "A women's sports tank top with a crossover design, made of spandex and polyester. It is lightweight, breathes well and dries quickly, and allows free movement for yoga, fitness training and running. It is described as comfortable enough to wear every day, not only at the gym. The crossover front adds a bit of style to a simple top, and the quick-drying fabric makes it comfortable through longer sessions.",
+"w": "A practical gift for a woman who does yoga, runs or goes to the gym, whether for a birthday or as a thank you. Easy to add to a set of sportswear; just check her size first.",
+"t": "Women's Lightweight Sporty Crossover Tank Top"
 },
 "2807b834c38dfa43": {
 "d": "The KIO is a compact handheld body massager from WAU that combines EMS (electrical muscle stimulation), radiofrequency and LED light in one device. It is aimed at body contouring and skin tightening, with the abdomen, waist, hips and buttocks as the target areas, and it is meant for regular use at home. The makers present it as a step beyond a simple roller, working on deeper skin and muscle layers.",
@@ -189,25 +279,100 @@
 "w": "A thoughtful present for a skier or someone who suffers from cold feet in performance boots. Because the batteries are bought separately, it suits people who may already own them. It is best for Christmas or a birthday.",
 "t": "Lenz 7.1 Race Heated Socks"
 },
+"2af115b70448b5da": {
+"d": "The LDK Nova Pro is a hockey stick with a high-quality composite build. It is designed to deliver a lightweight feel and good control, with a balance between shot power and accuracy, and it is made for players of all levels. A lighter stick makes it easier to handle the puck and to react quickly during play. The composite construction is the main selling point of the stick.",
+"w": "A solid present for a hockey player, for a birthday, since sticks wear out and are always welcome. It suits an active person who plays regularly in a league or on an outdoor rink, but check what flex and hand they use.",
+"t": "LDK Nova Pro Hockey Stick"
+},
 "2b368a796212d6a1": {
 "d": "A vault runway for artistic gymnastics, made to give a safe, high-performance surface for approach runs. It offers excellent grip, impact absorption and energy return, and is built from quality materials to take heavy use in clubs, schools and training centers. It is designed to be used with a PC or console connection, and the blue colour with LED lights gives it a clear gamer look.",
 "w": "A club or school present rather than a personal one, so it suits a group gift for a gymnastics team or coach. It is a niche item that only makes sense for a gym with a vault.",
 "t": "Cannice Vault Runway"
+},
+"2cd548aab6cfb8b7": {
+"d": "A replacement golf cage net measuring 10 x 10 feet, made for freestanding golf cages of 10ft by 10ft by 10ft (3m by 3m by 3m). The net is UV stabilised and fully weatherproof, so it can stay outside all year. A double bottom can be ordered separately. It is a spare part and not a complete cage. The nets are made to be used in all seasons, so the net does not need taking down between seasons.",
+"w": "Only suitable for a golfer who already owns a matching freestanding cage and needs a new net, for example for a birthday. Check that the size and model fit first, as this is a spare part rather than a stand-alone present.",
+"t": "Golf cage net"
+},
+"2e7fcb23daa7fdfa": {
+"d": "MIRA is a facial and neck massager that packs five technologies into one handheld device: microcurrents, LED light therapy, vibration, warmth and cold. It is meant for home skincare routines aimed at firmer-looking skin, smoother lines, and less puffiness around the eyes. The microcurrents work on the facial muscles rather than only the surface, and the heat and cold settings let you switch between a soothing and a refreshing treatment.",
+"w": "A good pick for someone who already spends time on skincare and likes trying new beauty tools. It suits adults in their thirties and beyond who enjoy a quiet self-care evening at home, which makes it a fitting Christmas present for a beauty enthusiast.",
+"t": "MIRA - Microcurrent anti-aging device"
+},
+"2eabe544dad5d364": {
+"d": "Tiles measuring 6 by 6 inches, designed for quick installation and removal, whether indoors or outdoors. The grid surface gives excellent water drainage and fast drying. They are made for sports field lines in particular, but also suit industrial, commercial and residential surfaces. The grid pattern lets water drain through quickly, so surfaces stay usable after rain, and the tiles can be taken up again when the layout changes.",
+"w": "Not an obvious present, since it suits a coach, a sports club or a handy person marking out a court or surface. Low cost per tile, so mainly a practical item for a group project.",
+"t": "6\"x6\" Multi-Purpose Tiles"
+},
+"2f348eeb594905cc": {
+"d": "The Powertek V3.0 is a goalie mask for ringette, made for both recreational and competitive goalies. The shell is polycarbonate to absorb impacts while staying lightweight and comfortable, and it has integrated ventilation. It is protective equipment, so a good fit and the right fit for the player matter.",
+"w": "Right for an adult or young adult who plays ringette in goal and needs a mask, for a birthday. It suits a sporty person; if they already own one, a different sports gift would be better.",
+"t": "Powertek V3.0 Ringette Goalie Mask"
+},
+"31dcbaaf23fde112": {
+"d": "A foldable futsal goal measuring 3.0m by 2.0m, with an aluminium front frame of 80 mm diameter. It meets the NF EN16579 standard and FIFA standards, and the corner joints are welded directly onto the uprights. The rear hoops are extended to a depth of 1.2m so the ball does not hit the frame, and it comes with anchoring systems and a weight option for use without anchors. It folds away for storage.",
+"w": "A serious present for a sports club, a keen footballer or a family with space to play, for a housewarming or a big shared gift. It is a large item, so it suits someone with a garden, hall or club.",
+"t": "Foldable Futsal Goal"
+},
+"322f93bb9d8d74d1": {
+"d": "A gift card for Sportsdirect.ca, so the recipient can choose their own exercise mat, strength equipment or hockey gear. The card does not expire and can be used at any time, and it is easy to add to an order. It lets the giver skip the guesswork of sizes and brands in sports gear, where personal fit matters a great deal.",
+"w": "A good fit for a thank-you, a birthday or Christmas, for a sporty person in Canada who knows what they want. It suits an athlete, a parent of a hockey player, or anyone starting a new fitness routine.",
+"t": "Sportdirect.ca gift card"
+},
+"3271ee45ec86db09": {
+"d": "Unisex cross-country skis from Van Bergen that need no waxing, which makes them easy to use from the first outing. Rottafella basic bindings are included with the skis and are compatible with Van Bergen boots that use the NNN system. They are described as ideal for cross-country ski touring across trails and open countryside, for skiers of different ages who prefer a relaxed, steady pace.",
+"w": "A strong present for an outdoorsy person who enjoys winter exercise and wants to get started without learning to wax. It suits a Christmas or birthday gift, though the skier will need compatible NNN boots.",
+"t": "Van Bergen Unisex Waxless Binding Cross Country Ski"
 },
 "32b14c32d4e0376f": {
 "d": "A beginner's archery bow, 44 inches long, with a draw weight of 10 to 18 lbs. Made of fiberglass and suitable for both right-handed and left-handed users, it is described as a good model for starting the sport and fine for children aged 7 and above. It can come with safe carbon fiber arrows with foam tips, sold with 6 or 12 arrows, or without.",
 "w": "A birthday or Christmas present for a child from about 7 who wants to try archery, or for an adult beginner curious about the sport. Foam-tipped arrows help beginners start safely. It suits an outdoorsy kid, though an adult should supervise and choose a safe place to shoot.",
 "t": "Wizard Archery Bow for Beginners"
 },
+"3360fc7d74c1f4f2": {
+"d": "The Golden Box from WAU is a curated set of five advanced, professional-grade devices for beauty and wellness. They target facial rejuvenation, body contouring and scalp health, and the box is described as a complete all-in-one self-care system. It is a large collection built around an at-home care routine for people who want to cover everything from skin to hair.",
+"w": "This is a big, expensive present for someone who is serious about wellness and self-care. It could be a Mother's Day gift from the whole family, or a get-well present for someone who would enjoy a long spa routine at home.",
+"t": "Golden box"
+},
 "345d646806218076": {
 "d": "An inflatable water polo goal that is lightweight and made of durable materials, for both training and competition. It packs down compactly for transport and storage and comes with a carry bag, a high-volume foot pump and a removable, replaceable net. The sweatshirt is cut slim and the quarter-zip lets the wearer adjust the neckline, with the loopback fabric being soft inside.",
 "w": "A gift for a water polo club or coach, or a keen player who wants a goal for the pool. It is a specialised present, so it is best bought as a group gift for a team or as a thank you to a coach.",
 "t": "Anti Inflatable Water Polo Goal"
 },
+"34f177fa20cc0c0f": {
+"d": "Outdoor fixed bleachers for parks, with three or five rows and lengths of 8, 15, 21 or 27 feet. You can choose a single or double step. The structure and the 10 inch wide boards are made of aluminium, which is built to stand up to weather. They give spectators somewhere to sit at a field, rink or playground.",
+"w": "This is a facility purchase for a town, club or school rather than a personal gift. It would suit a community fundraising effort or a sports club, and is a stretch as a present for one person, even a sports fan.",
+"t": "Fixed outdoor park bleachers"
+},
+"35247ff1eb071e8c": {
+"d": "A shockproof sports bra for women made of 85% nylon and 15% spandex. Elastics give good support and there is no plastic ring on the chest. The fabric is breathable and quick-drying, so it copes with gym sessions, yoga and running, and it lets the wearer move freely. Colours include grey, navy blue, pink and white. It is meant to be worn every day, not just for workouts.",
+"w": "A practical gift for a woman who trains, runs or does yoga and always needs a fresh piece of activewear. It works as a birthday or thank-you present for a friend, sister or partner, as long as you know her size.",
+"t": "Shockproof sports bra for women"
+},
+"35fecc8422b97f1f": {
+"d": "A 3 x 6 foot home fitness mat in blue, made with durable vinyl and high-performance sports ethylene foam for stability, shock absorption and comfort. It is lightweight and easy to set up for stretching and exercise, and it rolls up for storage or carrying. A good base for floor workouts, stretching routines or gentle movement at home.",
+"w": "A practical present for someone who stretches, does home workouts or wants to start gentle exercise, including older adults building a routine. It works as a thank-you or a Christmas gift, and is an easy, low-risk pick because the mat rolls away when not in use.",
+"t": "Flex Home Fitness Mats"
+},
+"369a24ec796e2ae5": {
+"d": "An inflatable air track made for gymnastics, tumbling and acrobatics practice. It gives a long, broad surface for running through combinations, rehearsing technical moves and working on landings while learning. It comes in lengths of roughly 33 ft or 49 ft, with a width of about 79 inches, and in two thicknesses, about 8 inches or 12 inches, so you can choose how much cushioning you want underfoot.",
+"w": "Best for a young gymnast, a cheerleader or an active family that has the space to unroll it at home or in the garden. It suits a fitness fan who likes to practise moves between classes, and as a housewarming present it fits a new home with room for play.",
+"t": "Inflatable Air Track"
+},
+"36e805343d66be24": {
+"d": "A firm ground mat for martial arts, 1 3/8 inches thick and made from closed cell polyethylene to give a high level of protection against hard impacts. It is covered in 18 oz vinyl with an anti-bacterial treatment and cleans up with mild soap and water. Velcro lets you join several mats together to cover a larger area when needed.",
+"w": "A solid choice for someone who practises martial arts or sets up a training corner at home or in a club. It fits a Christmas or birthday present for a serious athlete, and the joinable design lets them add more mats later.",
+"t": "Color Firm Floor Mat"
+},
 "3a1cdbfaf09ee52f": {
 "d": "A folding incline mat for gymnastics measuring 200 x 120 x 30/10 cm. It helps young athletes learn basic movements, rolls and inversions, and builds coordination, balance and confidence. The mat folds, so it can work as an incline or as a training block, which allows different motor skill courses. The incline shape lets gymnasts progress gradually while practising, and the folded form acts as a training block for other exercises. This gives coaches a flexible piece of equipment for varied lessons.",
 "w": "Useful for a gymnastics club, a school or a parent with children who love tumbling at home. It is a bulky gift, so it suits a teacher or coach as a group thank-you better than a personal present.",
 "t": "Folding Incline Mat for Gymnastics 200 x 120 x 30/10 cm"
+},
+"3a499b83a790e9c5": {
+"d": "A cylindrical gymnastics module for young gymnasts, in pink and yellow, weighing 6 kg. It is made for learning and motor-skill activities, with a shape that allows varied exercises to build balance, coordination and body control step by step. The module is light and flexible, so it can be used alone or combined with other modules to make circuits. It is aimed at gymnastics clubs, schools and beginner programmes.",
+"w": "Best for a gymnastics club, a school or a parent of a child learning gymnastics. It is a training piece rather than a surprise present, but for an active child it gives lots of play and practice.",
+"t": "Cylindrical Gymnastics Module"
 },
 "3aea3457b048315d": {
 "d": "An oral irrigator for gentle care of teeth and gums. It has three water pressure modes, three included nozzles, and a nozzle disinfection mode with an internal UV lamp. The larger water reservoir, quiet motor and ergonomic shape make it comfortable to use, and it folds up for travel with nozzle storage inside and a protective cap. The nozzles attach magnetically, and it can be used to care for braces.",
@@ -218,6 +383,11 @@
 "d": "The Warrior Ritual G7 goalie leg pads are hockey pads designed around stability, mobility and net coverage, and they suit butterfly-style goalies in particular. A removable SlidePlate and a high-density foam gusset on the inner sliding surface cut friction and help with lateral movement. The CoverEDGE+ design sets the protective face farther forward to cover more of the net. They come in junior, intermediate and senior sizes. The intermediate and senior G7 Pro models have a one-piece core and a HyperComp-reinforced Knee Drive system for steadier butterfly drops and slides.",
 "w": "A big Christmas or birthday present for the goalie in the family, whether he plays in a beer league or on a competitive team. Pads are personal, so confirm his size and preferences first. For a butterfly-style goalie due an upgrade, it is a gift he will feel every game.",
 "t": "Warrior Ritual G7 Goalie Leg Pads"
+},
+"3c9dddfed8c8e6ca": {
+"d": "This party game is modelled on a castle turret. Cannonballs are held in the air by giant coloured straws, and players take turns removing the straws one at a time without letting the balls fall into the castle tower. The winner is the person who drops the fewest balls. It is described as fun for all ages and ideal for parties and social events.",
+"w": "A big, easy game is good for family get-togethers and parties, so it suits a birthday or Christmas for people who like hosting. It is pricey for a game, but it works well for a group, a club or a school.",
+"t": "cannon balls"
 },
 "3df695d9de40f761": {
 "d": "A hiking backpack from Free Knight in high-quality nylon, with a cushioned belt and back support and a rainproof cover. It holds up to 75 litres across many compartments with zips and clasps, and a vertical support helps distribute the weight. The pack is about 80 cm tall and is described as suitable for cycling, climbing and walking.",
@@ -233,6 +403,11 @@
 "d": "A junior wooden hockey stick, 48 inches long, with an ABS REVO blade. The ABS blade is durable and gives good puck control, while the wooden shaft keeps the flexibility and sturdiness needed for shooting and passing. It is available in left or right handed versions, and longer lengths of 53 and 60 inches are also offered. It is made with young players in mind.",
 "w": "A simple, affordable present for a child or young player learning hockey, for a birthday or Christmas. Check which hand they shoot with and what length they need, and it becomes a useful first stick for street or driveway play.",
 "t": "Wooden Hockey Stick with ABS REVO Blade"
+},
+"3fdb76714874015f": {
+"d": "A bench for players made of aluminium and proudly built in Quebec. It is offered with or without a backrest, in lengths such as 12 or 15 feet, and measures 10 inches wide and 14 inches high. Tubular feet have PVC end caps to protect floors and keep it steady, and an outdoor version with anchors is available. It is built for sports fields, gyms and facilities.",
+"w": "This is equipment for teams, clubs and sports grounds rather than a personal present. It could make a generous contribution from a family to a community club or a sports field, but it is a stretch as a gift for a grandparent.",
+"t": "Aluminum players bench"
 },
 "3fdec1aa03f476ec": {
 "d": "A digital gift card from a Canadian sports retailer, available in several values. The recipient picks their own gear, such as an exercise mat, strength training equipment or professional hockey equipment. The card never expires and can be added to a digital wallet on iPhone or Android, so it is easy to give and to keep. Nothing needs to be posted, and the value can be chosen to suit the occasion.",
@@ -274,6 +449,26 @@
 "w": "This one is for a very particular recipient: a gym club, daycare, school or a family with a keen young gymnast at home. It would suit a housewarming or a family present for a household with small children who love tumbling and climbing.",
 "t": "Inclined foam mat"
 },
+"460a95d8b9a33e5e": {
+"d": "A waist protection girdle for ringette from NAMI, made of Lycra spandex that fits closely to the body so that the protection does not move or slide. It has segmented lightweight foam padding and a hip protector, and the pads come out so they can be washed. Ringette is a fast team sport, and the padding is designed to stay in place rather than move around during play.",
+"w": "A sports item for a ringette player, so it is only suitable for someone who plays the game. It makes a useful birthday or Christmas present for an active adult on a team who needs new protective gear.",
+"t": "NAMI Ringette Waist Protection"
+},
+"465be1923058301d": {
+"d": "Pickleball ball machines, the Tutor Plus and the Tutor Spin, designed for realistic, versatile, high-performance training for players of all skill levels. Advanced controls for speed, feed rate, trajectory and spin allow different shots to be recreated, so a player can practise a specific stroke again and again.",
+"w": "Only for a serious pickleball player or club who wants to practise alone or run drills. It is a big-ticket item, so it suits a group gift or a club purchase more than a casual present.",
+"t": "Pickleball Tutor Plus & Spin Ball Machines"
+},
+"474e1c4bad9614b1": {
+"d": "These 6 inch by 6 inch tiles are made for quick fitting and removal, indoors or outdoors. They are described as suitable for sports surfaces as well as industrial, commercial and residential floors, so they could cover a garage, a home gym corner or a play area. The small size lets you lay as much or as little as you need and lift it again later.",
+"w": "A practical present rather than a decorative one, best for someone setting up a home gym, workshop or outdoor sports spot. It suits a sporty adult who is planning a space and would rather choose the surface themselves, so it is something of a niche choice.",
+"t": "6\"x6\" Multi-Purpose Tiles"
+},
+"48afee5a4de71644": {
+"d": "A gymnastics mushroom made for young gymnasts to develop their pommel horse skills step by step. It lets athletes practise circles, supports, coordination and control of body movement, all on one compact piece of equipment. The frame is a durable steel structure that rests on a safety base made of laminated wood, which makes it suitable for regular use in a gym or training hall.",
+"w": "Ideal for a gym club, a coach or a family with a child who is serious about gymnastics. It is a specialised present, so it makes sense for someone who already trains and would use it regularly.",
+"t": "Gymnastics Mushroom"
+},
 "48df6a9c2ed304cb": {
 "d": "An outdoor baseball scoreboard, 16 feet wide, 5 feet high and 8 inches deep, with lettering in English or French. It has 15 inch LED digits with protective screens, tracks home and guest score and innings up to 99, and shows ball, catch and out. The cabinet is galvanized steel with a powder coat finish and the unit weighs 490 lbs. A wireless remote control with a rechargeable battery runs it.",
 "w": "This is a large piece of sports facility equipment, so it is only a realistic gift for a club, school or league that needs a scoreboard for its field. It is not a present for an individual, though a committee could consider it as a donation.",
@@ -294,6 +489,11 @@
 "w": "A good housewarming or family present for people who like games and gatherings on the lawn or at the table. The carrying box makes it easy to bring to a cottage or barbecue. It suits a relaxed group of friends or a family rather than someone who wants a solo activity.",
 "t": "Giant dominoes game"
 },
+"49d7cd574cec7e5e": {
+"d": "The AK3 2025 amateur dek hockey player gloves are light and durable, aimed at casual players. They have a textured palm for grip on the stick, and a segmented design that is meant to feel tailored to the hand. The listing mentions Exostretch technology for movement. They are sized for recreational use rather than professional play.",
+"w": "A good pick for someone who plays dek or street hockey for fun, such as a young adult in a weekly league. They make a useful birthday or Christmas present for an active person who needs new gloves.",
+"t": "AK3 2025 amateur dek hockey player gloves"
+},
 "4b5d352598b4c218": {
 "d": "A full-size senior football goal in white powder-coated aluminium, with a 102 mm tube, measuring 7.32 by 2.44 metres. It is socketed, which means it fits into ground sockets, and it comes with net hooks, the ground sockets and fixings for a net lifting frame. A choice of rear net support is offered. This is intended for a pitch rather than a garden.",
 "w": "This is a club or school purchase more than a personal present. It could suit a football-loving group, perhaps a team making a retirement gift to a long-serving coach or a community donation, but it is too large for a typical home.",
@@ -309,20 +509,50 @@
 "w": "A practical present for someone who practises archery at home, in a garden or club. Pick the size to suit the space; the recipient will likely have the bow already, so this fills a gap.",
 "t": "archery net"
 },
+"4c4e1b5262186007": {
+"d": "Nike Shark 2.0 football gloves in youth sizes, designed to help young players hold on to the ball. The palm has sticky Magnigrip material to increase the catching surface and improve ball control, and the gloves are made from a lightweight, stretchable fabric. They suit receivers and anyone playing catch-heavy positions in cold or damp conditions.",
+"w": "A practical choice for a young football player, whether a nephew, a son or a teenager on a school team, for a birthday or Christmas. Check the size is the youth fit before buying, as the gloves are not made for adult hands.",
+"t": "Nike Shark 2.0 Football Gloves"
+},
+"4cb958de97083207": {
+"d": "An inflatable air track mat for gymnastics practice or play outdoors with children. It is made from very resistant PVC, has four handles for easy carrying, and a valve that lets you set how firm it is. The PVC resists water outdoors, and the surface is smooth and soft for gymnasts. A pump and repair kit are included. Sizes range from a 10 ft house model to larger institutional ones.",
+"w": "A fun present for a child who loves tumbling and cartwheels, or for a family that likes to be active outdoors. It is a bigger item, so it suits a household with a garden and space, perhaps for a birthday.",
+"t": "air track inflatable mat"
+},
+"4d08ec86c2711573": {
+"d": "The Knapper AK6 v1 are ball hockey shoes for players who want comfort, stability and durability. The updated design has better arch support and more space in the forefoot for natural movement, and there is a reinforced construction for lasting wear. They are made for the court or pitch rather than for everyday wear.",
+"w": "A practical present for an adult who plays ball hockey, for a birthday or when their shoes are worn out. It suits a sporty, active person who is happy to get a piece of kit.",
+"t": "Knapper AK6 v1 Ball Hockey Shoes"
+},
 "4e4936a30f13a924": {
 "d": "A floor cover cart reel from Milwaukee, supplied with an adapter. It is a tool for tradespeople who lay and carry floor protection on site. The description is brief, so the key point is that it comes from a well-known power tool brand. The brand positions it as a fragrance for everyday use, which means it can work in the office as well as on a night out.",
 "w": "A practical present for a contractor, painter or keen DIYer who already uses Milwaukee gear. It is a bit niche, so it suits someone in the trade, perhaps for Father's Day or a birthday, rather than a general gift.",
 "t": "Floor Cover Cart Reel"
+},
+"4e9f0e6ef25fda5a": {
+"d": "A rebound net for pickleball practice, designed to improve accuracy, reflexes and ball control. It is made for one player, so you can work on shots, volleys and rallies without a partner, since the net sends the ball back to you. It suits garden, driveway or court use, and keeps practice sessions going without needing anyone else.",
+"w": "A good fit for someone who has just started playing pickleball or wants more practice time on their own. It suits an active adult for a birthday or Christmas, and is a gift that gets them outside rather than sitting on a shelf.",
+"t": "Pickleball Training Rebound Net"
 },
 "4f9abe669757f53d": {
 "d": "A manual line marking machine made for grass sports fields. It has a steel tank with a capacity of 13.8 litres, a rubber transfer wheel and 250 mm pneumatic wheels, and it can use marking wheels from 25 to 125 mm wide. It produces clean, lasting lines for football, baseball and tennis fields, and is used by stadium grounds crews.",
 "w": "This is a gift for someone who looks after a field, such as a coach, groundskeeper or volunteer at a local club. It is a practical tool rather than a personal gift, so it suits a thank-you for a person who keeps the pitch in shape.",
 "t": "StadiumMax Line Marking Machine"
 },
+"4ff059a66bd2e855": {
+"d": "The Forza ALU110 is a self-supporting soccer goal, 24 ft by 8 ft, made of 110 mm reinforced aluminum. It comes with a 5 mm braided net that is UV-treated, and the frame is described as weatherproof and rust-resistant for use indoors or outdoors. Wheels and counterweights are optional extras, and smaller senior and junior sizes are available. It is meant to stay in place during play without bolting down, and the net is included, so the goal is ready to use once it is set up.",
+"w": "A big present for a football-loving family, a club or a school field. For someone with a large yard and kids who live for soccer, it can turn a lawn into a proper pitch. It is a bigger purchase, so it suits a shared gift for a birthday or housewarming.",
+"t": "Forza ALU110 Soccer Goal"
+},
 "53aa76d412833abc": {
 "d": "Black smooth hockey pads from DEK, the AK4 model, designed for players who often go down on the ground. They give support while protecting the knees and legs. They are made for adults and come in sizes 11 to 16, so the right size matters before you buy. The black colouring is plain and goes with most kit.",
 "w": "A practical gift for a teenager or young adult who plays hockey, for a birthday or Christmas. Because sizes vary from 11 to 16, find out the right size first, and it makes most sense for a player who goes in goal or dives often.",
 "t": "AK4 smooth black DEK hockey pad"
+},
+"53e208cec2fefcaa": {
+"d": "An outdoor scoreboard, the Compact Varsity model, with 15-inch LED digits behind protective screens. The cabinet is galvanised steel with a powder-coat finish, and a wireless remote with a rechargeable battery controls it. It measures 8 by 4 feet and weighs 150 pounds, runs on a 20 amp 120 volt circuit, and has a five-year limited warranty. It shows basic game information for sports such as baseball, hockey, basketball and volleyball.",
+"w": "This is equipment for a school, club or sports field rather than a personal present. It could be a donation or group gift for a team or community facility, and it is a very large purchase.",
+"t": "Exterior Scoreboard"
 },
 "54adc157e106d3e9": {
 "d": "This set pairs the MORI BLACK sonic toothbrush with the portable MIGA BLACK irrigator. The brush has five modes, up to 48,000 strokes per minute, two heads with soft and medium bristles, a timer and audio prompts, and runs for around two months on a charge. The irrigator cleans between teeth and gums and is compact enough to carry.",
@@ -339,6 +569,11 @@
 "w": "A good buy for a daycare, a gymnastics class or a family with an active child who likes tumbling at home. It is a shared, practical present for teachers or parents, rather than something for one person to unwrap.",
 "t": "Inclined foam mat"
 },
+"54ebe418d645596e": {
+"d": "A softball training package endorsed by Michele Smith, meant for practising at home under game-like conditions. It includes a mini3 pitching machine, a batting cage, a protective screen, LeatherLast softballs and accessories. That is a complete setup in one purchase, ready for batting practice in a garden or open space.",
+"w": "A big, special present for a softball player who is serious about improving, perhaps from family at Christmas. It suits someone who has the space to set it up and would use it often, rather than a casual fan.",
+"t": "Michele Smith Softball Training Package"
+},
 "5740cf7791bf9cac": {
 "d": "Low-cut ball hockey shoes from Knapper, the AK6 v1 model, built for comfort, stability and durability. The new shape gives better arch support and a wider forefoot for more natural movement, and the molded insole supports the heel and arch. The upper is fully covered with Hyperfabric technology, which resists abrasion, and the Speedgrip outsole grips on indoor and outdoor ball hockey surfaces.",
 "w": "A useful present for a ball hockey player who needs proper footwear, from a teenager to an adult in a weekly league. It only works if you know their shoe size, but a good pair of court shoes is something a keen player will use every week.",
@@ -348,6 +583,11 @@
 "d": "A small hockey goal for skill and technique training, built with a sturdy 1.5 inch steel frame and an 18,000 denier polyester net. It assembles by pressure fit, so no tools are needed. The listed size is 14 by 8 by 14 inches, which is about 36 by 21 by 36 centimetres, and it is sold as a single unit. It gives stickhandling and shooting practice a clear target at home.",
 "w": "A good present for a hockey player or a family of fans who practise in the garage or basement, and it makes a fun Christmas gift. It is a stretch for someone who does not play, but simple to use for those who do.",
 "t": "Skill hockey goal"
+},
+"589452c07dc82780": {
+"d": "The MacGregor indoor multisport scoreboard has an LED screen showing the scores of two teams, possession, the current period and bonuses. The clock uses bright red 6 inch numerals and counts down the last minute in tenths of a second. It is suitable for basketball, volleyball, wrestling and other indoor sports, and comes with a rechargeable wireless remote that works up to 300 feet away, and a 100-foot data cable. It mounts to the wall.",
+"w": "This is sports facility equipment rather than a personal gift, so it suits a school, club or coach more than a teenager. It could be a group present for a team or a gym, and it makes sense where indoor games are played regularly.",
+"t": "MacGregor Indoor Multisport Scoreboard"
 },
 "59b8410a7ac75c38": {
 "d": "The Baden rubber basketball is a classic ball for everyday use, indoors or outdoors. Its sturdy rubber construction and precision inner winding help it hold its shape and last through many games, while giving a consistent, reliable bounce. It comes in sizes 5, 6 and 7 and in a range of colour combinations, so players can pick the one that suits their age and style for training or casual play.",
@@ -359,10 +599,30 @@
 "w": "A practical present for someone who lifts at home and needs a spare pair, perhaps a birthday gift for a gym-goer. It is small and useful rather than exciting, so pair it with something else.",
 "t": "Olympic bar clamp"
 },
+"5b4bf0cff26251bc": {
+"d": "The AK5 2025 Elite dek hockey player gloves are light and use double-density foam for protection. The palm is textured to help grip the stick, the shape is anatomical, and an Exostretch zone between thumb and back of the hand allows free movement. There is an inner wrist protector and a synthetic leather covering. They come in sizes 11 to 16 and several colours.",
+"w": "A sporty pick for a player who is into dek hockey and wants gloves that are flexible and well protected. Check the size and colour first. It suits a birthday or Christmas for a young adult or adult who plays regularly.",
+"t": "AK5 2025 elite dek hockey player gloves"
+},
+"5c481e9d281038db": {
+"d": "A landing mat made in Quebec from polyurethane foam with an air chamber structure, starting at 12 inches thick, to absorb impact. It has an 18 oz vinyl cover with an antibacterial treatment, and the cover is removable and can be replaced. It is intended for schools, sports centres, gymnastics facilities and training areas where athletes need protection on landing, and it comes in several sizes and thicknesses.",
+"w": "This is gear for a gym, a school or a club rather than an ordinary personal present. It could suit a sports coach or a gymnastics enthusiast setting up a training space, but it is a bulky purchase rather than a typical anniversary gift.",
+"t": "Fall mat"
+},
 "5cfa1f159842a308": {
 "d": "A portable basketball system with a 36 inch molded graphite backboard, from the Bison Playtime range. It has Safe Stuff padding and a design that aims to reduce the risk of injuries from running or falls, so it suits physical education classes and indoor recreation. The telescopic pole adjusts from 1.98 to 2.44 m in 15 cm steps. The frame is powder-coated tubular steel with a steel base, and the rim has official dimensions.",
 "w": "A big gift for children or a family who like to practise basketball at home or in school. Adjustable height means it grows with the player, so it suits a birthday for a sporty kid.",
 "t": "Portable Basketball Goal System"
+},
+"5ebe10f91b84c2bd": {
+"d": "A free-standing pickleball post system that needs no anchoring and can be set up, taken down and moved easily. It has 3 inch steel posts, an internal tensioning mechanism, a net and strap, and a central strap to adjust height. It runs on wheels and works indoors and outdoors. It comes with a net and strap, so you can start playing once it is assembled.",
+"w": "A big, shared present for a family or group of friends who love pickleball, or a housewarming gift for a home with a garden or driveway. It suits active people who want to play at home, though note the long delivery time.",
+"t": "Douglass Pickleball Post System"
+},
+"5ed8415fa91729aa": {
+"d": "A set of eight FORZA slalom training poles, each 1.83m tall and spring loaded. Made of shatterproof plastic with a 3.8cm diameter, they help improve agility, footwork, speed and changes of direction. They suit soccer, football, rugby and many other athletic drills. The spring loaded design means the poles bounce back when a player brushes against them, so drills can run at full speed without stopping.",
+"w": "A training aid for a player or coach who wants to work on agility. It suits a keen amateur footballer on a birthday, or anyone with a garden or field to set up drills in, and the pack of eight lets you build a full course.",
+"t": "Slalom Training Poles"
 },
 "5f739a6c79de7fcb": {
 "d": "A leather medicine ball for training. It is made of durable leather with 12 panels and reinforced seams to prevent tearing, and a new interior with filler material. It comes in many weights, from 1.5kg up to 16kg. It lets you do a complete workout with a series of exercises, whether throwing, twisting or lifting. The leather feel gives it a classic gym look.",
@@ -389,6 +649,16 @@
 "w": "An easy gift for someone who trains at home, is getting back into exercise or likes to add resistance to yoga. It works for a birthday or as a Christmas stocking present, and choosing a lighter or heavier band lets you match it to the person.",
 "t": "COREFX Resistance Band"
 },
+"637bc8f4ae64882d": {
+"d": "The Tennis Tutor ProLite is a full-featured ball machine that is only 12 inches tall and weighs less than 30 pounds. It has a built-in random oscillator that sends shots across the court to mimic real play, and it is simple to operate with no programming or phone app needed. It is sold in three models: ProLite, ProLite Plus and a higher version.",
+"w": "A ball machine is a big investment for a keen tennis player who wants solo practice, possibly a teen or a young adult. As a Christmas or birthday present it is expensive, so it suits families or a club that will share it.",
+"t": "Tennis Tutor ProLite Ball Machine"
+},
+"63840e6fb655109d": {
+"d": "A lacrosse goal made from a 2 inch outer-diameter metal tube frame, available in different sizes and designed for indoor or outdoor play at all levels. The foot is very flat on the ground for stability, the eyelets for attaching the net are metal, and the frame is welded in one piece and painted red with a sandblasted finish said to resist knocks and bad weather. It is sold per unit and the net is not included.",
+"w": "This suits a lacrosse club, a school or a very keen player who has space in the garden for training, rather than being a typical personal gift. Remember the net is sold separately, so check that before ordering.",
+"t": "Lacrosse goal"
+},
 "64cb63940e205d3c": {
 "d": "High-top kick boxing shoes in white or black, with an integrated strap for support and stability during training and competitions. They are extremely lightweight and built for agile, quick movement in the ring. Sizes run from 5 to 12. They are aimed at people who want to improve their technique and compete, and the ankle strap helps keep the foot secure.",
 "w": "Fits a martial arts or kickboxing enthusiast who trains regularly. A sizing question applies, so ask for their size before buying; it is best for a birthday or Christmas for a fitness fan.",
@@ -399,25 +669,65 @@
 "w": "For a golfer with a birthday or graduation coming up, this is a gift that gets used every round. It suits a young player working on their game as much as a partner who plays every weekend, because it answers the question every golfer asks before each shot: how far is it?",
 "t": "Approach S44 Golf Watch"
 },
+"67280c387efcbf15": {
+"d": "This sports bra for women is made of spandex and nylon and is described as shockproof, so it is built for activities such as gym training, fitness classes and running. The makers say it is very comfortable and lets the wearer make all movements freely without worry. The stretchy fabric is meant to be easy enough that it can be worn every day, not only for workouts, which gives it more use than a single sport.",
+"w": "A practical gift for a woman who works out or runs, for a birthday or Christmas. Sports bras need the right size, so it suits someone whose size you know, or as part of a bundle with a gift card.",
+"t": "Shockproof sports bra for women"
+},
 "67d6b8f738533878": {
 "d": "Ultra soft legging shorts for women, made of a nylon and spandex blend that is very elastic and holds well on the skin. They are form-fitting and built for cycling, working out and other sports, with good support from the stretch. The idea is to let you move freely whether you are on a bike or in the gym. The short length makes them a comfortable layer for warm weather or for use under other clothing.",
 "w": "A practical gift for a woman who runs, cycles or goes to the gym, and a nice thank-you or birthday present when you know her size. Because fit matters in sportswear, ask or keep a receipt.",
 "t": "Women's Super Soft Legging Shorts"
+},
+"68d8a5059259cdd9": {
+"d": "A pickleball net of official dimensions: 81 cm high at the centre and 6.7 m long. It has a 5 mm steel-coated cable for durability and braided polyethylene netting 3.0 mm thick, knotted in a 3.8 cm mesh. A 28 oz vinyl top band is treated to resist mildew and UV, and grommets on each side help with installation. It can be used on indoor and outdoor courts.",
+"w": "A good present for a pickleball fan or a sporty family or club who want their own court at home. It suits someone who plays outdoors regularly, and sharing it with neighbours or friends makes it more fun.",
+"t": "Pickleball net"
+},
+"68d906b2ed1a15ad": {
+"d": "The TUFFframe Tension Outdoor Batting Cage is a training structure for baseball and softball. Its tension cable system removes the need for side posts inside the hitting area, which makes for a safer space. It is built from galvanized steel posts, pre-assembled steel cables and UV-treated nylon netting for outdoor use, and its modular design allows single, double or triple tunnel layouts.",
+"w": "A big item aimed at schools, clubs and academies, so it is a stretch for a personal gift. It could be a dream present for a baseball or softball family with plenty of outdoor space who want a place to practise.",
+"t": "TUFFframe Tension Outdoor Batting Cage"
+},
+"6978088744c036f2": {
+"d": "This is a replacement net for an L-screen baseball protector, made so that a worn net can be changed without replacing the frame. The double-layer pillowcase design slips on quickly, the edges are reinforced with a 3/4 inch cord for extra durability, and the material is UV-stabilised and rot-proof, which makes it a sensible choice for a screen that lives outdoors through sun and weather.",
+"w": "A practical present for a coach, a baseball parent or an enthusiast with batting practice set up in the yard or at a club. It is not exciting wrapping, but it saves them money and effort, and suits someone who already owns the matching L-screen.",
+"t": "FORTRESS Replacement Net for L-Screen Baseball Protector"
 },
 "6a1cb956214959f3": {
 "d": "A modern hair dryer from WAU called YUTO+, supplied with a diffuser for gentle drying and styling. It has three speeds and three temperature levels, ionisation to reduce static and leave hair smooth, a cold air setting to fix a style and a self-cleaning function. A brushless motor keeps noise low, and three magnetic nozzles are included, including a drying nozzle, a narrow styling nozzle and the diffuser for curls. It weighs only 360 g and is collapsible for storage and travel.",
 "w": "A generous housewarming, thank-you or get-well present for someone who looks after their hair at home, especially people with curly hair who will use the diffuser. It is a personal appliance, so it suits someone you know well.",
 "t": "YUTO+ modern hair dryer with a diffuser"
 },
+"6a30bb5576dfc441": {
+"d": "A foam shin guard with an elastic strap, made for martial arts and sold in size small. It is worn over the shin during sparring and partner drills to take the sting out of kicks and blocks. The foam keeps it light and flexible, and the elastic strap holds it in place around the leg, so it is quick to put on before class and take off afterwards.",
+"w": "A sensible present for a martial arts student or someone starting a class, as a birthday or Christmas extra. Size small will suit a smaller person, so check that before buying.",
+"t": "Shin protector"
+},
 "6a716a7ce6c541e1": {
 "d": "A skincare set from WAU called Lift & Light that pairs two devices. The MIO2 microcurrent device is used on the face, neck and decolletage to lift, tighten and improve tone, while the AI Eye Revitalizer targets the delicate area around the eyes for dark circles, puffiness and fine lines. It is presented as a professional-style system for home use.",
 "w": "A generous gift for a tech lover or a homebody who enjoys beauty routines at home. Because it is a pricey, personal device, it suits someone who has mentioned wanting a facial tool, and it can be a gift of self-care.",
 "t": "Lift & Light"
 },
+"6aac53ead1014ce5": {
+"d": "The Warrior Ritual G7 goalie leg pads are made for stability, mobility and net coverage, and suit butterfly-style goalies. They come in junior, intermediate and senior sizes. A removable SlidePlate and a high-density foam gusset reduce friction for easier lateral movement, and the CoverEDGE+ design puts the protective face further forward to improve coverage. They are specialist equipment for a hockey goalie.",
+"w": "A serious present for a hockey goalie, from a young player to an adult in a recreational league. It fits a birthday or Christmas for someone who plays regularly, and it is best chosen with the right size in mind.",
+"t": "Warrior Ritual G7 Goalie Leg Pads"
+},
 "6c1b6edcc53b24d6": {
 "d": "The Double Climbing Board is made to help young athletes develop strength, coordination, balance and confidence through fun, safe climbing. It features two integrated climbing surfaces, so several children can take part at once. It is an excellent addition to gymnastics programmes, motor skill courses and children's training spaces, giving active kids a place to practise. The two surfaces make it suitable for shared use in a group setting.",
 "w": "Best for a child who loves climbing and tumbling, or for a club, school or gym that trains young athletes. As a Christmas present for an energetic family it is bold, but it can keep kids active and moving at home.",
 "t": "Double Climbing Board"
+},
+"6ca69758b7aebfa1": {
+"d": "A landing mat made in Quebec, built to absorb impact with polyurethane foam combined with an air chamber structure. It starts at 12 inches thick and is described as superior quality and long-lasting. A mat like this is used in sports where people fall or jump, for example gymnastics or climbing, to cushion landings and cut down on injuries. The thick foam body is meant to hold up to repeated heavy use.",
+"w": "A large, specialised present, mainly for a gym, a club or a family with a keen young athlete, rather than a casual thank-you. It suits someone active in fitness or outdoor sports who would use it often.",
+"t": "Fall mat"
+},
+"6ce55a964b9f0367": {
+"d": "The Viper is a soccer ball meant for training sessions, recreational kickabouts and friendly matches. Its soft TPU cover gives a pleasant touch when passing, shooting and controlling the ball, and it is kinder on the feet and forehead during clearances and headers. The panels are machine-stitched, which helps it hold up to regular use on different playing surfaces, from grass to hard courts.",
+"w": "A simple, useful present for anyone who plays soccer for fun or practises with friends, from a teenager to an adult in a Sunday league. It is a light gift for a birthday or a cheerful get-well parcel for someone itching to get back on the field.",
+"t": "Viper Soccer Ball"
 },
 "6e19f07ac6d07911": {
 "d": "The Blue Flame pitching machine throws hardballs, fast-pitch softballs, dimple balls, lightweight balls, plastic balls, soccer balls and volleyballs. Speed adjusts from 18 to 45 mph for hardballs and up to 60 mph for lighter balls, giving a steady trajectory for teaching hitting technique and delivering strikes, fly balls or grounders. It runs without electricity or batteries, weighs under 25 pounds and moves easily between fields.",
@@ -429,10 +739,30 @@
 "w": "A flexible gift for anyone getting into exercise or training at home, from a beginner to a regular gym-goer who travels. Good for a birthday or a Christmas stocking, and it takes almost no space.",
 "t": "IBF Power Bands Resistance Bands"
 },
+"70867b6aa24cd3a5": {
+"d": "A foldable stadium seat designed to be mounted on risers, a seat that tips up when not in use. It is a blow-molded seat made from high-density polyethylene, a material that resists chemicals, UV fading and heat, so it holds up outdoors. It is meant for stadiums, arenas and sports grounds rather than the living room.",
+"w": "This is built for installation in a venue, so it suits a club or facility manager. As a present it is a stretch, but it could go to someone refitting a small outdoor sports ground, which would make it a practical project gift.",
+"t": "Foldable Stadium Seat"
+},
 "70cdea98d64c4392": {
 "d": "A heavy-duty ball cart that holds 15 full-size basketballs. The frame is built from 1 inch wide steel with a black powder-coated finish, and four latching swivel wheels make it easy to roll around a gym. It measures about 50.75 inches long, 16 inches wide and 34.75 inches high. Balls are not included.",
 "w": "Mostly a gift for a coach, a school or a team that stores balls in bulk, rather than a typical present for one player. It suits a sports fan who runs a club or home court, perhaps as a shared gift. For most birthdays it is too large and specialised.",
 "t": "Deluxe Ball Cart"
+},
+"711a073b26b0dbda": {
+"d": "The Cannice Intermediate Rockin'Gym is a gymnastics module for young gymnasts. Its curved shape helps develop balance, coordination, confidence and body control, and gives a safe setting to learn basic skills. It is made from high-quality polyurethane. It is used for educational gymnastics training.",
+"w": "This is equipment for a gymnastics club, a school or a keen family with a home gym, so it is a big shared present rather than a personal one. It suits people who coach children or run training, for Christmas or a birthday.",
+"t": "Cannice Intermediate Rockin'Gym"
+},
+"7266839a903e5e9a": {
+"d": "These women's legging shorts are made from a nylon and spandex blend and are described as ultra soft. They are form-fitting and very elastic so they stay in place while cycling, working out and playing other sports. The elasticity gives support and lets the wearer move freely. They are meant for active use.",
+"w": "Comfortable workout shorts are a useful present for a woman who exercises or cycles, and they fit a birthday, a thank-you or Christmas. They suit fitness fans and active people who always need another pair in the wash rotation.",
+"t": "Women's Super Soft Legging Shorts"
+},
+"731e14a02a672843": {
+"d": "An outdoor volleyball net made from fully taped 2.5mm polyethylene netting, designed to be easy to see, with a reversible colour. It has a 4 inch top band and 2 inch sides and bottom, and comes in three sizes with a choice of rope or cable. That makes it easy to match to a lawn, a beach spot or a camp ground.",
+"w": "A sensible present for a family or group of friends who like playing outside in summer. Instead of a gift for a single person, it is something a whole garden party can use, which suits a birthday for an active household.",
+"t": "Outdoor Volleyball Net"
 },
 "737e57eb4bbc0486": {
 "d": "A beginner's archery bow with a low draw weight of 10 to 20 lbs, designed for children aged nine and over and for anyone new to the sport. The dimensions suit first-time shooters, and it can come with safe carbon fibre arrows. It is a simple way to try archery outdoors with some supervision. The bow's size keeps it manageable for younger shooters while still being a real archery bow.",
@@ -444,6 +774,11 @@
 "w": "A serious present for a keen pickleball player or a household that practises a lot. It suits a teen or adult who wants solo training or to sharpen their game, and it is a more significant choice for a birthday or Christmas than the usual accessories.",
 "t": "Lobster Champion Pickleball Machine"
 },
+"77ff3bf8493560a8": {
+"d": "A wedge-shaped foam mat, sometimes called a cheese wedge or plinth, made of durable polyurethane foam for teaching rolls to young children new to gymnastics. It also works in play agility courses to help coordination and balance in daycare and school settings. The cover is 18 oz vinyl, which is washable and shock resistant. Several sizes are listed, such as 24 x 18 x 8 inches, and it can be folding or not.",
+"w": "Suited to a nursery, daycare, gym club or a family with a keen young gymnast who wants to practise rolls at home. It makes a lively Christmas present for a group of children to share, but it is bulky, so it works best where there is space to set it up.",
+"t": "Inclined foam mat"
+},
 "7a0ace0d8ebb576f": {
 "d": "A bench module for outdoor sports areas, made from 2.2 mm thick T6 aluminium with a ribbed, non-slip surface. The material is chosen for strength and a long working life, and the build is meant to cope with exposure to the weather at a pitch or track. It is a piece of facility equipment, for the players' area, not a bench for the average garden.",
 "w": "This is more a purchase for a club, school or sports ground than a personal present. If it is a gift at all, it suits a committee or a coach equipping a team area, not a get-well or housewarming gesture for one person.",
@@ -453,6 +788,11 @@
 "d": "The Warrior Covert QR7 Pro is a premium hockey stick with a low kick point and QR Edge Taper technology, designed for a quick, stable and powerful release. It has a one-piece P.L. 188 build made with Minimus Carbon 25 carbon fibre for light weight, strength and durability. It comes in youth, junior, intermediate and senior sizes with different flex ratings.",
 "w": "A hockey player who is serious about their game will notice the difference a good stick makes. It suits a birthday present for a teen or adult who plays, but you need to match the size and flex, so ask their coach or parents first.",
 "t": "Warrior Covert QR7 Pro Hockey Stick"
+},
+"7a96ac3051ff3021": {
+"d": "This half-moon cushion has a handle and is meant for football and bouldering practice or for martial arts training. It is made of 4 inch high-density urethane foam with an 18 oz vinyl cover. The diameter is 14 inches, with lengths of 46 or 52 inches and a choice of colours. The maker also offers custom logos or lettering on request.",
+"w": "A fit for someone who trains, whether in a gym, a dojo or a home workout corner, such as a keen climber or martial artist. It is sports equipment, so it suits an active person at a birthday or Christmas.",
+"t": "Half Football Cushion"
 },
 "7b05e7f38e1e7841": {
 "d": "A folding gymnastics mat designed for school and college gyms. It is dense and firm enough for competitive gymnastics and martial arts, including Olympic wrestling, and it folds at each two-foot section. It is made from high-density ethylene foam to give firmness and a high level of protection, with an institutional build quality. Folding it up makes it easier to store between sessions, which matters in a shared gym or at home.",
@@ -469,10 +809,20 @@
 "w": "A big, practical present for someone with a car who loves road trips, skiing or camping. It is a strong fit for outdoor lovers who need space for gear, and it works for a household that has just moved or travels a lot. You need to know their roof bars.",
 "t": "Thule Motion 3 Roof Box"
 },
+"7cdb104f2b7fc01b": {
+"d": "The Cannice FIG Landing Mat is designed to protect gymnasts during artistic gymnastics training and competition. It is FIG certified, which means it meets international competition requirements, and it is built to be safe, stable and durable when landing from apparatus. It is the kind of equipment gyms and clubs use under vault, bars and beam.",
+"w": "A purchase for a gymnastics club, a school gym or a family with a young gymnast training seriously. As a personal gift it is only sensible for someone who coaches or runs a facility, and it is a specialist, large item.",
+"t": "FIG Landing Mat"
+},
 "7cf06be538a63c4b": {
 "d": "A players' bench made of aluminum, made in Quebec. It comes with or without a backrest and in lengths of 4 feet, 7 feet 6 inches, 12 feet and 15 feet. The tubular feet have PVC end caps to protect floors and add stability, and the seat is 10 inches wide and 14 inches high. There are surface mount, portable and in-ground leg options, plus an outdoor version with anchors.",
 "w": "A bench like this is for a team or sports facility rather than an individual, so it suits a club, a coach or someone who runs a field. It could work as a group gift for a team, or for an outdoor sports fan who is outfitting a space.",
 "t": "Aluminum players bench"
+},
+"7e844896c3639f6c": {
+"d": "An official replica of the Sun of the Beach volleyball, made to Mikasa's quality standards. It has a stitched and padded synthetic leather cover that gives a comfortable grip, and a butyl rubber bladder that holds air well. It is suitable for both indoor and outdoor play, so it works on the beach, in a park or on a court.",
+"w": "A good gift for a sporty friend who plays volleyball or beach games, for a birthday or Christmas. It is a simple, useful present for an active person and for summer outings with friends. A natural fit for outdoor and fitness fans.",
+"t": "Sun of the Beach Replica Volleyball"
 },
 "7f2c943def968842": {
 "d": "An adjustable fixed training bar with short stays. A patented slider lets the hand grip be set from the ground, from 0.95 metres up to 2.75 metres, in steps of 20 cm and then 10 cm. Quick tensioners make it fast to put up and take down, and a low stabilising brace acts as a pivot. It is especially recommended for artistic gymnastics.",
@@ -519,15 +869,30 @@
 "w": "A fit for an active person who plays sport or works on their feet and values protection, such as a fitness fan or outdoor enthusiast. It suits a Christmas present for someone sporty. Check their shoe size first, because footwear is hard to guess.",
 "t": "LDK HP PRO Shoes"
 },
+"884755dd6c469699": {
+"d": "An ankle brace from OPROtec with built-in stabilizers, made to ease ankle pain during sports or running. It is meant to help you regain strength and stability after a sprain, and to reduce pain linked to arthritis. Thermal compression is included to support recovery, and an innovative lacing system lets you put it on and adjust it quickly. It is a supportive aid for people who want to stay active.",
+"w": "A thoughtful get-well present for a runner or sports player recovering from a sprain, or for someone with a sore ankle who wants to stay on the move. It is practical rather than glamorous, so it works best when the person has mentioned ankle trouble and will use it.",
+"t": "OPROtec Ankle Brace with Stabilizers"
+},
 "887bf37c1fe76b6c": {
 "d": "A protective cover for a floor covering cart, made of 18 oz vinyl, that keeps dust off a Floorguard cart. It comes in a choice of colours, and you can have your team logo, lettering or graphics added for an extra fee. It is a piece of institutional equipment and is made to be practical and durable. Dust protection is the main job, and the custom graphics are optional if a team wants to show its colours.",
 "w": "Not really a gift for an individual. It would suit a facility manager, school or sports club that already owns a Floorguard cart, perhaps with a custom logo, as a work purchase rather than a present.",
 "t": "Floor Covering Cart Cover"
 },
+"890849a00c0c6587": {
+"d": "The Farm Hoppers Yellow Dog is an inflatable hopping animal for young children. It has soft, easy-to-grip ears, so children can hop, bounce and move around the room. It gives small children an active play option that is safe and fun, encouraging movement and burning off energy indoors or in the garden.",
+"w": "A cheerful birthday present for a toddler or young child who has plenty of energy. It is especially suited to a child who loves animals, and gives parents a simple way to get a little one moving and playing actively.",
+"t": "Farm Hoppers Yellow Dog Inflatable Hopper"
+},
 "8d5afb34cfb9688d": {
 "d": "The MEI1 from WAU is an EMS massager for the face that builds on the classic gua sha technique. It combines four technologies: EMS to work the facial muscles, deep heating at 42°C to relax tense muscles and support microcirculation, wave vibration at 8500 rpm for lymphatic drainage, and ion import. The device has an ergonomic 360° design with several working surfaces. It is intended to contour the face and reduce puffiness as part of a regular skincare routine.",
 "w": "For someone who enjoys an evening skincare ritual and likes a gadget to go with it. It is a generous Mother's Day present, or a pick-me-up for a friend who needs some time for herself. The warmth and massage make it feel like a small spa treatment.",
 "t": "MEI1 - EMS massager"
+},
+"8d623926aa994dd6": {
+"d": "A freestanding portable soccer goal, available in senior and junior sizes. It has a reinforced aluminum frame and a 3 mm braided HDPE net, and it is weather-resistant and portable, so it can be set up on a field or lawn and moved when needed. Two sizes mean it can serve young players and adults, and because the goal stands freely there is no need for fixings in the ground. Portable means it can be carried to wherever the game is.",
+"w": "A big present for a club, a school or a family with a keen football player and space to use it. Not a typical birthday pick, more a shared gift for a group or a very dedicated fan.",
+"t": "Portable Soccer Goal"
 },
 "8f689f50cf507124": {
 "d": "Training hurdles with a flexible hedge-style frame and a fluorescent yellow flexible crossbar, so a clipped hurdle gives way instead of causing a fall. They are available at three heights, 10, 20 or 30 cm, and serve as a simple obstacle for speed, agility and running drills. Lightweight kit like this is easy to set out on a field or in a park.",
@@ -538,6 +903,11 @@
 "d": "Outdoor tetherball posts made of galvanised steel tube, 1.9 inches across, standing 10 feet above ground with a flattened end that is set into the ground for stability. The ball and rope are optional, so check the options before ordering. It is permanent playground equipment for a yard, a school or a park.",
 "w": "Best for a family or a school with outdoor space and children who like active games. It is a big, fixed item, so it suits a household that wants a long-term play feature in the garden more than a quick birthday surprise.",
 "t": "Outdoor tetherball poles"
+},
+"91b92a0fed906090": {
+"d": "A tennis court dryer roller with handle and roller included. The roller is a 36 inch length of urethane sponge, the handle is reinforced, and replacement rollers are available. It is meant for the care and maintenance of outdoor tennis courts, soaking up standing water so play can resume sooner after rain.",
+"w": "This is a gift for a tennis club volunteer, a groundskeeper or a keen player who looks after a court at home. It is a very practical, specialist item rather than a personal present, so it is best when you know there is a court to maintain.",
+"t": "roller dryer"
 },
 "928a539ceaf728ad": {
 "d": "A cooling photoepilator from WAU that uses intense pulsed light to slow hair growth. It has five energy levels and a dual-pulse mode, and a sapphire ice cooling surface is meant to protect the skin and ease discomfort during the flash. It is light and compact, so it travels easily. It is intended for home use on the body and face.",
@@ -559,6 +929,11 @@
 "w": "A safe choice for a sporty friend or relative when you do not know their size or what gear they already own. It works for birthdays, Christmas or as a thank you to a coach or training partner, who can choose something they will use.",
 "t": "Sportdirect.ca gift card"
 },
+"94b8194ea14e732a": {
+"d": "The York Aspire 366 indoor bike, which has a magnetic resistance system and a 16 kg flywheel for smooth and quiet cycling. The seat and handlebars are fully adjustable, so riders of different heights can find a comfortable position. A sturdy frame and clip pedals help with stability during a workout, and it fits a home gym or a spare room.",
+"w": "A large gift best suited to someone serious about keeping fit at home, for example as a shared present for a partner or family. It is too big for a casual thank-you. It suits a housewarming if the recipient already wants to exercise indoors.",
+"t": "York Indoor Bike with Flywheel"
+},
 "9680581934903c29": {
 "d": "A large lacrosse equipment bag in sturdy nylon with a waterproof base and an adjustable strap. At 44 inches long, 15 wide and 13 high, it has big compartments made to hold long sticks as well as other gear. It is offered in black, blue, green, red or navy, so check the colour you want. The nylon body is made to stand up to regular trips to practice and games, and the strap makes it easier to carry over longer distances.",
 "w": "A practical gift for a lacrosse player, whether a teenager on a school team or an adult in a club. It suits Christmas or a birthday, and anyone who plays and carries gear to practice will use it often.",
@@ -573,6 +948,21 @@
 "d": "A wireless LED mask for phototherapy at home, designed to replace several cosmetic treatments. It offers red light at 630 nm for collagen and elasticity, blue at 415 nm against acne bacteria, green at 520 nm for skin tone and redness, yellow for circulation and swelling, and full-spectrum white light. You put it on, choose a mode and let it run. It is cordless.",
 "w": "A gadget for someone who likes skincare technology and wants a facial treatment at home, for a birthday or Christmas. It suits adults and older teens with skin concerns, though a parent should check it is right for a younger teen.",
 "t": "LED MASK 3.0 — wireless 3D mask for phototherapy"
+},
+"9a3d3809ac221b88": {
+"d": "The Warrior Ritual G7 Pro is a goalie blocker for ice hockey, sold in intermediate and senior sizes. Its 20-degree blocker board is designed for fast, predictable rebounds that steer pucks away from dangerous areas, and the CoverEDGE+ design pushes the face forward to cut down the shooter's angle. The flexible cuff and articulated finger protection allow movement, and the palm is removable and adjustable.",
+"w": "Only a real fit for a hockey goalie who needs to replace or upgrade equipment, so it is best bought when you know their size and level. For that player, a quality blocker is a gift they will actually use every game.",
+"t": "Warrior Ritual G7 Pro Goalie Blocker"
+},
+"9a71e40610c2a8ca": {
+"d": "A transport cart for gym floor covering, from the Floorguard range. Its steel construction has a welded frame and 14-gauge galvanized steel rollers, and it holds up to 10 rolls. A four-wheel ball-bearing design spreads the load and makes installing and retrieving each section of flooring smoother. The 8-inch poly wheels are non-marking, and the weight capacity is 4,000 lbs. A cleaning brush and cover are available as optional extras.",
+"w": "This is equipment for a school, gym or sports hall rather than a personal present. It would suit a Christmas gift or thank-you for a facility manager, coach or club that lays and stores gym floor covering and wants it handled with less effort. For an individual it would be an odd choice.",
+"t": "Gym Floor Covering Transport Cart"
+},
+"9aff070f43c8c3b0": {
+"d": "A landing mat set for the rings in artistic gymnastics, from Cannice. It is FIG certified, which means it meets international standards, and it is made for protection during training and competitions. The surface is PVC-coated and built to give a stable, durable landing. This is serious sports equipment for clubs and gyms, not a toy for the living room.",
+"w": "A very specialised present, best for a gymnastics club, a coach or a family with a keen young gymnast and room for equipment. It only suits someone who really needs it, so it is not a casual birthday pick.",
+"t": "Rings Landing Mat Set"
 },
 "9b5e7c25279537ee": {
 "d": "This is a set of outdoor hockey rink boards with a galvanized steel exterior and plastic bands topped with a flat blue edge. It comes with two player bench doors, a wide door for machinery and white strips, and pole sleeves for hanging netting or chain link, though the poles are not included. The same enclosure can be fitted with synthetic ice or a tile floor, or turned into pickleball and basketball courts in summer.",
@@ -609,6 +999,11 @@
 "w": "Handy for a frequent traveller who wants to style hair away from sockets, making it a good birthday present for a friend or partner who likes to look polished on the road. It suits anyone who straightens or curls their hair, and it also suits a housewarming-style practical gift.",
 "t": "KINU — Cordless straightener"
 },
+"9daa53f0f1923b6f": {
+"d": "Cushioned dividers for ice rinks, used indoors or outdoors to split the ice into zones for different hockey or skating sessions. They are made from 18oz reinforced polyester vinyl, so they are durable, and they attach to one another with Velcro strips. Advertising banners can be added with velcro tape as an option, although they are not included. This is equipment for a rink operator or a community ice area, not a typical home item.",
+"w": "An unusual present that suits only someone who runs a rink or maintains a backyard ice surface. It is a practical piece of equipment rather than a personal treat, so it is best bought for a specific need.",
+"t": "Ice rink separator cushions"
+},
 "9df4d791cb00b672": {
 "d": "A massage roller bar for muscles that ache after sport and exercise. The brand says it works on painful spots, easing pressure points quickly, and that it is ergonomic and simple to use. It is easy to carry, so it can go in a gym bag or be kept at home for after a workout. The brand says it works at any point on the body, so it can be used on legs, back or shoulders wherever things feel tight.",
 "w": "A practical gift for someone who exercises and gets sore, or an older person who likes easing aching muscles at home. It suits wellness fans, and could be a get-well or Mother's Day present when paired with a bath product.",
@@ -619,20 +1014,45 @@
 "w": "A relaxing, pampering gift for a mother, sister or friend who enjoys skincare, for Mother's Day or as a get-well treat. It suits someone who likes quiet evenings at home and a bit of self-care.",
 "t": "MIO2 NEW - MICROCURRENT MASSAGER"
 },
+"9f71eba713101853": {
+"d": "An inclined mat made from low or high density foam, covered in 18oz vinyl that can be washed with water and mild soap and is anti-bacterial and flame retardant. It can be part of a foam play set and is used for learning beginner gymnastics moves or in a regular exercise or gymnastics programme. It is sold without a brand name, and the foam construction with a vinyl cover makes it a durable piece of gym equipment.",
+"w": "Suited to a gym club, a school or a family with a child who is learning gymnastics at home, rather than a typical personal gift. It would be a big present for a keen young gymnast, with the support of a parent.",
+"t": "Inclined Mat"
+},
 "a0fa710ddfd15c91": {
 "d": "The Soccer Tutor Coach is a soccer ball machine for effective, repeatable and realistic training sessions for players and goalkeepers. It delivers balls consistently and accurately, helping with shooting, passing, ball control and reaction time. The construction is durable and heavy duty for intensive daily practice on different surfaces, and it is easy to operate and transport. Optional accessories include an external AC power supply and a remote air pedal.",
 "w": "Aimed at coaches, schools, academies and clubs rather than casual gifts. For a serious football fan or coach with a team, it could be a major birthday or club present.",
 "t": "Soccer Tutor Coach Ball Machine"
+},
+"a213391ddfa05432": {
+"d": "A modular outdoor batting cage for baseball and softball, which can be set up as a single, double or multiple tunnel. It uses galvanized steel posts, pre-assembled support cables and UV-treated nylon netting. The cable system keeps the netting off the frame to reduce wear. It targets schools, clubs and academies.",
+"w": "A sizeable present, more likely bought by a club or a team than an individual, as a thank-you for a coach or school. For a keen baseball or softball family with space, it would be a memorable way to support practice at home.",
+"t": "TUFFframe Modular Outdoor Batting Cage"
+},
+"a2e031bbbed3828c": {
+"d": "A transport cart for football helmets that holds up to 56 helmets, hung by their ear holes on sturdy metal hooks. The frame is robust and stable, and the wheels make it easy to move equipment between a locker room and the field. It keeps helmets organised and off the floor. It is designed for locker rooms and storage areas, where helmets often need to be stored safely.",
+"w": "This is team equipment, not a personal gift. It suits a coach, club or school sports department, perhaps as a joint gift from parents or a donation, and is only really useful to a team with many helmets.",
+"t": "Football Helmet Transport Cart"
 },
 "a2edaa735e75aede": {
 "d": "A replacement head for the HIGE Pro compact electric razor, made of stainless steel that resists corrosion. Changing it is simple: take off the old head and fit the new one. The maker says the blades last around two years but recommends a swap every six months, because a worn head gets noisier and less sharp, which makes the shave less effective. A fresh head also helps keep the trimmer clean and hygienic.",
 "w": "Only useful for someone who already owns a HIGE Pro razor, for whom it makes a practical stocking filler or small extra with a main present. It is not a gift on its own for anyone using a different shaver.",
 "t": "Replacement attachments for HIGE PRO"
 },
+"a3ea27b8c1cabfbe": {
+"d": "An inflatable hopping animal in the shape of a cow, from the Farm Hoppers range. Children sit on it and bounce or hop around, holding the easy-grip ears and horns. The play is meant to be active and safe while helping balance, coordination and motor skills. It is made from durable PVC that is free of BPA and phthalates, and the farm character makes it feel more like a toy than exercise.",
+"w": "A fun birthday present for a young child who has energy to burn and enjoys animals. It suits families wanting active indoor play on rainy days. It is a bigger, bouncier alternative to the usual soft toy, and a good one for a party or a group of cousins taking turns.",
+"t": "Farm Hoppers Inflatable Bouncing Cow"
+},
 "a4c81dd16b2ffb9c": {
 "d": "A fan-shaped aluminium basketball backboard measuring 35-1/2 by 53-1/2 inches, built for demanding outdoor conditions. It has a powder-coated finish, a reinforced front surface, a thickness of 32 mm, and rust-resistant construction. The kit includes the backboard, an 18 inch single rim and a knotless nylon net. Mounting is at the front. It suits home courts as well as busy sports facilities, with an orange target line on a white background.",
 "w": "Best for a household or club that plays basketball outdoors. It is a hefty, practical gift for a sporty family member who has a driveway or yard and some mounting skills.",
 "t": "Aluminum Basketball Backboard"
+},
+"a4d9a80a2d872a62": {
+"d": "A stainless steel water broom for cleaning outdoor sports surfaces such as tennis, basketball and pickleball courts and other hard ground. It connects to a pressure washer through a 1/4 inch quick-connect fitting and comes with two connection wands for easy setup. The idea is to clear dirt, debris and build-up quickly and evenly, so large paved areas are less of a chore to maintain.",
+"w": "Useful for someone who looks after a tennis court, driveway or patio and already owns a pressure washer, such as a club volunteer or a keen homeowner. It is a practical present for a new house with outdoor space, though it only makes sense for people who have the washer to go with it.",
+"t": "High-Pressure Water Broom"
 },
 "a4f605df2450c458": {
 "d": "A women's winter underwear sweater, a base layer for cold days outdoors. The fabric is polyamide 55%, polyester 39% and elastane 6%, which gives some stretch, and it is described as super comfortable and warm. It comes in grey and black, in sizes Small/Medium and Large/Extra-Large. The stretchy mix of fibres is meant to sit close to the body under outer layers.",
@@ -679,15 +1099,30 @@
 "w": "A generous, indulgent present for someone who enjoys wellness and pampering, such as a mother or grandmother who would like to try home treatments. It also works as a get-well treat for a person who needs some self-care. It is a big spend, so it suits a close relationship.",
 "t": "Best seller box"
 },
+"a93b78316bd2550e": {
+"d": "A beach volleyball from Mikasa in the Sand Champ model, with a tough composite cover and hand-stitched construction made for outdoor sand courts. It follows the official size, number five, and comes in a blue, white and red tricolour finish that is easy to spot during a game. A durable ball for beach days and park sessions. It is a ball for the sand rather than the gym, meant for outdoor sand courts.",
+"w": "A natural gift for someone who plays volleyball on the beach or in the park, or a friend group that wants a proper ball for summer trips. It fits a birthday or a Christmas gift for an active, outdoorsy person.",
+"t": "Mikasa Sand Champ Volleyball"
+},
 "a9a357257cc88728": {
 "d": "A gift card for a Canadian sporting goods retailer, letting the recipient pick what they actually need, whether that is an exercise mat, strength training equipment or hockey gear. The card never expires and can be used at any time. It can also be added to a digital wallet on iPhone or Android, so it is always at hand. Card values range from $50 to $1000, including $100, $200, $300 and $500.",
 "w": "Handy when you know someone is active but not which size or model they want. It suits a grandparent who likes to stay fit, a coach you want to thank, or a sporty relative at Christmas or on a birthday. They choose the gear themselves, so nothing goes back.",
 "t": "Sportdirect.ca gift card"
 },
+"a9efea1cb47358e4": {
+"d": "A landing mat set to go around a balance beam, designed for artistic gymnastics training and competitions and FIG certified. The covering is PVC-coated polyester that resists wear, tearing and extreme temperatures, with a waterproof surface that is M2 fire retardant, phthalate-free and compliant with REACH. The whole configuration is 1000 by 600 by 20 cm, giving a large landing area.",
+"w": "This is equipment for a gymnastics club or training centre, so it suits a coach or a club to receive rather than an individual. For fitness fans who run a gym or a team, it would be a serious, welcome gift.",
+"t": "Balance Beam Landing Mat Set"
+},
 "aa1d81158a3ca75a": {
 "d": "ELAX 2.0 from WAU is an electric eye massager in the form of a mask, meant for winding down after a long day at the computer. It combines heating, vibration and a cold compress in a single device. The heat can be set to three levels, from about 40 to 55°C. According to the maker, the mask is intended to ease eye fatigue, headaches and puffiness and to help the wearer relax and rest, with regular use aimed at tired-looking eyes and trouble falling asleep.",
 "w": "For someone who stares at a screen all day and comes home with tired eyes, this is a kind way of saying take a break. It suits a mom on Mother's Day, a friend recovering from a stressful stretch, or anyone who enjoys wellness gadgets and quiet evenings at home.",
 "t": "ELAX 2.0 - RELAXING EYE MASK"
+},
+"aa7df43c52a0f763": {
+"d": "This is a set of 12 STX lacrosse balls, approved by the Canadian Lacrosse Association. Each ball is stamped for verification, is regulation size and is made of rubber. They are used for lacrosse practice and games, and their size and density also make them popular for massage and for easing sore muscles. They are also described as tough enough to serve as dog toys.",
+"w": "Lacrosse players always need extra balls for practice, so this dozen is a sensible present for a keen player at Christmas or a birthday. The balls also work for self-massage after workouts, which suits fitness fans and anyone active outdoors.",
+"t": "12 Official STX Lacrosse Balls"
 },
 "ac06685191f0b999": {
 "d": "A bench for locker rooms and pool sides, made from recycled plastic and assembled with stainless steel hardware. It is built to be solid and to cope with wet areas, and it is available in several lengths, with the option to cut it to size. Schools, clubs and sports centres have used this type of bench for years. Recycled plastic does not rot or rust like many other materials, which suits damp, busy places.",
@@ -703,6 +1138,11 @@
 "d": "A green batting mat for softball and baseball practice, made of high-strength synthetic turf that can handle cleats. A 5 mm foam backing adds comfort, and the mat is suited to both indoor and outdoor use. It is intended for batting practice, warm-ups and sessions inside batting cages, and it is described as unmarked, with no lines printed on it.",
 "w": "A good fit for a player or coach who trains regularly, as a Christmas or get-well present for someone back to the sport. It is a practical item, better for the committed batter than a casual fan.",
 "t": "Unmarked Softball Batting Mat"
+},
+"acb364b797d8c3bf": {
+"d": "A cover for round archery targets, made for targets with a diameter of 36 or 48 inches. It is 7 inches thick and suitable for bows up to 70 lbs. It is sold in the two sizes, 36 inch and 48 inch, so you choose the one matching your target. Because it is sold per size, the choice of 36 or 48 inch matters: pick the one that matches the target you already own so the cover sits properly and protects the face between sessions.",
+"w": "A useful extra for an archer with a target at home or at the club, for a birthday or Christmas. It is a niche item, so it only suits someone who already shoots, and the diameter must match their target.",
+"t": "Archery Target Cover"
 },
 "ad978e5c2f1d326c": {
 "d": "A hair dryer and straightener in one, from the WAU range, made for both wet and dry hair. It has three airflow speeds and five temperature settings, separate Dry and Wet modes, and an LCD display showing the settings. After 10 seconds without use it goes into standby and after 3 minutes it switches off, and it remembers the last settings you used. The brand says it saves styling time.",
@@ -724,10 +1164,20 @@
 "w": "A practical present for a woman who runs, trains or goes to the gym. It suits a birthday or Christmas, as long as you know her size and taste, since a bra is a very personal fit.",
 "t": "Shockproof sports bra for women"
 },
+"b04fd2d2cf5face0": {
+"d": "Hockey gloves with a traditional four-roll design for comprehensive protection, comfort and freedom of movement. They come in junior and senior sizes, so players of different ages and levels can use them. Dual-density foams reinforced with polyethylene inserts protect the fingers. The classic four-roll shape is a familiar build for hockey gloves, and the reinforced foam is there to take the impact of sticks and pucks during play.",
+"w": "A practical present for a hockey player at any level who needs new gloves; check the size and the junior or senior fit. Good as a Christmas gift for a young adult or an adult recreational player.",
+"t": "Winnwell Classic Pro Hockey Gloves"
+},
 "b13850316d3dae79": {
 "d": "A women's open back sports bra made of 85% nylon and 15% spandex, designed for small breasts. Elastics at the base provide support, there is no chest ring, and the fabric breathes and dries quickly. It is suited to yoga, running and the gym, and comfortable enough for every day. Colours are grey, sky blue and pink, in sizes S to XL.",
 "w": "A practical present for a woman who does yoga, runs or goes to the gym, as a thank-you or Christmas gift. Fit matters with sportswear, so check her size and support needs first. It suits someone you know well enough to choose for.",
 "t": "Women's Open Back Sports Bra"
+},
+"b17ddfa9d200e3f2": {
+"d": "An outdoor scoreboard from the Compact Varsity line, with 15-inch LED digits protected by screens that show all the basic game information. The cabinet is galvanised steel with a powder-coat finish, and it is controlled by a wireless remote with an internal rechargeable battery. It measures 8 feet by 4 feet by 8 inches, weighs 150 pounds and needs a 120 V, 20 amp supply.",
+"w": "This is equipment for a school, club or community field, not a personal present. It would suit a group of parents or a booster club buying for a team, or a coach who runs games outdoors and wants a proper scoreboard.",
+"t": "Exterior Scoreboard"
 },
 "b18ae1a4733f7058": {
 "d": "A portable oral irrigator from WAU with nine water delivery modes and UV sterilisation. It cleans plaque and food debris from hard-to-reach places, massages the gums and can be used around braces, implants and crowns. The body collapses and has a compartment for the nozzles, and the reservoir is the largest in the range, so it works at home and when travelling.",
@@ -754,6 +1204,16 @@
 "w": "A great fit for a baseball dad, coach or keen player who is building a backyard or club practice cage. It is a bigger, more practical gift, so check the size he needs before ordering it.",
 "t": "Baseball cage net"
 },
+"b2cf1b1f55513d2a": {
+"d": "The Warrior Covert QR7 Pro is a hockey stick available in youth, junior, intermediate and senior sizes. It has a low kick point and QR Edge Taper technology, which are meant to give a quick, stable release of the puck. The one-piece P.L. 188 construction uses Minimus Carbon 25 carbon fibre to combine light weight with strength for fast play on the ice.",
+"w": "A great present for a player who is serious about hockey and ready to upgrade their stick. Best for a birthday, as sizes range from youth to senior, so check the size of the player first.",
+"t": "Warrior Covert QR7 Pro Hockey Stick"
+},
+"b2e2888690225ed4": {
+"d": "The Jugs BP2 is a baseball pitching machine with six adjustment knobs. It can throw fast balls, split-finger pitches, curves to the left and right, and sliders. The machine has a 64 inch shipping height meant to give realistic down-firing release points, and digital speed adjustment lets the user set the speed with a turn of a knob. It is built for batting practice.",
+"w": "This is serious training equipment for a baseball coach, club or a dedicated player who wants batting practice without a partner. It is a big, expensive purchase, so it suits teams and families who share it rather than a casual gift.",
+"t": "Jugs BP2 Ball Machine"
+},
 "b384da7ab71e48fb": {
 "d": "A windbreak fabric for tennis courts, made from 10 oz vinyl-coated polyester mesh. It is durable and resistant to damage, and it blocks the wind and gives full privacy with no airflow. Besides indoor and outdoor tennis courts, it can be used for partition curtains, sports field covers and other jobs that need a solid screen. The mesh is vinyl coated, which helps it cope with sun, wind and rain over many seasons.",
 "w": "This is equipment for a club, school or facility, so it suits someone who manages a tennis court or sports ground, or a keen player who needs screening for a private court or practice area. It is a practical present for people who run sports venues.",
@@ -773,6 +1233,11 @@
 "d": "A set of colored foam balls with a soft foam core and a durable outer coating, so they can be used indoors or outdoors. They are easy to grip, squeeze and throw, need no inflating, and bounce less than a normal ball, which makes them safe for dodgeball-type games. They are suitable for all ages. The doll is easy to carry around for play and, with her bag, simple to tidy away again afterwards.",
 "w": "A good idea for a teacher, a coach or a parent who organizes games for kids. It makes a useful thank you for a gym teacher, and it works for a family with a big yard or a youth group.",
 "t": "Colored Foam Balls"
+},
+"b724a864eba29f9c": {
+"d": "Replacement runners for hockey skates, the Daoust SLM Carve, made for player skates that use the SLM Perfecta holder. They let a player swap out worn runners while keeping a precise fit and reliable performance on the ice, instead of replacing the whole skate. The runners are available in several finishes, so a player can choose the one that suits their style of play.",
+"w": "Only useful for a hockey player who owns skates with the SLM Perfecta holder, so check that first. For the right player it is a thoughtful, practical birthday present that keeps their skates in good shape.",
+"t": "Daoust SLM Carve Hockey Skate Runners"
 },
 "b778e121665d49e1": {
 "d": "A Smashball game in the style of Spikeball, made for outdoor play. The set includes a 35.5 cm target net, a pump, one 12 cm ball and two 9 cm balls, and a carrying bag. It is distributed by a company from Quebec. Teams bounce the ball off the target and take turns to return it, which suits a park, a beach or a backyard.",
@@ -794,6 +1259,11 @@
 "w": "This is equipment for a gym, school or club more than a personal present. It could be a generous thank-you from members or parents to a badminton club or coach who has been making do with worn-out posts, and it would be used at every training session.",
 "t": "Movable badminton posts"
 },
+"bafa83476b4a2f7d": {
+"d": "A pack of eight spring-loaded slalom training poles, 1.83 m tall and 3.8 cm across. They are made from shatterproof plastic and come with a long steel ground spike for use on natural grass. Rubber bases for hard surfaces are sold separately. They are meant for agility and footwork drills in football, soccer and rugby.",
+"w": "A useful birthday gift for a coach, a player or anyone who trains for speed and agility. It suits an active adult who likes working out outdoors, and a team captain could use it with friends at the local pitch.",
+"t": "Slalom Training Poles"
+},
 "bc33e475464c9ef8": {
 "d": "A classic rubber basketball for everyday use, indoors or outdoors. The sturdy rubber shell and precision inner winding help it keep its shape and last through plenty of games. It comes in sizes 5, 6 and 7 (27.5, 28.5 and 29.5 inches) and in several colour combinations, so players can choose a style. It is aimed at training, recreational play and beginners.",
 "w": "A dependable present for a teen or young adult who shoots hoops with friends or wants to practise at the park. It is not fancy, but it is the sort of thing a keen player uses all the time. Check the right size for the player before choosing.",
@@ -803,6 +1273,16 @@
 "d": "A compact mini exercise bike made to keep you moving at home or in the office. Its low, space-saving design fits under desks as low as 68.5 cm, or 27 inches, so you can pedal while you work or watch television. It takes very little room, so it can be stored away or moved from room to room or kept beside the sofa for a bit of movement during a film.",
 "w": "A useful gift for someone with a desk job who wants to move more, or for a housewarming where space is tight. It suits busy adults who find it hard to get to a gym.",
 "t": "Compact Mini Exercise Bike"
+},
+"bcbb8cc9fa19d9e7": {
+"d": "This is a set of full-height lockers, 72 inches tall, with a total unit size of 31 by 18 by 72 inches. It has three metal lockers, each compartment with a latch and three metal hooks with rounded ends, two on the sides and one at the bottom. The handle is recessed so a padlock can be attached, and the door has a magnet to stay closed. The finish is baked enamel paint, in a choice of three colours.",
+"w": "This is equipment for gyms, sports clubs, schools or workplaces, not a typical personal present. It would suit someone setting up a changing room or a club space, perhaps as a joint present for a new facility rather than for an individual.",
+"t": "Double locker set"
+},
+"bccc6ca148802ceb": {
+"d": "This 16 ft outdoor scoreboard is built for baseball and softball fields. It has shatter-resistant panels and bright LED digits that show home and guest scores, innings up to 19, balls, strikes and outs, plus hits and errors. Colours of the enclosure and digits can be customised, and there are several controller options, including a touchscreen and a wireless handheld unit.",
+"w": "A large item for a field, so it suits a league, school or club better than an individual. A baseball or softball fan who helps run a local team might love to see it at the ground, though it is more of a group project than a gift under the tree.",
+"t": "16 ft Outdoor Baseball and Softball Scoreboard"
 },
 "bdebb67f616985d6": {
 "d": "A compact hair comb with soft-tipped bristles and three tooth levels, designed to brush gently and massage the scalp. It suits all hair types, including fine, curly or coarse hair, and has a protective cap that keeps it clean. It is light enough to carry in a handbag or travel cosmetic bag. The different tooth levels are meant to handle tangles while still reaching the scalp, and the cap helps keep the bristles clean in a bag.",
@@ -814,10 +1294,20 @@
 "w": "A practical gift for a woman who plays dek hockey or similar sports and wants more protection, for a birthday. It is for a very specific player, so it works best when you know her sport and size.",
 "t": "Knapper AK5 Women's Protective Base Layer"
 },
+"c3354403f09d53bf": {
+"d": "A protective net system with aluminium posts in a green painted finish. The posts are installed in anchors, with 900mm anchors to be cast in concrete included, and can be rearranged as needed. Nets come in different sizes depending on the sport and the job the net has to do, such as stopping balls at a sports ground.",
+"w": "This is a piece of sports facility equipment rather than a personal gift, so it suits a club, a sporty family with a big garden or a coach. It can be a shared birthday present for fitness fans who like to play outdoors.",
+"t": "Protective net system with posts to anchor"
+},
 "c349fb04d35adcc9": {
 "d": "A home scalp massager called ATAMA with three modes: EMS, LED and vibration, so the strength of the current can be chosen for comfort. Two phototherapy lights, red and blue, are meant for scalp and hair care, and soft silicone bristles keep the touch gentle. It is designed for use at home to stimulate the scalp and look after hair health.",
 "w": "A pampering present for a mother, grandparent or friend who enjoys wellness routines and relaxing at home. It also makes a considerate get-well gift, as a scalp massage is a calm, comforting treat.",
 "t": "ATAMA - SCALP MASSAGER FOR HAIR GROWTH STIMULATION AND SCALP CARE"
+},
+"c4aecf90296cad60": {
+"d": "The Sherwood REKKER Morph Pro is a premium hockey stick offered in senior, intermediate, junior and youth sizes. It has a lightweight, responsive construction intended to support puck control and a quick shot release. Its Dual Carbon Frame build uses Blackline XXV carbon fibre with Mitsubishi Pyrofil for a balance of low weight, performance and durability, and Featherlite XT technology is used to reduce weight further.",
+"w": "A serious present for a committed hockey player who is ready to upgrade from a basic stick, and a real treat for a birthday. Make sure you pick the right size group, as it comes in youth through to senior.",
+"t": "Sherwood REKKER Morph Pro Hockey Stick"
 },
 "c4b05c7f8ea8b4b3": {
 "d": "A protective grille made to fit DEK hockey HP1 LDK helmets. It shields the face and eyes during hockey games, and an opening in the mesh at eye level gives a wider field of vision. It is offered in different sizes, Little, Average and Wide, and in black. It is a replacement or upgrade part, so it only works with the matching DEK helmet.",
@@ -834,6 +1324,21 @@
 "w": "A natural choice for a young hockey player at a birthday or Christmas, ideal for a child who is just starting out and needs a first proper stick. Active, outdoorsy families will see it get plenty of use in the driveway and at the rink.",
 "t": "Wooden Hockey Stick with ABS REVO Blade"
 },
+"c749f4e2522e63eb": {
+"d": "The OnDeck Sports Premium Series Softball Screen is a protective screen for softball training. It has a galvanized steel frame, a reinforced commercial-grade net and padding to absorb hits from fast batted balls. Pitchers, coaches and players can use it behind the plate or during soft toss and defensive drills. Wheel options make it easier to move around. It is sold with schools, academies and clubs in mind, so it is meant for repeated use over many practices rather than occasional backyard play.",
+"w": "This is equipment for a team, school or club, so it suits a coach or a softball family far better than a casual present. Giving it to a club or to a coach who runs lots of drills could be a generous gesture that the whole team benefits from.",
+"t": "Premium Series Softball Screen"
+},
+"c8e6ae8c9a74c1e9": {
+"d": "A gift card for a Canadian sports shop, which the recipient can use on exercise mats, strength training equipment or professional hockey gear. It never expires, can be used at any time and can be added to a digital wallet. It lets them choose what they need to improve their game. The card is guaranteed and has no expiry, so the recipient does not need to hurry, and there are no exceptions to that rule.",
+"w": "An easy answer for the sports fan or gym-goer in your life when you are unsure about sizes or brands. It works for a birthday, Christmas or thank-you, and lets them pick equipment that fits their training.",
+"t": "Sportdirect.ca gift card"
+},
+"c8e869ee2a6dbe88": {
+"d": "A 2-in-1 hair dryer and straightener from WAU, called SARA. It uses a high-speed 110,000 rpm motor that dries with airflow rather than heat, with five temperature settings and three speeds, split into wet and dry modes. Ionisation helps reduce static for a shiny finish, and a lock lets it fold as a dryer or open as a straightener.",
+"w": "Handy for someone who wants to style hair quickly, such as a student, a traveller or a busy parent. It is a useful wellness and grooming gift for a birthday, and suits anyone who likes one tool that does two jobs.",
+"t": "Perfect Hair"
+},
 "c904578313860a5f": {
 "d": "A pair of high jump posts of galvanised steel, 40 x 40 mm, with a 60 x 30 mm foot. They adjust in height from 1 m to 2 m, with an adhesive measuring tape starting at 1 m, and each post weighs 9 kg. Cleats hold a jumping bar or rope, and the T-shaped base uses the weight of the landing mattress to stay steady. School-level equipment.",
 "w": "This is training equipment for a school, club or athletics coach, so it suits a sporty person who has space to set it up. As a personal gift it is a stretch, though a keen high jumper or sports teacher could use it.",
@@ -849,6 +1354,26 @@
 "w": "A useful gift for someone who exercises or has tight muscles, or for a person recovering and wanting gentle relief at home. It is a low-cost, simple treat for fitness fans and homebodies.",
 "t": "EDX Massage Balls, Set of 2"
 },
+"cac8f039f5f73e88": {
+"d": "A set of beauty devices for styling and hair health. It includes a hair growth comb that stimulates blood circulation and helps strengthen hair follicles, and a cordless straightening iron that gives smoothness and shine without damaging the hair. It is put together as a trio for care and styling in one box.",
+"w": "A high-end present for someone who cares about her hair and likes trying new beauty tools, such as a partner, sister or friend. Best for a milestone birthday or Christmas, because it is a considered gift rather than a small treat.",
+"t": "Hair Growth & Style Trio"
+},
+"cb530d8bd39b6c05": {
+"d": "This set of four soccer corner flags has spring bases and weighted bases. The flags are about 60 inches tall and are suitable for indoor and outdoor use. When a player runs into one, the spring base bends on impact to help protect them from injury. They mark out the pitch corners for matches and training.",
+"w": "Corner flags are useful for anyone who runs a football pitch, such as a coach, a club volunteer or a parent who marks out a field for games. They are a practical present for an active, outdoorsy person rather than a surprise for the casual sports fan.",
+"t": "Set of 4 Flexible Corner Markers with Weighted Bases"
+},
+"cbdc2142df3c628e": {
+"d": "A football scoreboard with 15 inch LED numbers behind protective screens, showing home and visitor scores, a 'to go' figure up to 99 and a programmable timer up to 99:59. It is built for outdoor use from galvanized steel with a powder-coated finish, and includes a horn. A wireless remote controls it, and an optional rechargeable battery is available. It carries a 5-year limited warranty.",
+"w": "Made for clubs, schools and sports facilities, so it is less a personal gift and more a way to equip a team. For a football-loving coach or community organiser, it could be a memorable group present.",
+"t": "Football Scoreboard"
+},
+"cc07017855f4499e": {
+"d": "A flex surface mat for floor gymnastics and cheerleading. Its carpeted top provides grip, and seven mats make up a 42 by 42 foot surface. The flex system lets it roll up for easy storage. It is made from 26 oz carpet flame laminated to 2.2 lb density cross linked polyethylene foam for durable protection. The mats join up and roll away for storage, so a team can unroll a full practice surface and then pack it up again after training.",
+"w": "Obviously for a club, gym or a keen gymnast with a large space, so it is an organisation gift rather than a personal one. It could thank a coach, or equip a fitness fan who trains at home, though it is big and costly for that.",
+"t": "Mat flex surface mat"
+},
 "cd9df3525ed0b861": {
 "d": "An outdoor stand that holds up to nine golf clubs, made of rigid metal built for use outside. The synthetic turf base protects the clubs from scratches, and the stand is described as easy to put together and sturdy. It measures 19.7 by 10.1 by 28 inches, weighs 8.3 pounds and is black. It keeps clubs upright and organised near the practice area.",
 "w": "A useful gift for a golfer who practises at home or likes a tidy garage or backyard, for a birthday or a new house. It would please someone with a full set of clubs more than someone just starting out.",
@@ -859,6 +1384,16 @@
 "w": "A serious gift for someone with the space and the passion: a family with a big backyard or a community group building a court. For a milestone birthday of a lifelong volleyball player, it is the kind of present friends and relatives chip in on together.",
 "t": "Outdoor Volleyball Posts"
 },
+"cea41cc8f9653b83": {
+"d": "A mobile storage cart for gym floor covering sections. It has an exclusive roller support with a steel ball bearing design built into a four-wheel bearing setup, which increases the load capacity on each support and helps the floor sections go on and come off smoothly. The 8-inch non-marking wheels protect the floor beneath.",
+"w": "A fit for a school, sports hall or event venue that regularly lays down protective floor covering. It is a facility purchase rather than a personal gift, so it would be best as a thank-you or upgrade for a caretaker or an athletics department.",
+"t": "Floor Covering Cart"
+},
+"d193684339a2545b": {
+"d": "Hockey gloves from the Sherwood Rekker Morph 2 line, with a snug anatomical fit for mobility, dexterity and stick control. They come in junior and senior sizes for practices and games. The E-Lite protection system layers foams of different densities with polyethylene inserts for protection without too much bulk.",
+"w": "A useful present for a hockey player who has worn through the last pair, such as a teenager or young adult in a local league. It suits a birthday or Christmas gift, but make sure you know their size before ordering.",
+"t": "Sherwood Rekker Morph 2 Hockey Gloves"
+},
 "d1989eca67f5610c": {
 "d": "Colored foam balls that can be used indoors or outdoors, with a soft inner foam and a durable outer coating. They are easy to grip, squeeze and throw, need no inflation and give reduced bounce, so they are safe for practice and dodgeball-style games. They come in several sizes and colours, including a complete multicolour set.",
 "w": "A handy gift for a teacher, coach or family who likes casual games in the yard or gym. Because they are soft, they are safe to play with indoors. It works as a thank-you for a coach or as a fun group present for a sporty household.",
@@ -868,6 +1403,21 @@
 "d": "A set of 6 inch by 6 inch tiles made for quick installation and removal, inside or out. They are designed for sports field lines, and the grid surface drains water fast and dries quickly, so puddles are less of a problem. They also work on industrial, commercial and residential surfaces. Because the tablets are small and dry, they are easy to carry on a trip, and each one is a fresh single-use portion.",
 "w": "A functional gift for a coach, a facility manager or someone who sets up sports areas. It is a practical buy rather than a personal treat, so it fits best as a team or club purchase.",
 "t": "6\"x6\" Multi-Purpose Tiles"
+},
+"d3f90b4468fe8b89": {
+"d": "A protective target for a net cage, made of 18oz vinyl with eyelets on all four corners. It mounts directly to the net and prevents balls from perforating it. It is highly recommended for golf cages and is also useful in baseball cages, where it takes the impact of repeated hits and extends the life of the net.",
+"w": "A practical gift for a golfer or baseball player with a practice net at home, such as a birthday present for a keen player. It is an accessory rather than a standalone gift, so it only suits someone who already owns a net cage.",
+"t": "Net Protector Target"
+},
+"d49e26dc4dbe89cb": {
+"d": "An outdoor broomball stick made by hand in Canada from maple wood, from the Heritage Series with a new design. It is built to last for a long time and has a regular head. It is suited to amateur players and schools who play broomball on ice or outdoors, and the maple gives it a traditional look and a sturdy feel.",
+"w": "A fitting gift for someone who plays broomball, such as a sporty adult or an active older player who loves winter games. It is a specialist piece of equipment, so it is only right for a player. A good pick for outdoor and fitness fans.",
+"t": "Outdoor broomball stick in maple wood"
+},
+"d4fc50942b35ef3f": {
+"d": "A gym flooring trolley, a heavy cart for moving and storing rolled gym floor. It is built from square bar steel and measures 34 inches wide, 135.5 inches long and 64 inches high, with 5 inch wheels that have urethane coating so floors are not marked. Aluminium rollers, zinc-plated hardware and a painted finish complete a sturdy build. The roller blocks are 1 inch in diameter and 5.5 inches long, the rollers are 2.75 inches in diameter, and a lock pin and extra screws are supplied, so it is built for repeated use.",
+"w": "This is equipment for a gym, school or sports club rather than something for an individual, so it is a stretch as a personal present. It could be a practical thank-you or donation for a facility that handles a lot of flooring.",
+"t": "Gym Flooring Trolley"
 },
 "d5e6c5e580628049": {
 "d": "A protective pad for a trampoline, made from 1-3/8 inch polyethylene for maximum protection or 2 inch high-density polyurethane for extra comfort. Velcro attachments hold it in place, and the vinyl cover is 18 oz and reinforced with double nylon thread. It comes in blue, black, red, yellow or green, and is made to measure, with sizes listed from 6 by 12 feet and 7 by 14 feet. A quote is given within 48 hours.",
@@ -884,6 +1434,16 @@
 "w": "A sensible present for a coach, a PE teacher or a parent who trains with their kids, and good for anyone who wants to add drills to their own fitness routine. It suits someone who spends time on a field or in a garden, and can be handed over for a birthday or Christmas.",
 "t": "Mini Slalom Pole Set"
 },
+"d899eb7fecca5051": {
+"d": "A landing mat designed to absorb impact, using polyurethane foam combined with an air chamber structure and starting at 12 inches thick. It is manufactured in Quebec and is available in a range of thicknesses and sizes. The maker positions it for schools, sports centres and gymnastics facilities, where athletes land from height and need a forgiving, long-lasting surface underneath them.",
+"w": "This is professional gym equipment, so it is a gift for a gymnastics coach, a school or a club, rather than a personal present for one person. It could be a good group gift from a team or parents' committee to a facility.",
+"t": "Fall mat"
+},
+"db087d7245b9d94f": {
+"d": "LuminDuo is an at-home facial care set that pairs two devices: the MAMI microcurrent massager, which works across the whole face, and an AI eye care device aimed at the delicate area around the eyes. Together they are meant to address fine lines, wrinkles, puffiness, dullness and loss of firmness, using several technologies in one routine that can be done in your own bathroom or bedroom, without a salon visit.",
+"w": "A fit for someone who enjoys gadgets and a quiet skincare ritual at home. It would also make a pampering get-well present for a person who needs a bit of downtime, as long as they are interested in beauty devices and happy to use them regularly.",
+"t": "LuminDuo"
+},
 "db40583035b9fab7": {
 "d": "The Garmin Forerunner 265 is a connected running watch for runners who want to train with more insight. Its bright AMOLED display is easy to read, and the light build is comfortable for workouts and all-day wear. The watch reports on training readiness, training load and recovery, suggests a personalised workout each day and tracks sleep, heart rate and HRV status. Multi-band GPS with SatIQ technology takes care of positioning. It adds up to a detailed picture of how training is going and when to rest.",
 "w": "For the runner in your life, whether a teenager joining the cross-country team or an adult training for a first half marathon. It marks a birthday, graduation or anniversary with something they will wear daily, and the training guidance gives real help toward their next goal.",
@@ -894,10 +1454,20 @@
 "w": "A big gift for an active child who loves tumbling and cartwheels, or for a family wanting a soft place to practise at home. It suits a birthday or a shared family present and needs space to set up.",
 "t": "air track inflatable mat"
 },
+"dca5ef4202152216": {
+"d": "A compact, dense massage ball in red, 2.25 inches across, made for the spots that a hand or a larger roller cannot easily reach. This COREFX Recovery Ball is firm and small enough to press into a sore shoulder blade, a tight hip or the sole of a foot, so you can lean on it and work at a stubborn knot until it begins to ease. It is a simple, no-fuss tool for recovery at home or after a workout.",
+"w": "A sensible pick for someone who trains regularly, sits for long stretches or is getting over aches and stiffness. It works as a small get-well gesture or a Mother's Day extra for a person who likes looking after themselves at home, and it pairs well with a bigger wellness present.",
+"t": "Hidden Muscles Massage Ball"
+},
 "df2c36939d65d024": {
 "d": "A two-piece oral care kit that pairs the MORI 2.0 sonic toothbrush with the portable MIGA Pro water flosser. The brush cleans the enamel and massages the gums, and the flosser then reaches the spots a brush leaves behind. Together they form a complete routine for the morning and evening. The brand presents it as a professional-grade routine in one set.",
 "w": "A useful present for someone who travels, since the flosser is portable and the brush is easy to pack. It also fits a birthday or housewarming for anyone who takes their dental routine seriously and would like to upgrade it.",
 "t": "Dental Duo PRO"
+},
+"dfa0b107108795ec": {
+"d": "An inclined foam mat covered in washable 18 oz vinyl, which can be wiped clean with water and mild soap. It is anti-bacterial and flame-resistant, and the foam comes in low or high density in several sizes, such as 3 by 6, 4 by 6 and 5 by 7. It can be part of a foam play set, used to learn beginner gymnastics moves or for a regular exercise programme.",
+"w": "A specialised gift that only suits a gym, a school, a club or a family with a home gymnastics space. It is a large, costly piece of equipment, so it is a purchase to consider with care. Good for fitness-minded buyers.",
+"t": "Inclined Mat"
 },
 "dfe10ecbdc65d885": {
 "d": "Built for quarterbacks, receivers and defensive backs, these adult football shoulder pads keep a low, flat profile so protection stays discreet. A breathable yoke wraps all the way around for extra coverage in sensitive areas, while half-inch air management padding and foam shoulder channels cushion impacts. The front pivots to let the player move more freely, and the pads come in sizes from XS to XL, so you can match them to the wearer.",
@@ -908,6 +1478,11 @@
 "d": "A floor hockey set with two mini goals, two player sticks and a 2-inch soft foam ball. Each goal measures 32 inches wide, 21 inches high and 12 inches deep, with plastic poles and a polyester mesh. It is meant for children of all ages and for young hockey fans to play indoors or out. The mesh goals are lightweight and sized for casual play at home, so a game can start without much setup.",
 "w": "A good birthday or Christmas gift for an active child who loves hockey, since two goals and sticks let siblings or friends play together. The soft ball suits play around the house, and parents can join in too.",
 "t": "Floor Hockey Goal Set"
+},
+"e144edf645f0288a": {
+"d": "The OnDeck Sports Premium L-Screen replacement net is for protective screens used in baseball and softball practice. It fits Premium L-Screen frames, so a worn net can be replaced without changing the whole screen. The net is made of commercial-grade knotted twisted nylon with a stitched mesh and a reinforced border with rope. It is described as an economical way to extend the life of a screen, since only the net is replaced and the frame stays in use.",
+"w": "A spare part for coaches and teams that already own an L-Screen, so it is an unusual gift. It fits someone who runs baseball or softball training and wants to keep the equipment safe, perhaps as a thank-you for a coach.",
+"t": "Premium L-Screen Protective Screen Replacement Net"
 },
 "e1b754c202dad40c": {
 "d": "The Garmin fēnix 9 is a premium multisport GPS watch, here in the fēnix 9 Pro model, for athletes and adventurers who want one watch for training, outdoor trips and everyday wear. It brings together sports tracking across many activities, performance analysis tools for planning and reviewing training, and navigation and mapping for time outdoors. It has a high-resolution display and rugged construction, and comes in several sizes, colors and configurations.",
@@ -923,6 +1498,16 @@
 "d": "The Lenz Heat Glove 9.0 Finger Cap are heated mittens with a women's fit. A heating element wraps each finger from above and below, adding to the natural warmth of a mitten. They are built in two layers: a removable heated inner glove and a windproof, water-repellent goatskin overmitten, with PrimaLoft, Hipora and Lavalan European wool for warmth and breathability. Details include a goggle wiper on the thumb, reinforced leather inserts and safety loops. With Lenz rcB batteries, which are sold separately, the heat can be adjusted over Bluetooth in the free Lenz Heat App.",
 "w": "For a woman who skis or spends long winter days outdoors and whose hands are always cold, this is a generous birthday or Christmas present. Remember that the batteries are sold separately, so add them to make the gift ready to use.",
 "t": "Lenz 9.0 Women’s Heated Mittens"
+},
+"e4982ae5d45f3f05": {
+"d": "A round mat for pole fitness, made in two detachable parts and measuring 5 ft by 5 ft. It is 2 inches thick, high density polyurethane covered with 18 oz vinyl, and comes in a choice of colours such as blue, black and red. It is meant to cushion the floor under pole dancing exercise. The detachable parts make it easier to move and store than a single large block, and the vinyl cover gives the mat a firm, covered surface.",
+"w": "Suits someone who has taken up pole fitness and trains at home or runs classes. It is a larger, specialist present, good for a partner's birthday or an anniversary, and best when they already do the sport.",
+"t": "Round fitness pole mat"
+},
+"e51b9d53847692ca": {
+"d": "A composite hockey stick, the TPS Genesis Omega MK, sold in youth, junior, intermediate and senior sizes. Its mid-kick point lets a player load the shaft for strong, controlled shots. The build combines engineered elastomers and carbon fibres for light weight and durability, and the Xpand blade has a larger strike zone toward the toe for better feel when shooting and stickhandling.",
+"w": "A good present for a hockey player who needs a new stick, whether a teenager in a local league or an adult who plays on weekends. It is a birthday or Christmas gift that will actually get used, provided you check which size and flex the player prefers.",
+"t": "TPS Genesis Omega MK Hockey Stick"
 },
 "e563329b79fa7e9e": {
 "d": "A phototherapy mask for the hands, wrists and forearms that uses LED and infrared light. The maker lists red light at 630 nm, said to support skin renewal, improve texture and lighten age spots, and blue light at 415 nm, said to balance oil and soothe. It is aimed at rejuvenating the skin of the hands and reducing the look of age-related changes.",
@@ -944,6 +1529,16 @@
 "w": "Suits an adult woman who enjoys skincare routines, for a birthday or anniversary. It is a pricier, more personal choice than a cream, so it works best for someone who already likes beauty gadgets. The grandparents tag is a stretch, though an older skincare fan could enjoy it.",
 "t": "VIA GOLD - COMPLEX OF TECHNOLOGIES FOR REJUVENATION"
 },
+"e8881a8a79b3afb7": {
+"d": "A batting cage for baseball and softball training, aimed at backyards, schools, youth leagues, sports clubs and high-performance facilities. The complete system includes the frame, netting, anchor sleeves and the installation hardware, and it offers several installation options. The netting is professional-grade nylon, built for regular practice.",
+"w": "A big, impressive present for a family or team with a keen baseball or softball player. It suits a coach, a club or parents who want practice at home, so it works best as a shared gift rather than a small token.",
+"t": "Universal Batting Cage"
+},
+"eb81daca3136ae65": {
+"d": "An outdoor scoreboard for baseball and softball fields. It has impact resistant panels and high quality components for durable use at outdoor facilities. High intensity LED digits stay visible from different angles and long distances, and the board shows home and visitor scores. It is a fixed piece of sports facility equipment, built to stay outdoors and keep the score visible to players and spectators alike.",
+"w": "A gift for a club, league or school rather than an individual. It suits a sports organisation, or a volunteer who looks after a local baseball or softball field, and it is a practical thank you for a team that plays outdoors.",
+"t": "Outdoor Baseball and Softball Scoreboard"
+},
 "ecc10c3955c8911c": {
 "d": "A compact electric shaver called HIGE, with two floating heads that follow the contours of the face. It is slim at 28 mm thick and light enough for travel, with an ergonomic body that does not slip in the hand. The IPX7 waterproof rating allows wet or dry shaving. A digital display shows its status, and a lock on the power button stops it switching on in a bag or pocket.",
 "w": "A practical gift for a man who wants a small shaver for travel or the gym bag, for a thank-you, a birthday or a new home. The lock function and slim shape make it easy to take on trips.",
@@ -959,6 +1554,16 @@
 "w": "A strong present for a committed hockey player, whether a teenager or an adult, for a birthday or a new season. Choosing the right size and flex matters, so it helps to know what the player already uses.",
 "t": "Sherwood REKKER Morph Pro Hockey Stick"
 },
+"efadc46a875ad7a6": {
+"d": "A cast iron throwing weight for outdoor throws, usable by individuals or with a coach, for training that needs nothing more than space and a good arm. The solid, simple shape gives a reliable grip, and it is meant to build strength and improve coordination. The listing says it works for beginners and experienced athletes alike, as it can adapt to their level.",
+"w": "A practical choice for an athlete or a fitness enthusiast who trains outside, such as someone into track and field or strength work. It is a niche piece of kit, so it suits a person who already throws or wants to start.",
+"t": "Cast Iron Throwing Weight"
+},
+"f0a8d08145786cdf": {
+"d": "The OnDeck Sports Sentinel L-Screen is an L-shaped protective screen that guards pitchers during baseball and softball training. Its durable design is made to stop balls hit hard back at the pitcher, so batting practice can go on with less risk. It is aimed at coaches, teams and serious players who train with live pitching.",
+"w": "This is training gear, so it suits a baseball or softball coach, a team or a family with a keen young player who practises at home. It is more of a club purchase than a housewarming gift, and it only makes sense for someone who plays.",
+"t": "Sentinel L-Screen Pitcher Protective Screen"
+},
 "f2013e14e1d07bb5": {
 "d": "The Softmax PW253 are adjustable ice skates for girls in a black and jade colourway. Because the size can be changed, one pair covers several shoe sizes and grows along with the child: XS runs from Y10 to Y13, S from Y13 to JR3 and M from JR3 to JR6. Inside, a fur lining keeps feet warm and soft on cold rinks and ponds. The blades are stainless steel for smooth, durable gliding. A sensible choice for children who are still growing quickly.",
 "w": "A great birthday gift for a girl who is learning to skate or keeps outgrowing her old pair. Parents will appreciate that the adjustable fit lasts more than one winter, and the warm lining makes long afternoons at the rink more comfortable. Lovely for a winter birthday.",
@@ -973,6 +1578,16 @@
 "d": "A speed skating mat made of open-cell urethane foam, available in 8 inch or 12 inch thickness. The 8 inch version has a soft absorbent foam on one side and a firmer one on the other, rated 140N and 240N, while the 12 inch version has a honeycomb centre built to the standards of most federations' competitions. It is equipment for a rink or training space.",
 "w": "Not a typical personal gift, but one that could suit a speed skating club or a coach setting up a safe training area. It is for people who run or take part in organised skating.",
 "t": "speed skating mat"
+},
+"f36ac6c6b2e9a40f": {
+"d": "These colored foam balls have a soft foam core and a durable outer coating, so they can be used indoors or outdoors. They are easy to grip, squeeze and throw, need no inflation, and have reduced bounce, which makes them safe for dodgeball-style games. They come in several sizes and colours, including a complete set. The balls come in sizes from small to large and in many colours, so they can be used for throwing games, catching practice or simply for a lively session in a hall.",
+"w": "A fun group present for a family, a classroom or a team that likes games. They suit casual play at a party or gym, and since they are soft, they are a safe choice for all ages. Good for a thank-you gift to a coach or teacher.",
+"t": "Colored Foam Balls"
+},
+"f4063ac222186426": {
+"d": "A complete hockey set from Dom Excel with 10 player sticks and 2 goalie sticks in blue and red, so two teams can be equipped at once. It also includes 2 pucks and 2 balls for ball hockey or cosom hockey. The handles are polyethylene with a fiberglass tube and paddle, and the poles are 45 inches long, which the maker rates as ideal for ages 7 to 10.",
+"w": "A great present for a family, school class or group of friends who want to play hockey together, since there are enough sticks for two teams. Best for children of 7 to 10, at a birthday or Christmas. A shared gift more than a personal one.",
+"t": "Dom Excel Complete Hockey Set"
 },
 "f4926bf68ce8fa82": {
 "d": "This is a compact outdoor scoreboard built for sports grounds. It has 15-inch LED digits behind protective screens, shows the basic game information, and sits in a galvanized steel cabinet with a powder coat finish. A wireless remote with a rechargeable internal battery runs it. The unit measures 8 by 4 feet, weighs 150 pounds and needs a grounded 120 V circuit. It can be set up for baseball, hockey, basketball, volleyball and other sports, and the colour and sport can be chosen.",
@@ -1019,6 +1634,21 @@
 "w": "A useful present for a man who spends winters skiing, snowmobiling or standing at the side of a rink and always complains about cold hands. It suits a Christmas, birthday or thank-you gift for someone outdoorsy, but the batteries are bought separately, so plan for that.",
 "t": "Lenz 9.0 Men’s Heated Lobster Gloves"
 },
+"f9e9b3a4dfd7ee63": {
+"d": "A mobile storage cart for gym floor covering sections. It has an exclusive roller support with a steel ball bearing design in a 4-wheel bearing setup, which increases the load capacity on each support and makes installing and retrieving each floor section smoother. It also adds robustness to the rack.",
+"w": "This is equipment for a gym, school or sports hall that lays out floor covering, so it suits a facility manager rather than an individual. It might be a joint gift or an investment for a sports organisation.",
+"t": "Floor Covering Cart"
+},
+"fa426152543c7fb2": {
+"d": "The OPROtec Knee Protection with Stabilizer is a knee support with a hingeless design. It is meant for cartilage injuries, mild arthritis, collateral ligaments and patellar tracking, and gives thermal compression, integrated stabilizers and an open patella. It is described as ideal for recovery after an injury or surgery.",
+"w": "A knee support is a practical get-well gift for someone recovering from an injury or an active person who strains their knees in sport. It suits fitness fans and anyone who needs support, though it is best given when you know the need.",
+"t": "OPROtec Knee Protection with Stabilizer"
+},
+"fb9a1de894aeaafd": {
+"d": "An outdoor scoreboard built for baseball and softball fields, with impact-resistant panels and a durable build for outdoor sports facilities. High-intensity LED digits remain visible from different angles and over long distances. It shows home and visitor scores for up to nine innings, total runs, and balls, strikes and outs. An optional display in the upper right corner can show the batter, the last play, pitch count or game time.",
+"w": "This is not a personal gift but a piece of equipment for a club, school or league that runs baseball or softball games. It could be a generous group present or a purchase for a coach, but it would be an unusual choice for a teenager.",
+"t": "Outdoor Baseball and Softball Scoreboard"
+},
 "fba9316968f349a0": {
 "d": "Ball hockey shoes from Knapper, the AK7 V2, designed for ball hockey and dek hockey. The outsole is described as ultra grip, giving traction on indoor and outdoor surfaces for quick changes of direction. The construction is meant to be durable for demanding players. The grip is meant to work on both indoor floors and outdoor surfaces, and the protection built into the shoe suits players who play often.",
 "w": "A useful gift for a teenager or young adult who plays ball hockey regularly and needs proper footwear. It is best for someone who already plays, since sport-specific shoes need to match the person. It suits Christmas or a birthday.",
@@ -1029,10 +1659,20 @@
 "w": "A good gift for a sporty family or a kid who plays volleyball and wants a proper net at the cottage or in the backyard. Give it for a birthday at the start of summer, or at Christmas together with a ball, ready for the first warm weekend.",
 "t": "Outdoor Volleyball Net"
 },
+"fc9948b03409867b": {
+"d": "A complete catcher's gear set from Optimus, the Champion Plus. It includes a hockey-style catcher's helmet and a protective chest piece, along with the rest of the pieces needed behind the plate. It is designed for protection, comfort and good mobility, so a catcher can squat and throw freely while protected.",
+"w": "A gift for a baseball or softball player who has just taken up the catcher's position, perhaps for a birthday or at the start of a season. It only suits someone who plays, and it is a fairly large purchase, so check size and level first.",
+"t": "Optimus Champion Plus Catcher’s Gear Set"
+},
 "fcc4e542c0d07816": {
 "d": "The LED MASK 3.0 is a phototherapy face mask for home use. Its main selling point is deep infrared light at 1070 nm, alongside other light types, which the maker says reaches well below the surface and supports lymphatic drainage. The brand also links it to a smooth, glowing finish often described as glazed donut skin.",
 "w": "For someone who loves skincare gadgets and a home wellness routine, a light mask is a treat they may not buy themselves. It suits a birthday for a young adult or adult who is curious about beauty technology.",
 "t": "Perfect harmony of care"
+},
+"fd773a2fd8b2fcd8": {
+"d": "The Sherwood Code Photon 1 is a pair of hockey gloves built for protection, mobility and stick control, in junior and senior sizes. They have a tapered fit that follows the fingers and the back of the hand, and a flared cuff for wrist movement. The E-Lite Pro+ system uses a multilayer build with polyethylene inserts and a moulded plate to absorb impacts, while the Pro-Feel palm gives grip and the Flex Lock thumb helps prevent hyperextension.",
+"w": "A solid gift for a hockey player, whether a young player or an adult, for Christmas or a birthday. Gloves wear out, so a new pair is useful, but check the size and the level before buying.",
+"t": "Sherwood Code Photon 1 Hockey Gloves"
 },
 "fe38d8510ea228ff": {
 "d": "The AK4 smooth black pads are made for DEK hockey, the version of the game played on foot. They are designed for players who often go down on the ground, giving good support while protecting the knees and legs. The smooth surface comes in black only. They are adult player pads and are offered in sizes 11 to 16, so it is important to pick the right size for the person who will wear them. A straightforward piece of protective gear for regular games.",
