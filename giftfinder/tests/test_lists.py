@@ -101,7 +101,7 @@ def test_home_showcase_follows_the_calendar(tmp_path):
     assert home.count('class="show-tile"') >= 3 and 'data-show="sign"' in home and 'href="/blog/en/' in home
     assert "post-card" not in top and low.count("post-card") == 4 and "<svg" in top    # the newest articles go to the bottom of the page
     # the campaign strip stands above the occasion banner and leads to the campaign list; no strip where a country has too few
-    assert home.index('class="show-deal" href="/gb/gifts/deals/"') < home.index('class="show-hero"') and "up to 29% off" in home
+    assert home.index('class="show-tiles"') < home.index('class="show-hero"') < home.index('class="show-deal" href="/gb/gifts/deals/"') and "up to 29% off" in home
     deals = (tmp_path / "gb" / "gifts" / "deals" / "index.html")
     assert deals.exists() and "show-deal" not in (tmp_path / "home" / "de.html").read_text(encoding="utf-8")
     fr = (tmp_path / "home" / "fr.html").read_text(encoding="utf-8")                    # no list pages in France: guides only

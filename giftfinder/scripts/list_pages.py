@@ -128,8 +128,9 @@ def sign_of(day):
 
 
 def showcase(cc, lang, pages, h1_of, intro_of, articles, pics, today, up, ui=None):
-    """The banners under the search bar of a country's home page: the campaign products (when the country
-    has enough of them), the next dated occasion (to its gift list), tiles to its guide, the sign of the month, a guide from around the world and a budget list,
+    """The banners under the search bar of a country's home page: tiles to the occasion's guide, the sign
+    of the month, a guide from around the world and a budget list, the next dated occasion (to its gift list), the campaign
+    products (when the country has enough of them),
     and, for the bottom of the page, the newest blog articles. Returns (banners html, blog html).
     Built at export time, so the weekly run keeps it current."""
     S = dict(zip(("coming", "see", "k_guide", "k_sign", "k_world", "k_budget", "new", "all"), SHOW.get(lang, SHOW["en"])))
@@ -137,13 +138,13 @@ def showcase(cc, lang, pages, h1_of, intro_of, articles, pics, today, up, ui=Non
     lid = OCCASION_LIST.get(up["occasion"], "birthday")
     if (cc, lid, None) not in pages:
         lid = next((x for x in ("birthday", "for-her", "for-him") if (cc, x, None) in pages), None)
-    parts, used = [], set()
+    parts, used, strip = [], set(), ""
     deal = pages.get((cc, "deals", None))
-    if deal:                                     # the campaign strip, above the occasion banner (vouchers only, no reduced price:
+    if deal:                                     # the campaign strip, under the occasion banner (vouchers only, no reduced price:
                                                  # the line's first part, "143 gifts on offer")
         thumbs = "".join(f'<span class="sd-pic"><img src="{esc(r["image"])}" alt="" loading="lazy" onerror="this.parentNode.remove()">{off_badge(r)}</span>'
                          for r in sorted((r for r in deal["results"] if r.get("image")), key=lambda r: -((r.get("deal") or {}).get("off") or 0))[:8])
-        parts.append(f'<a class="show-deal" href="{deal["url"]}" data-show="deals"><span class="sd-icon" aria-hidden="true">{icons.use("deal")}</span>'
+        strip = (f'<a class="show-deal" href="{deal["url"]}" data-show="deals"><span class="sd-icon" aria-hidden="true">{icons.use("deal")}</span>'
                      f'<span class="sd-text"><span class="sd-kicker">{esc(ui["deal"])}</span><strong class="sd-title">{esc(h1_of(cc, "deals", None))}</strong>'
                      f'<span class="sd-sub">{esc(fill(ui["deal_stats"] if deal["off"] else ui["deal_stats"].split(",")[0], n=deal["n"], off=deal["off"]))}</span></span>'
                      f'<span class="sd-pics" aria-hidden="true">{thumbs}</span><span class="sd-cta">{esc(S["see"])} →</span></a>')
@@ -176,8 +177,10 @@ def showcase(cc, lang, pages, h1_of, intro_of, articles, pics, today, up, ui=Non
     if budget:
         tile(pages[budget]["url"], S["k_budget"], h1_of(*budget),
              f'<span class="st-cover" aria-hidden="true">{art.svg("budget-" + budget[1], "piggy")}</span>', "budget")
-    if tiles:
-        parts.append(f'<div class="show-tiles">{"".join(tiles)}</div>')
+    if tiles:                                    # the guides first, then the occasion, then the campaign strip
+        parts.insert(0, f'<div class="show-tiles">{"".join(tiles)}</div>')
+    if strip:
+        parts.append(strip)
     week, group_of = today.isocalendar()[1], {i: g for g, ids in blog_pages.GROUPS for i in ids}
     ranked = sorted((a for a in articles if a["id"] not in used),           # newest first, news before guides of the same day; the rest take turns by week
                     key=lambda a: (a.get("date", ""), a.get("kind") == "news", (blog_pages.hue(a["id"]) + week * 37) % 360), reverse=True)
