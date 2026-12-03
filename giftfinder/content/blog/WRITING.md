@@ -30,7 +30,8 @@ article (the weekly job writes one a week) and for its translations.
 
 ## Translations (content/blog/<lang>/<id>.md, same file name)
 
-Languages: de, nl, fr, pl, it, es (Spain), sv, fi, da, pt (Brazil), ro.
+Languages: de, nl, fr, pl, it, es (Spain), sv, fi, da, pt (Brazil), ro, tr (Turkish; written
+and kept complete, but only built once Türkiye is in ACTIVE_COUNTRIES).
 
 * A natural rewrite as a native lifestyle writer would put it, not word for word; same
   sections, same facts, about the same length. Use the form of address of the language's
@@ -42,7 +43,7 @@ Languages: de, nl, fr, pl, it, es (Spain), sv, fi, da, pt (Brazil), ro.
   unique within the language.
 * `[[search ... | Button]]`: keep everything before the `|`, translate the button. The one
   exception is `max`: it is a price in the currency of the language's main country, so scale
-  it (EUR as USD; DKK and SEK x10; PLN x4; RON and BRL x5) and name the same figure on the
+  it (EUR as USD; DKK and SEK x10; PLN x4; RON and BRL x5; TRY x40) and name the same figure on the
   button.
 * `[text](blog:<id>)`: keep the `(blog:<id>)` part and the order, translate the text.
 * Keep `## FAQ` with three `###` questions ending in "?".

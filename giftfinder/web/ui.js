@@ -28,7 +28,7 @@ const PAGE = 36;
    (/de/geschenke/fuer-papa/: {fixed, root, sel}) open in their own country, and a list starts with
    its search (sel) already run; its products are also in the HTML, for search engines. */
 const BLOG = window.BLOG || null;
-const BLOG_LANGS = ["en", "de", "nl", "fr", "pl", "it", "es", "sv", "fi", "da", "pt", "ro"];
+const BLOG_LANGS = ["en", "de", "nl", "fr", "pl", "it", "es", "sv", "fi", "da", "pt", "ro", "tr"];
 const BLOG_WORD = { sv: "Blogg", fi: "Blogi" };
 const ON_PRODUCT = !!(BLOG && BLOG.product);             // a product page of its own (it has our own texts)
 const BASE = ON_PRODUCT ? BLOG.root : BLOG ? location.pathname : "/", TITLE0 = BLOG && !ON_PRODUCT ? document.title : "giftdetect.com";   // where "back" returns to

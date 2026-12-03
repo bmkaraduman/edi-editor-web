@@ -57,7 +57,8 @@ def test_markdown_subset():
 def test_build_writes_pages_with_alternates(tmp_path):
     render = lambda lang, head, html, cfg: f'<html lang="{lang}"><head>{head}</head><body>{html}</body></html>'
     assert blog_pages.build(str(tmp_path), render) == "sitemap-blog.xml"
-    langs = list(DATA)
+    langs = list(blog_pages.load(shown=blog_pages.ACTIVE_COUNTRIES))      # a language is built once a country that speaks it is shown
+    assert not (tmp_path / "blog" / "tr").exists() or "TR" in blog_pages.ACTIVE_COUNTRIES
     for lang in langs:
         page = (tmp_path / "blog" / lang / "index.html").read_text(encoding="utf-8")
         assert f'<html lang="{lang}">' in page and page.count("post-card") == len(DATA[lang])
@@ -67,4 +68,4 @@ def test_build_writes_pages_with_alternates(tmp_path):
         assert art.count('rel="alternate" hreflang=') == len(langs) + 1          # every language + x-default
         assert '"@type": "BlogPosting"' in art and 'class="blog-cta"' in art
     sitemap = (tmp_path / "sitemap-blog.xml").read_text(encoding="utf-8")
-    assert sitemap.count("<url>") == sum(len(a) + 1 for a in DATA.values())
+    assert sitemap.count("<url>") == sum(len(DATA[l]) + 1 for l in langs)

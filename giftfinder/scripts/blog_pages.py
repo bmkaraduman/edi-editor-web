@@ -14,20 +14,24 @@ import json
 import os
 import re
 import shutil
+import sys
 import urllib.parse
 from datetime import date, timedelta
 
 import art
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+from app.config import ACTIVE_COUNTRIES, COUNTRIES  # noqa: E402
+
 SITE = "https://giftdetect.com"
 CONTENT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "content", "blog")
 # the languages of the countries the site shows; a blog page opens the search in its language
 LANG_COUNTRY = {"en": "US", "de": "DE", "nl": "NL", "fr": "FR", "pl": "PL", "it": "IT", "es": "ES", "sv": "SE",
-                "fi": "FI", "da": "DK", "pt": "BR", "ro": "RO"}
+                "fi": "FI", "da": "DK", "pt": "BR", "ro": "RO", "tr": "TR"}
 LOCALE = {"en": "en_US", "de": "de_DE", "nl": "nl_NL", "fr": "fr_FR", "pl": "pl_PL", "it": "it_IT", "es": "es_ES",
-          "sv": "sv_SE", "fi": "fi_FI", "da": "da_DK", "pt": "pt_BR", "ro": "ro_RO"}
+          "sv": "sv_SE", "fi": "fi_FI", "da": "da_DK", "pt": "pt_BR", "ro": "ro_RO", "tr": "tr_TR"}
 LANG_NAME = {"en": "English", "de": "Deutsch", "nl": "Nederlands", "fr": "Français", "pl": "Polski", "it": "Italiano",
-             "es": "Español", "sv": "Svenska", "fi": "Suomi", "da": "Dansk", "pt": "Português (Brasil)", "ro": "Română"}
+             "es": "Español", "sv": "Svenska", "fi": "Suomi", "da": "Dansk", "pt": "Português (Brasil)", "ro": "Română", "tr": "Türkçe"}
 EMOJI = {"christmas-gift-ideas": "🎄", "secret-santa-gifts": "🎅", "gifts-for-dad": "👔", "gifts-for-mom": "💐",
          "valentines-day-gifts": "❤️", "birthday-gifts-for-her": "🎂", "birthday-gifts-for-him": "🎉", "gifts-for-teenagers": "🎧",
          "gifts-for-grandparents": "👵", "new-baby-gifts": "🍼", "housewarming-gifts": "🏡", "anniversary-gifts": "💑",
@@ -74,6 +78,7 @@ T = {
     "da": {"blog": "Blog", "title": "Gaveguides og gaveideer", "intro": "Praktiske gaveguides til enhver anledning og enhver type person, hver med en direkte vej ind i gavesøgningen.", "read": "Læs guiden →", "min": "{n} min læsning", "related": "Flere gaveguides", "cta": "Find passende gaver →", "home": "Gavesøgning", "lead": "Find en gave med det samme"},
     "pt": {"blog": "Blog", "title": "Guias de presentes e ideias de presente", "intro": "Guias de presentes práticos para cada ocasião e cada tipo de pessoa, cada um com acesso direto à busca de presentes.", "read": "Ler o guia →", "min": "{n} min de leitura", "related": "Mais guias de presentes", "cta": "Encontrar presentes ideais →", "home": "Busca de presentes", "lead": "Encontre um presente agora"},
     "ro": {"blog": "Blog", "title": "Ghiduri de cadouri și idei de cadouri", "intro": "Ghiduri practice de cadouri pentru orice ocazie și orice tip de persoană, fiecare cu acces direct la căutarea de cadouri.", "read": "Citește ghidul →", "min": "{n} min de citit", "related": "Alte ghiduri de cadouri", "cta": "Găsește cadouri potrivite →", "home": "Căutare cadouri", "lead": "Găsește un cadou acum"},
+    "tr": {"blog": "Blog", "title": "Hediye rehberleri ve hediye fikirleri", "intro": "Her özel gün ve her tarz insan için pratik hediye rehberleri; her birinden doğrudan hediye aramasına geçebilirsin.", "read": "Rehberi oku →", "min": "{n} dk okuma", "related": "Diğer hediye rehberleri", "cta": "Uygun hediyeleri bul →", "home": "Hediye arama", "lead": "Hemen bir hediye bul"},
 }
 # picks: heading of the products under an article; view: their button; g_*: the groups of the index; toc: the article's contents
 _MORE = {
@@ -89,6 +94,7 @@ _MORE = {
     "da": ("Gaver, der passer til denne guide", "Se", "Gaveguides", "Gaver efter stjernetegn", "Gaveskikke verden over", "I denne guide"),
     "pt": ("Presentes que combinam com este guia", "Ver", "Guias de presentes", "Presentes por signo", "Presentes e costumes pelo mundo", "Neste guia"),
     "ro": ("Cadouri potrivite cu acest ghid", "Vezi", "Ghiduri de cadouri", "Cadouri în funcție de zodie", "Cadouri și obiceiuri din lume", "În acest ghid"),
+    "tr": ("Bu rehbere uygun hediyeler", "İncele", "Hediye rehberleri", "Burçlara göre hediyeler", "Dünyada hediye gelenekleri", "Bu rehberde"),
 }
 for _l, _v in _MORE.items():
     T[_l].update(zip(("picks", "view", "g_guides", "g_zodiac", "g_world", "toc"), _v))
@@ -96,7 +102,7 @@ for _l, _v in _MORE.items():
 _NEWS = {"en": ("Gift news", "Sources"), "de": ("Aktuelles rund ums Schenken", "Quellen"), "nl": ("Cadeaunieuws", "Bronnen"), "fr": ("Actualités cadeaux", "Sources"),
          "pl": ("Aktualności prezentowe", "Źródła"), "it": ("Notizie dal mondo dei regali", "Fonti"), "es": ("Actualidad de regalos", "Fuentes"),
          "sv": ("Presentnyheter", "Källor"), "fi": ("Lahjauutiset", "Lähteet"), "da": ("Gavenyheder", "Kilder"), "pt": ("Notícias de presentes", "Fontes"),
-         "ro": ("Noutăți despre cadouri", "Surse")}
+         "ro": ("Noutăți despre cadouri", "Surse"), "tr": ("Hediye haberleri", "Kaynaklar")}
 for _l, _v in _NEWS.items():
     T[_l].update(zip(("g_news", "sources"), _v))
 SEARCH_KEYS = {"gender", "age", "occasion", "personality", "category", "max", "min"}
@@ -124,12 +130,13 @@ def parse(path):
     return meta
 
 
-def load(content=CONTENT):
-    """{lang: [article, ...]} in a stable order (EMOJI's topic order, then by id)."""
+def load(content=CONTENT, shown=None):
+    """{lang: [article, ...]} in a stable order (EMOJI's topic order, then by id).
+    shown: only the languages spoken in these countries (the build leaves out a language no country on the site speaks)."""
     out = {}
     for lang in LANG_COUNTRY:
         d = os.path.join(content, lang)
-        if not os.path.isdir(d):
+        if not os.path.isdir(d) or (shown is not None and not any(COUNTRIES[cc]["lang"] == lang for cc in shown)):
             continue
         arts = [parse(os.path.join(d, n)) for n in sorted(os.listdir(d)) if n.endswith(".md")]
         if arts:
@@ -430,7 +437,7 @@ def build(dest, render, engine=None, links=None):
     """Write every blog page with `render(lang, head_html, blog_html, blog_cfg) -> full page`.
     With the search engine (and links: {product id: shop link}) an article ends with the products its search finds.
     Returns the sitemap file name (to add to sitemap.xml) or None when there is no content."""
-    data = load()
+    data = load(shown=ACTIVE_COUNTRIES)
     if not data:
         return None
     langs = list(data)

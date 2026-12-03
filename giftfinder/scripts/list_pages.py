@@ -83,7 +83,7 @@ BY_ID = {l[0]: l for l in LISTS}
 BUDGET_LISTS = ["christmas", "birthday", "for-her", "for-him", "for-mom", "for-dad", "for-kids"]
 TIERS = {"USD": [25, 50, 100], "EUR": [25, 50, 100], "GBP": [20, 40, 80], "CAD": [30, 60, 120], "AUD": [30, 70, 150],
          "CHF": [25, 50, 100], "PLN": [100, 200, 400], "SEK": [250, 500, 1000], "DKK": [200, 400, 750],
-         "BRL": [100, 200, 500], "RON": [100, 250, 500]}
+         "BRL": [100, 200, 500], "RON": [100, 250, 500], "TRY": [1000, 2000, 4000]}
 # English reads "shops in the United Kingdom"; "mum" outside North America
 EN_COUNTRY = {"US": "the United States", "GB": "the United Kingdom"}
 MUM = {"GB", "IE", "AU"}
@@ -108,6 +108,7 @@ SHOW = {
     "da": ("Snart er det tid", "Se gaverne", "Gaveguide", "Månedens stjernetegn", "Fra hele verden", "Til det lille budget", "Nyt på bloggen", "Alle gaveguides", "Vis alle"),
     "pt": ("Está chegando", "Ver os presentes", "Guia de presentes", "O signo do mês", "Pelo mundo", "Para gastar pouco", "Novidades do blog", "Todos os guias", "Mostrar tudo"),
     "ro": ("În curând", "Vezi cadourile", "Ghid de cadouri", "Zodia lunii", "Din lume", "Pentru buget mic", "Noutăți pe blog", "Toate ghidurile", "Arată tot"),
+    "tr": ("Yaklaşıyor", "Hediyelere bak", "Hediye rehberi", "Ayın burcu", "Dünyadan", "Küçük bütçeye", "Blogda yeni", "Tüm hediye rehberleri", "Tümünü göster"),
 }
 OCCASION_LIST = {"christmas": "christmas", "valentines": "valentines", "mothers_day": "for-mom", "fathers_day": "for-dad"}
 # (month, day) a sign starts on, in calendar order; Capricorn runs over the new year
@@ -279,7 +280,7 @@ def build(dest, render, engine, links, shown, countries, format_price):
     shown: the countries with products;  countries: app.config.COUNTRIES."""
     texts = load()
     shown = [cc for cc in shown if countries[cc]["lang"] in texts]
-    blog = blog_pages.load()
+    blog = blog_pages.load()                 # only the languages of the shown countries are used below
     blog_by = {lang: {a["id"]: a for a in arts} for lang, arts in blog.items()}
 
     # 1) run every list's search in every country --------------------------------------

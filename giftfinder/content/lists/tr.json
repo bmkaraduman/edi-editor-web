@@ -1,0 +1,339 @@
+{
+  "root": "hediyeler",
+  "under_slug": "{n}-tl-alti",
+  "under_h1": "{h1} {price} altı",
+  "under_description": "{h1} {price} altı: {country} mağazalarından {n} fikir, kişiye ve vesileye uyum sırasına göre listelendi.",
+  "home": {
+    "title": "Hediye bulucu: {country} mağazalarından hediye fikirleri | giftdetect.com",
+    "description": "giftdetect.com'a hediyenin kime olduğunu, vesileyi, kişiliği ve bütçeni söyle; {country} mağazalarından sana uygun hediye fikirlerini görsün.",
+    "h1": "Doğru hediyeyi saniyeler içinde bul",
+    "sub": "Kime alacağını, vesileyi ve kişiliğini seç. giftdetect.com {country} mağazalarının ürünlerini tarar ve en uygun olanları sıralar."
+  },
+  "ui": {
+    "popular": "Popüler hediye fikirleri",
+    "who": "Kişiye göre",
+    "occasion": "Vesileye göre",
+    "combo": "Vesile ve kişi",
+    "interest": "İlgi alanına göre",
+    "budget": "Bütçeye göre",
+    "picks": "Seçtiklerimiz",
+    "stats": "{country} içindeki {shops} mağazadan {n} hediye fikri, fiyatlar {min} ile {max} arasında. Yarısının fiyatı {median} altında.",
+    "under_intro": "Bu sayfadaki her fikir en fazla {price} tutuyor.",
+    "guide": "Rehbere göz at: {title}",
+    "more": "Daha fazla hediye fikri",
+    "home": "Hediye arama",
+    "countries": "Diğer ülkelerde giftdetect.com",
+    "blog": "Blogdaki hediye rehberleri",
+    "view": "İncele"
+  },
+  "lists": {
+    "for-her": {
+      "slug": "kadina-hediye",
+      "h1": "Kadına hediye",
+      "title": "Kadına hediye: gerçekten kullanacağı fikirler",
+      "description": "Kadına hediye fikirleri, küçük sürprizlerden büyük jestlere: takı, güzellik, ev, hobi ve daha fazlası, ülkendeki mağazalardan, uyuma göre sıralı.",
+      "intro": "İyi bir hediye, rafın üstündeki “kadınlara özel” etiketinden değil, onun yapmaktan hoşlandığı şeylerden doğar. Bu fikirler takı, güzellik, ev, kitap ve hobileri kapsıyor. Yukarıdaki aramaya kişiliğini ekleyerek listeyi daraltabilirsin."
+    },
+    "for-him": {
+      "slug": "erkege-hediye",
+      "h1": "Erkeğe hediye",
+      "title": "Erkeğe hediye: çorap ve kravattan ötesi",
+      "description": "Hiçbir şeye ihtiyacım yok diyen erkekler için hediye fikirleri: teknoloji, alet edevat, outdoor, yeme içme ve daha fazlası, uyuma göre sıralı.",
+      "intro": "“Hiçbir şeye ihtiyacım yok” diyen erkeğe hediye bulmak, boş bir cumartesiyi nasıl geçirdiğini düşününce kolaylaşır. Bu fikirler teknolojiden alet edevata, outdoor ekipmanından güzel yiyeceklere uzanıyor. Yukarıdaki aramada ilgi alanlarını seçerek listeyi netleştirebilirsin."
+    },
+    "for-mom": {
+      "slug": "anneye-hediye",
+      "h1": "Anneye hediye",
+      "title": "Anneye hediye: her bütçeye düşünceli fikirler",
+      "description": "Anneler Günü, doğum günü ya da sebepsiz: anneye hediye fikirleri. Wellness, ev, bahçe, takı ve kişisel dokunuşlar, uyuma göre sıralı.",
+      "intro": "Anneler nadiren bir şey ister, bu yüzden iyi seçilmiş bir hediye çok daha değerli olur. Burada Anneler Günü ve sonrası için fikirler var: sakin bir wellness saatinden bahçeye ya da gurur duyduğu eve yönelik hediyelere kadar."
+    },
+    "for-dad": {
+      "slug": "babaya-hediye",
+      "h1": "Babaya hediye",
+      "title": "Babaya hediye: çekmecede kalmayacak fikirler",
+      "description": "Babalar Günü, doğum günü ya da yılbaşı için babaya hediye fikirleri: mangal, alet, outdoor, teknoloji ve kahve, ülkendeki mağazalardan.",
+      "intro": "Babaya en iyi hediye, zaten sevdiği bir işi destekleyen hediyedir; mangal başında olsun, bir şeyler tamir etsin ya da bahçede kaybolsun. Bu fikirler Babalar Günü, doğum günü veya yılbaşı için uygun."
+    },
+    "for-girlfriend": {
+      "slug": "kiz-arkadasa-hediye",
+      "h1": "Kız arkadaşa hediye",
+      "title": "Kız arkadaşa hediye: romantik ve kişisel fikirler",
+      "description": "Kız arkadaşına ya da eşine Sevgililer Günü, yıl dönümü veya sürpriz için hediye fikirleri: romantik, kişisel ve kullanışlı, uyuma göre sıralı.",
+      "intro": "Kız arkadaşına alacağın hediye onu dinlediğini göstermeli; bu yüzden onun söylediği ama kendine hiç almadığı bir şeyden başla. Bu romantik fikirler Sevgililer Günü, yıl dönümü ya da daha iyisini hak eden sıradan bir salı için uygun."
+    },
+    "for-boyfriend": {
+      "slug": "erkek-arkadasa-hediye",
+      "h1": "Erkek arkadaşa hediye",
+      "title": "Erkek arkadaşa hediye: çok seveceği fikirler",
+      "description": "Erkek arkadaşına ya da eşine Sevgililer Günü, yıl dönümü veya sürpriz için hediye fikirleri: kişisel, pratik ve eğlenceli, uyuma göre sıralı.",
+      "intro": "Erkek arkadaşların hatırladığı hediyeler, vitrinde romantik görünenler değil, hobilerine uyanlardır. İşte Sevgililer Günü, yıl dönümü ya da sürpriz için fikirler: kişisel anılardan her gün kullanacağı şeylere kadar."
+    },
+    "for-kids": {
+      "slug": "cocuga-hediye",
+      "h1": "Çocuğa hediye",
+      "title": "Çocuğa hediye: ilk günden sonra da oynanan oyuncaklar",
+      "description": "Çocuklar için hediye fikirleri: oyuncaklar, oyunlar, yaratıcı setler, kitaplar ve açık hava eğlencesi; hediye paketinden uzun süre ilgi çekenler.",
+      "intro": "Çocuklar dürüst eleştirmenlerdir: hediye ya oynanır ya da oynanmaz. Bu fikirler oyuncak, oyun, yaratıcı set ve açık hava eğlencesine odaklanıyor; ilk öğleden sonra bittikten sonra da ilginç kalıyorlar."
+    },
+    "for-teens": {
+      "slug": "gence-hediye",
+      "h1": "Gence hediye",
+      "title": "Gence hediye: gençlerin gerçekten istediği fikirler",
+      "description": "Gençler için hediye fikirleri: oyun, müzik, teknoloji, moda, oda dekorasyonu ve yaratıcı hobiler, ülkendeki mağazalardan, uyuma göre sıralı.",
+      "intro": "Gençler neyi sevdiklerini tam olarak bilir ve fikirlerini de hızla değiştirir; bu yüzden güncel bir hobiye bağlı hediye en güvenlisidir. Oyun, müzik, teknoloji, moda ve kendi odalarına dair fikirlere göz at."
+    },
+    "for-grandparents": {
+      "slug": "nine-ve-dedeye-hediye",
+      "h1": "Nine ve dedeye hediye",
+      "title": "Nine ve dedeye hediye: konfor, anı ve hobi fikirleri",
+      "description": "Büyükanne, büyükbaba ve yaşlı yakınlar için hediye fikirleri: evde konfor, bahçe ve hobi hediyeleri, anılar ve pratik yardımcılar, uyuma göre sıralı.",
+      "intro": "Nine ve dedelerin genelde ihtiyaç duyduğu her şey vardır; işe yarayan hediyeler konfor katan, bir hobiyi destekleyen ya da bir anıyı geri getirenlerdir. Fikirler evde rahatlık sağlayan şeylerden bahçe yardımcılarına ve hatıralara uzanıyor."
+    },
+    "birthday": {
+      "slug": "dogum-gunu-hediyesi",
+      "h1": "Doğum günü hediyesi",
+      "title": "Doğum günü hediyesi: her yaş ve bütçeye fikirler",
+      "description": "Arkadaş, aile ve iş arkadaşları için doğum günü hediyesi fikirleri; küçük sürprizlerden büyük hediyelere, ülkendeki mağazalardan, uyuma göre sıralı.",
+      "intro": "Doğum günü hediyesinin tek bir görevi var: o kişiyi düşündüğünü göstermek. Bu fikirlerle başla, sonra yukarıdaki aramadan yaş ve kişilik seçerek hediyeyi kişiselleştir."
+    },
+    "christmas": {
+      "slug": "yilbasi-hediyeleri",
+      "h1": "Yılbaşı hediyeleri",
+      "title": "Yılbaşı hediyeleri: tüm aile için fikirler",
+      "description": "Sevgili, anne baba, çocuklar ve iş arkadaşları için her bütçeye yılbaşı hediyesi fikirleri, ülkendeki mağazalardan ve uyuma göre sıralı.",
+      "intro": "Yılbaşı alışverişi, listeyi kişi kişi ele alınca kolaylaşır. Bu fikirler tüm aileyi kapsıyor; yukarıdaki aramaya hediyenin kime olduğunu ve bütçeni eklersen liste kendini yeniden sıralar."
+    },
+    "valentines": {
+      "slug": "sevgililer-gunu-hediyeleri",
+      "h1": "Sevgililer Günü hediyeleri",
+      "title": "Sevgililer Günü hediyeleri: ikinize romantik fikirler",
+      "description": "Sevgililer Günü için hem kadına hem erkeğe hediye fikirleri; yeni çiftlere ve uzun ilişkilere, küçük jestlerden büyük sürprizlere, uyuma göre sıralı.",
+      "intro": "Sevgililer Günü büyük bir jest istemez, kişisel bir jest ister. Burada yeni çiftler ve uzun ilişkiler için romantik fikirler var: küçük hediyelerden birlikte keyif alabileceğiniz şeylere kadar."
+    },
+    "anniversary": {
+      "slug": "yildonumu-hediyesi",
+      "h1": "Yıl dönümü hediyesi",
+      "title": "Yıl dönümü hediyesi: çiftler ve dönüm noktaları için",
+      "description": "Sevgilin ya da tanıdığın bir çift için yıl dönümü hediyesi fikirleri: hatıralar, birlikte keyif alınacak şeyler ve büyük dönüm noktalarına hediyeler.",
+      "intro": "Yıl dönümü hediyesi birlikte geçirdiğiniz zamanı kutlar; bu yüzden salt pratik bir şeyden çok hatıralar ve birlikte keyif alınacak şeyler daha çok yakışır. Fikirler hem kendi sevgilin hem de bir dönüm noktasını kutlayan çiftler için uygun."
+    },
+    "wedding": {
+      "slug": "dugun-hediyesi",
+      "h1": "Düğün hediyesi",
+      "title": "Düğün hediyesi: çiftin saklayacağı fikirler",
+      "description": "Altın ve para dışında düğün hediyesi fikirleri: ortak ev için eşyalar, hatıralar ve iki kişilik hediyeler, ülkendeki mağazalardan, uyuma göre sıralı.",
+      "intro": "Çiftin bir hediye listesi yoksa, birlikte kurdukları hayata yönelik bir şey seç. Bu fikirler ortak eve, kalıcı hatıralara ve iki kişi için hazırlanmış hediyelere odaklanıyor."
+    },
+    "housewarming": {
+      "slug": "yeni-ev-hediyesi",
+      "h1": "Yeni ev hediyesi",
+      "title": "Yeni ev hediyesi: taşınanlara fikirler",
+      "description": "İlk eve ya da yeni taşınılan eve hediye fikirleri: mutfak yardımcıları, dekorasyon, bitkiler ve her yeni evde eksik kalan pratik şeyler.",
+      "intro": "Yeni bir evde hep bir şeyler eksiktir ve iyi bir yeni ev hediyesi bu boşluklardan birini doldurur. Mutfak yardımcıları, dekorasyon, bitkiler ve taşınmadan önce kimsenin aklına gelmeyen pratik şeyleri düşün."
+    },
+    "graduation": {
+      "slug": "mezuniyet-hediyesi",
+      "h1": "Mezuniyet hediyesi",
+      "title": "Mezuniyet hediyesi: yeni bölüme fikirler",
+      "description": "Lise ve üniversite mezunları için hediye fikirleri: ilk iş, ilk ev, seyahat için şeyler ve kalıcı hatıralar, ülkendeki mağazalardan.",
+      "intro": "Mezuniyet hediyeleri, ilk işe, ilk eve ya da uzun süredir planlanan bir geziye işaret ettiğinde en iyi sonucu verir. Bu fikirler işe yarar başlangıç parçalarını başarıyı simgeleyen hatıralarla buluşturuyor."
+    },
+    "retirement": {
+      "slug": "emeklilik-hediyesi",
+      "h1": "Emeklilik hediyesi",
+      "title": "Emeklilik hediyesi: bol boş zamana fikirler",
+      "description": "İş arkadaşları ve aile için emeklilik hediyesi fikirleri: hobi, seyahat, bahçe ve dinlenme; ortak hediye olarak alınabilecek fikirler de var.",
+      "intro": "Emeklilik, beklemek zorunda kalan her şeye nihayet zaman demek. İyi hediyeler bu planlara hizmet eder: bahçe, seyahat ya da bir hobi olsun. Bu fikirlerin çoğu ekipten ortak hediye olarak da uygun."
+    },
+    "new-baby": {
+      "slug": "yeni-bebek-hediyesi",
+      "h1": "Yeni bebek hediyesi",
+      "title": "Yeni bebek hediyesi: bebek ve anne baba için fikirler",
+      "description": "Yeni doğan bebek ve anne babası için hediye fikirleri: pratik yardımcılar, yumuşak oyuncaklar ve hatıralar; doğum, baby shower ya da ilk ziyaret için.",
+      "intro": "Yeni anne babalar onuncu zıbından çok pratik yardıma ve biraz rahatlığa ihtiyaç duyar. Doğum ya da baby shower için bu fikirler ilk aylarda işe yarayan şeyleri yumuşak oyuncaklar ve hatıralarla bir araya getiriyor."
+    },
+    "thank-you": {
+      "slug": "tesekkur-hediyesi",
+      "h1": "Teşekkür hediyesi",
+      "title": "Teşekkür hediyesi: az ama çok şey anlatan fikirler",
+      "description": "Öğretmen, komşu, iş arkadaşı ve ev sahipleri için teşekkür hediyesi fikirleri: küçük, düşünceli hediyeler, ülkendeki mağazalardan, uyuma göre sıralı.",
+      "intro": "Teşekkür hediyesi hafif hissettirmeli: kimseyi mahcup etmeyecek kadar küçük, fark edilecek kadar düşünceli. İşte öğretmenler, komşular, iş arkadaşları ve ev sahipleri için fikirler."
+    },
+    "get-well": {
+      "slug": "gecmis-olsun-hediyesi",
+      "h1": "Geçmiş olsun hediyesi",
+      "title": "Geçmiş olsun hediyesi: rahatlatan fikirler",
+      "description": "Hasta ya da iyileşmekte olan biri için geçmiş olsun hediyesi fikirleri: konfor, oyalanacak şeyler ve küçük ikramlar, uyuma göre sıralı.",
+      "intro": "Biri hasta ya da iyileşme sürecindeyken konfor ve oyalanacak bir şey, gösterişli hediyelerden daha değerlidir. Bu geçmiş olsun fikirleri arasında sıcacık şeyler, okunacak ya da yapılacak bir şey ve küçük ikramlar var."
+    },
+    "birthday-for-her": {
+      "slug": "kadina-dogum-gunu-hediyesi",
+      "h1": "Kadına doğum günü hediyesi",
+      "title": "Kadına doğum günü hediyesi: zevk ve bütçeye göre",
+      "description": "Kadınlar için doğum günü hediyesi fikirleri: kız arkadaşın, eşin, annen, kız kardeşin ya da en yakın arkadaşın için, her zevke ve bütçeye uygun.",
+      "intro": "Sevgilin, kız kardeşin ya da en yakın arkadaşın için olsun, doğum günü hediyesi klişeye değil onun zevkine uymalı. Bu fikirlere göz at ve yukarıdaki aramaya ilgi alanlarını ekle."
+    },
+    "birthday-for-him": {
+      "slug": "erkege-dogum-gunu-hediyesi",
+      "h1": "Erkeğe doğum günü hediyesi",
+      "title": "Erkeğe doğum günü hediyesi: hobi ve bütçeye göre",
+      "description": "Erkekler için doğum günü hediyesi fikirleri: erkek arkadaşın, eşin, baban, kardeşin ya da dostun için, her hobiye ve bütçeye uygun.",
+      "intro": "Doğum gününde sıradan olanı bırak, hobisine yönel: kimse sormadan saatlerce konuştuğu şeye. Bu fikirler sevgililer, babalar, kardeşler ve arkadaşlar için uygun; yukarıdaki arama listeyi ilgi alanına göre daraltır."
+    },
+    "birthday-for-kids": {
+      "slug": "cocuga-dogum-gunu-hediyesi",
+      "h1": "Çocuğa doğum günü hediyesi",
+      "title": "Çocuğa doğum günü hediyesi: oynayacakları fikirler",
+      "description": "Çocuklar için doğum günü hediyesi fikirleri: oyuncaklar, oyunlar, yaratıcı setler ve açık hava eğlencesi; kendi çocuğun ya da davet edildiğin parti için.",
+      "intro": "Buzdolabında bir doğum günü partisi daveti daha mı var? Oyuncak, oyun ve yaratıcı setlerden oluşan bu fikirler hem kendi çocuğun hem de pek tanımadığın sınıf arkadaşı için işe yarar."
+    },
+    "birthday-for-teens": {
+      "slug": "gence-dogum-gunu-hediyesi",
+      "h1": "Gence doğum günü hediyesi",
+      "title": "Gence doğum günü hediyesi: hoşuna gidecek fikirler",
+      "description": "Gençler için doğum günü hediyesi fikirleri: oyun, müzik, teknoloji, moda ve oda dekorasyonu, ülkendeki mağazalardan, uyuma göre sıralı.",
+      "intro": "Bir gencin doğum günü, şu an neyle ilgilendiğini bildiğini göstermek için fırsattır. Bu fikirler oyun, müzik, teknoloji ve modayı kapsıyor; on sekizinci yaş günü ya da öncesindeki herhangi bir yıl için."
+    },
+    "christmas-for-her": {
+      "slug": "kadina-yilbasi-hediyesi",
+      "h1": "Kadına yılbaşı hediyesi",
+      "title": "Kadına yılbaşı hediyesi: çok seveceği fikirler",
+      "description": "Kadınlar için yılbaşı hediyesi fikirleri: eşin, sevgilin, annen ya da kız kardeşin için, sıcacıktan lükse, uyuma göre sıralı.",
+      "intro": "Çam ağacının altına onun için bir şey mi arıyorsun? Eşler, sevgililer, anneler ve kız kardeşler için bu yılbaşı fikirleri sıcacık kış rahatlıklarından, kendine almayacağı küçük lükslere uzanıyor."
+    },
+    "christmas-for-him": {
+      "slug": "erkege-yilbasi-hediyesi",
+      "h1": "Erkeğe yılbaşı hediyesi",
+      "title": "Erkeğe yılbaşı hediyesi: kullanacağı fikirler",
+      "description": "Erkekler için yılbaşı hediyesi fikirleri: eşin, sevgilin, baban ya da kardeşin için, pratikten şımartıcıya, uyuma göre sıralı.",
+      "intro": "Erkeğe yılbaşı hediyesi yine çorap olmak zorunda değil. Eşler, sevgililer, babalar ve kardeşler için bu fikirler pratikten şımartıcıya uzanıyor ve çoğu yılbaşı ağacının altına yakışıyor."
+    },
+    "christmas-for-kids": {
+      "slug": "cocuga-yilbasi-hediyesi",
+      "h1": "Çocuğa yılbaşı hediyesi",
+      "title": "Çocuğa yılbaşı hediyesi: ağacın altına oyuncak ve oyunlar",
+      "description": "Çocuklar için yılbaşı hediyesi fikirleri: oyuncaklar, oyunlar, yaratıcı setler ve kitaplar; tatil bittikten sonra da oynanmaya devam edenler.",
+      "intro": "Çocuklar için yılbaşı sabahı yılın en güzel anıdır. Bu oyuncaklar, oyunlar ve yaratıcı setler, istek listesinde ne olursa olsun tatilden çok sonra da onları meşgul etmek için seçildi."
+    },
+    "christmas-for-teens": {
+      "slug": "gence-yilbasi-hediyesi",
+      "h1": "Gence yılbaşı hediyesi",
+      "title": "Gence yılbaşı hediyesi: hoşuna gidecek fikirler",
+      "description": "Gençler için yılbaşı hediyesi fikirleri: oyun, müzik, teknoloji, moda ve oda dekorasyonu, ülkendeki mağazalardan, uyuma göre sıralı.",
+      "intro": "Gençler yılbaşı listesindeki en zor isimlerdir. Bu fikirler genelde işe yarayanlara sadık kalıyor: oyun, müzik, teknoloji, moda ve kendi odalarına dair şeyler."
+    },
+    "tech": {
+      "slug": "teknoloji-severlere-hediye",
+      "h1": "Teknoloji severlere hediye",
+      "title": "Teknoloji severlere hediye: gadget ve akıllı fikirler",
+      "description": "Teknoloji severler için hediye fikirleri: gadget'lar, ses ürünleri, akıllı ev ve aksesuarlar; yeni olanı denemeyi sevenlere, uyuma göre sıralı.",
+      "intro": "Teknoloji severler büyük parçaları genelde kendileri alır, bu yüzden en iyi hediyeler akıllı ekstralardır: gadget'lar, ses ekipmanları, akıllı ev yardımcıları ve elindekini iyileştiren aksesuarlar."
+    },
+    "gamer": {
+      "slug": "oyunculara-hediye",
+      "h1": "Oyunculara hediye",
+      "title": "Oyunculara hediye: ekipman, konfor ve oyunlar",
+      "description": "Oyuncular için hediye fikirleri: aksesuarlar, oyun masası için şeyler, kutu oyunları ve lisanslı ürünler; zaten sahip olduğu oyunu alma riski olmadan.",
+      "intro": "Oyuncuya oyun almak risklidir, çünkü büyük ihtimalle zaten vardır. Aksesuarlar, uzun seanslar için konfor, kutu oyunları ve oyun masasına dair şeyler daha güvenli; bu fikirler nereden başlayacağını gösteriyor."
+    },
+    "foodie": {
+      "slug": "yemek-severlere-hediye",
+      "h1": "Yemek severlere hediye",
+      "title": "Yemek severlere hediye: yemek yapmayı sevenlere fikirler",
+      "description": "Yemek severler ve amatör aşçılar için hediye fikirleri: mutfak aletleri, lezzetler, tadım setleri ve sofra için şeyler, ülkendeki mağazalardan.",
+      "intro": "Yemeği sevenlere hediye almak keyiflidir, çünkü tatmak ve denemek için hep yeni bir şey vardır. Bu fikirler arasında mutfak aletleri, lezzetler, tadım setleri ve güzel kurulmuş bir sofra için şeyler var."
+    },
+    "coffee_tea": {
+      "slug": "kahve-ve-cay-severlere-hediye",
+      "h1": "Kahve ve çay severlere hediye",
+      "title": "Kahve ve çay severlere hediye: demle, yudumla, keyfini çıkar",
+      "description": "Kahve ve çay severler için hediye fikirleri: demleme ekipmanları, fincanlar, tadım setleri ve aksesuarlar; yeni başlayanlara ve uzmanlara, uyuma göre sıralı.",
+      "intro": "Kahve ve çay severler için günlük fincan küçük bir ritüeldir ve iyi bir hediye bu ritüeli daha güzel yapar. Burada yeni başlayanlara ve uzmanlara uygun demleme ekipmanları, fincanlar, tadım setleri ve aksesuarlar var."
+    },
+    "outdoor": {
+      "slug": "doga-severlere-hediye",
+      "h1": "Doğa severlere hediye",
+      "title": "Doğa severlere hediye: yürüyüş ve kamp fikirleri",
+      "description": "Doğa severler için hediye fikirleri: yürüyüş, kamp ve açık havada geçen günler için ekipman; küçük pratik yardımcılardan büyük ekipmanlara.",
+      "intro": "Doğa insanları hafif, sağlam ve işe yarayan ekipmanı sever ve farkı hemen anlar. Yürüyüşçüler, kampçılar ve dışarıda olmayı tercih eden herkes için bu fikirler küçük yardımcılardan daha büyük ekipmanlara uzanıyor."
+    },
+    "fitness": {
+      "slug": "spor-yapanlara-hediye",
+      "h1": "Spor yapanlara hediye",
+      "title": "Spor yapanlara hediye: antrenman ve toparlanma fikirleri",
+      "description": "Spor yapanlar için hediye fikirleri: evde antrenman ekipmanı, spor salonu aksesuarları ve toparlanma için şeyler, uyuma göre sıralı.",
+      "intro": "Düzenli antrenman yapan biri, bir sonraki seansı kolaylaştıran ya da toparlanmayı güzelleştiren her şeye sevinir. Evde kullanılacak ekipmanlara, spor salonu aksesuarlarına ve ertesi gün için şeylere göz at."
+    },
+    "bookworm": {
+      "slug": "kitap-kurtlarina-hediye",
+      "h1": "Kitap kurtlarına hediye",
+      "title": "Kitap kurtlarına hediye: yeni bir kitaptan fazlası",
+      "description": "Kitap severler için hediye fikirleri: okuma aksesuarları, okuma köşesi için sıcak detaylar ve kitaplar, ülkendeki mağazalardan, uyuma göre sıralı.",
+      "intro": "Bir okurun hangi kitabı henüz okumadığını tahmin etmek zorunda değilsin. Okuma lambaları, kitap destekleri, okuma köşesi için sıcak detaylar ve edebi ekstralar da kitapların yanında güzel hediyeler olur."
+    },
+    "artist": {
+      "slug": "yaratici-insanlara-hediye",
+      "h1": "Yaratıcı insanlara hediye",
+      "title": "Yaratıcı insanlara hediye: sanat ve el işi fikirleri",
+      "description": "Yaratıcı insanlar için hediye fikirleri: çizim, resim ve el işi malzemeleri ile setleri; yeni başlayanlara ve kendi atölye köşesi olanlara.",
+      "intro": "Yaratıcı insanlar için malzeme asla fazla olmaz. Çizim, resim ve el işi için bu fikirler hem yeni bir şey deneyen yeni başlayanlara hem de dolu bir atölye köşesi olanlara uygun."
+    },
+    "music": {
+      "slug": "muzik-severlere-hediye",
+      "h1": "Müzik severlere hediye",
+      "title": "Müzik severlere hediye: dinleme ve çalma fikirleri",
+      "description": "Müzik severler için hediye fikirleri: ses ekipmanları, enstrüman aksesuarları ve hayranlara özel şeyler, ülkendeki mağazalardan, uyuma göre sıralı.",
+      "intro": "Dinleyen, çalan ya da ikisini de yapan müzik severler, onları sese yaklaştıran hediyeleri sever. Burada ses ekipmanları, enstrümanlar, aksesuarlar ve hayranlara özel şeyler var."
+    },
+    "traveler": {
+      "slug": "gezginlere-hediye",
+      "h1": "Gezginlere hediye",
+      "title": "Gezginlere hediye: bir sonraki yolculuk için fikirler",
+      "description": "Gezginler için hediye fikirleri: bavullar, paketleme yardımcıları, yolda konfor ve anıları saklama yolları, ülkendeki mağazalardan.",
+      "intro": "Gezginler hafif, kompakt ve yolculuğu kolaylaştıran şeyler ister. Bu fikirlerin arasında bavullar ve paketleme yardımcıları, uzun yollar için konfor ve sonrasında anıları saklamanın yolları var."
+    },
+    "homebody": {
+      "slug": "eve-duskunlere-hediye",
+      "h1": "Eve düşkünlere hediye",
+      "title": "Eve düşkünlere hediye: evde keyif fikirleri",
+      "description": "Eve düşkünler için hediye fikirleri: battaniyeler, mumlar, dekorasyon ve kanepede geçen akşamı daha da güzel yapan her şey, uyuma göre sıralı.",
+      "intro": "En sevdiği yer kendi kanepesi olanlara hediye, evi daha da sıcak yapmalı. Battaniyeler, mumlar, dekorasyon ve sakin bir akşam için küçük rahatlıkları düşün."
+    },
+    "fashion": {
+      "slug": "moda-severlere-hediye",
+      "h1": "Moda severlere hediye",
+      "title": "Moda severlere hediye: şık fikirler",
+      "description": "Moda severler için hediye fikirleri: aksesuarlar, çantalar, takılar ve doğru bedeni tahmin etmeye gerek bırakmayan şık parçalar.",
+      "intro": "Başkası için kıyafet almak zordur, bu yüzden moda severi memnun etmenin daha güvenli yolu aksesuarlardır. Çantalar, atkılar, takılar ve diğer şık parçalar bedeni bilmeden uyar."
+    },
+    "gardener": {
+      "slug": "bahce-sevenlere-hediye",
+      "h1": "Bahçe sevenlere hediye",
+      "title": "Bahçe sevenlere hediye: bahçe ve balkon fikirleri",
+      "description": "Bahçe severler için hediye fikirleri: aletler, saksılar, bahçe dekorasyonu ve balkon için yardımcılar, ülkendeki mağazalardan, uyuma göre sıralı.",
+      "intro": "Bahçıvanlar, bir şeylerin büyümesine yardım eden ya da bahçede oturmayı güzelleştiren her şeye sevinir. Bu fikirler aletler, saksılar, dekorasyon ve çimi değil balkonu olanlar için yardımcılar içeriyor."
+    },
+    "pet_lover": {
+      "slug": "evcil-hayvan-severlere-hediye",
+      "h1": "Evcil hayvan severlere hediye",
+      "title": "Evcil hayvan severlere hediye: hem sahibi hem dostu için",
+      "description": "Evcil hayvan severler, köpek ve kedi sahipleri için hediye fikirleri: oyuncaklar, yataklar, aksesuarlar ve sahibine hediyeler, ülkendeki mağazalardan.",
+      "intro": "Bir hayvan sahibinin kalbine giden en kısa yol köpeği ya da kedisinden geçer. Bu fikirler arasında hayvana oyuncaklar, yataklar ve aksesuarlar ile tasmayı tutan kişiye hediyeler var."
+    },
+    "wellness": {
+      "slug": "kendine-bakim-hediyeleri",
+      "h1": "Kendine bakım hediyeleri",
+      "title": "Kendine bakım hediyeleri: evde dinlenme fikirleri",
+      "description": "Evde rahatlatıcı bir akşam için kendine bakım hediyesi fikirleri: banyo ve vücut bakımı, kokular ve mola hak eden biri için konfor.",
+      "intro": "Bir kendine bakım hediyesi, bir süre hiçbir şey yapmama izni gibidir. Banyo ve vücut bakımı, kokular ve sıcak rahatlıklar, sıradan bir akşamı mola ihtiyacı olan biri için küçük bir tatile çevirir."
+    },
+    "maker": {
+      "slug": "kendin-yap-hediyeleri",
+      "h1": "Kendin yap sevenlere hediye",
+      "title": "Kendin yap sevenlere hediye: alet ve üretici fikirleri",
+      "description": "Kendin yap sevenler için hediye fikirleri: aletler, atölye yardımcıları ve her şeyi kendisi yapıp onarmayı tercih edenler için kitler.",
+      "intro": "Bir şeyler yapıp onarmayı sevenlerin aklında hep bir sonraki proje vardır. Aletler, atölye yardımcıları ve kitler, özellikle kendilerine almayacakları türden olanlar, her zaman makbuldür."
+    }
+  }
+}
