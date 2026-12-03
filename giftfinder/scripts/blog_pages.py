@@ -19,6 +19,7 @@ import urllib.parse
 from datetime import date, timedelta
 
 import art
+import icons
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 from app.config import ACTIVE_COUNTRIES, COUNTRIES  # noqa: E402
@@ -270,8 +271,11 @@ def head(lang, title, description, url, alt, og_type="website", ld=None, robots=
 {ld_tags}"""
 
 
-def emoji_of(a):
-    return EMOJI.get(a["id"]) or a.get("emoji") or "🎁"
+def icon_of(a):
+    """The small drawing next to an article's reading time: its cover motif, a star for a star sign."""
+    sign = a["id"].startswith("gifts-for-") and a["id"][len("gifts-for-"):] in art.STARS
+    motif = a.get("art") if a.get("art") in art.MOTIFS else art.MOTIF.get(a["id"]) or ("news" if a.get("kind") == "news" else "gift")
+    return icons.use("star" if sign else f"m-{motif}")
 
 
 def hue(i):
@@ -378,7 +382,7 @@ def article_page(a, lang, arts, by_id, pics=None, picks=None):
     page = f"""<div class="blog gutter" id="blog-wrap"><div class="blog-in">
 <nav class="crumbs" aria-label="breadcrumb"><a href="/">giftdetect.com</a><span>›</span><a href="/blog/{lang}/">{esc(t['blog'])}</a><span>›</span><span aria-current="page">{esc(a['title'])}</span></nav>
 <article class="post">
-<p class="post-kicker"><span aria-hidden="true">{emoji_of(a)}</span> {esc(t['min'].format(n=minutes))} · <time datetime="{day}">{day}</time></p>
+<p class="post-kicker">{icon_of(a)} {esc(t['min'].format(n=minutes))} · <time datetime="{day}">{day}</time></p>
 <h1>{esc(a['title'])}</h1>
 {figure}
 {toc}
@@ -419,7 +423,7 @@ def index_page(lang, arts, langs, pics=None):
                 jump.append((key, len(group)))
     nav = "".join(f'<a class="chip-link" href="#{k[2:]}">{esc(t[k])} <small>{n}</small></a>' for k, n in jump) if len(jump) > 1 else ""
     page = f"""<div class="blog gutter" id="blog-wrap"><div class="blog-in">
-<header class="blog-head"><h1>{esc(t['title'])}</h1><p>{esc(t['intro'])}</p><nav class="chips blog-jump">{nav}</nav></header>
+<header class="blog-head"><span class="bh-deco" aria-hidden="true">{icons.use("gift")}{icons.use("bow")}{icons.use("sparkle")}</span><h1>{esc(t['title'])}</h1><p>{esc(t['intro'])}</p><nav class="chips blog-jump">{nav}</nav></header>
 {card(feat, lang, pics, feat=True)}
 {''.join(sections)}
 <p class="blog-langs">{others}</p>
@@ -438,7 +442,7 @@ def archive_page(lang, arts, langs, pics=None):
     url = f"{SITE}/blog/{lang}/archive/"
     alt = alternates({l: f"{SITE}/blog/{l}/archive/" for l in langs})
     page = f"""<div class="blog gutter" id="blog-wrap"><div class="blog-in">
-<header class="blog-head"><h1>{esc(t['g_news'])}</h1><nav class="chips blog-jump"><a class="chip-link" href="/blog/{lang}/">← {esc(t['title'])}</a></nav></header>
+<header class="blog-head"><span class="bh-deco" aria-hidden="true">{icons.use("gift")}{icons.use("bow")}{icons.use("sparkle")}</span><h1>{esc(t['g_news'])}</h1><nav class="chips blog-jump"><a class="chip-link" href="/blog/{lang}/">← {esc(t['title'])}</a></nav></header>
 <div class="post-grid">{"".join(card(a, lang, pics) for a in stream(arts))}</div>
 </div></div>"""
     return head(lang, f"{t['g_news']} | giftdetect.com {t['blog']}", t["intro"], url, alt), page

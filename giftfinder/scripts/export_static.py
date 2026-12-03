@@ -16,12 +16,14 @@ import os
 import re
 import shutil
 import sys
+import urllib.parse
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
 
 from app.config import ACTIVE_COUNTRIES, COUNTRIES, GA_MEASUREMENT_ID, MERCHANT_BY_ID, affiliate_link, format_price  # noqa: E402
 from app.i18n import web_script  # noqa: E402
 import blog_pages  # noqa: E402
+import icons  # noqa: E402
 import list_pages  # noqa: E402
 import product_texts  # noqa: E402
 from app.ml.preprocess import normalize  # noqa: E402
@@ -34,6 +36,9 @@ WEB = os.path.join(HERE, "..", "web")
 DESC_CHARS = 400
 
 
+FAVICON = urllib.parse.quote(icons.inline("gift", ""), safe="/:=' ")
+
+
 def page_renderer(dest=None):
     """render(lang, head, blog_html="", blog_cfg=None, slots=None) -> a full page: the gift search, plus
     (on blog and list pages) content under the results.
@@ -44,7 +49,8 @@ def page_renderer(dest=None):
     With dest, the styles and scripts are written once to dest/assets/ and linked (every page
     shares them from the browser cache); without it they are inlined."""
     read = lambda name: open(os.path.join(WEB, name), encoding="utf-8").read()
-    body = read("body.html")
+    body = re.sub(r"\{\{i:([\w-]+)\}\}", lambda m: icons.use(m.group(1)), read("body.html"))             # our own drawings (icons.py)
+    body = re.sub(r"\{\{f:(\w+)\}\}", lambda m: icons.use(icons.FIELD[m.group(1)]), body)
     css = read("style.css")
     js = "\n".join([web_script(), read("provider_static.js"), read("ui.js"), read("analytics.js")])
     if dest:
@@ -54,6 +60,7 @@ def page_renderer(dest=None):
         tag = hashlib.sha1((css + js).encode("utf-8")).hexdigest()[:10]
         open(os.path.join(assets, f"app.{tag}.css"), "w", encoding="utf-8").write(css)
         open(os.path.join(assets, f"app.{tag}.js"), "w", encoding="utf-8").write(js)
+        open(os.path.join(assets, os.path.basename(icons.URL)), "w", encoding="utf-8").write(icons.sprite())
         style, script = f'<link rel="stylesheet" href="/assets/app.{tag}.css">', f'<script src="/assets/app.{tag}.js"></script>'
     else:
         style, script = f"<style>\n{css}\n</style>", f"<script>\n{js}\n</script>"
@@ -81,11 +88,11 @@ def page_renderer(dest=None):
         return f"""<!doctype html><html lang="{lang}"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 {head}
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎁%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,{FAVICON}">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700&family=Manrope:wght@500;600;700&display=swap">
 {style}</head><body{mode}>
 {b}
-<script>{cfg}window.GA_ID={json.dumps(GA_MEASUREMENT_ID)};</script>
+<script>{cfg}window.ICONS={json.dumps(icons.URL)};window.GA_ID={json.dumps(GA_MEASUREMENT_ID)};</script>
 {script}</body></html>"""
     return render
 
@@ -108,7 +115,7 @@ def main(dest):
             "id": p["id"], "c": p["country"], "t": p["title"],
             "d": (p.get("details", {}).get("short_description") or p["description"])[:DESC_CHARS],
             "p": p["price"], "pt": format_price(p["price"], p["country"]), "m": m["name"], "mid": p["merchant_id"],
-            "e": p.get("emoji", "🎁"), "g": round(float(engine.gifty[i]), 2),
+            "e": p.get("emoji", ""), "g": round(float(engine.gifty[i]), 2),
             "u": affiliate_link(p["merchant_id"], product_url=p.get("url") or None, query=p["title"]),
             "s": scores, "lab": p.get("labels", {}), "src": p.get("source", "feed"),
         }

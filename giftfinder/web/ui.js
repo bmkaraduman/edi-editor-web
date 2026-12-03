@@ -50,11 +50,8 @@ function budgetRanges() { const b = BUDGETS[COUNTRIES[state.country].currency]; 
 /* Search bar: every field opens a panel of icon tiles. An option that clashes with what is
    picked in another field is hidden (pairs from the taxonomy: a baby has no "Gamer"
    personality, "Her" has no Father's Day). On phones the panel is a bottom sheet. */
-const ICONS = { female: "👩", male: "👨", baby: "👶", child: "🧒", teen: "🧑‍🎤", young_adult: "🧑", adult: "🧔", senior: "👵",
-  birthday: "🎂", anniversary: "💑", valentines: "❤️", christmas: "🎄", mothers_day: "💐", fathers_day: "👔", wedding: "💍", graduation: "🎓", new_baby: "🍼", housewarming: "🏡", retirement: "🏖️", get_well: "🌷", thank_you: "🙏",
-  tech: "💻", gamer: "🎮", foodie: "🍝", coffee_tea: "☕", outdoor: "🏕️", fitness: "🏋️", bookworm: "📚", artist: "🎨", music: "🎵", traveler: "✈️", homebody: "🛋️", fashion: "👗", gardener: "🌱", pet_lover: "🐾", wellness: "🧖", maker: "🔧" };
-const CAT_ICONS = { perfume: "🧴", flowers: "💐", clothing: "👕", jewelry: "💍", beauty: "💄", electronics: "🎧", games: "🎮", toys: "🧸", furniture: "🛋️", home: "🏠", kitchen: "🍳", food: "🍫", books: "📚", hobby: "🎨", sports: "⚽", travel: "🧳", automotive: "🚗", garden: "🌱", pets: "🐾", experience: "🎟️" };
-const BUDGET_ICONS = ["🪙", "💵", "💶", "💰", "💎"];
+/* our own drawings: a symbol per option in the sprite (scripts/icons.py), named by the option's id */
+const icon = (id) => `<svg class="gi" aria-hidden="true"><use href="${window.ICONS || "/assets/icons.svg"}#i-${id}"/></svg>`;
 const FIELDS = ["gender", "age", "occasion", "personality", "budget"];
 let CLASH = new Set(), OPEN = null;
 const clashKey = (a, b) => (a < b ? `${a}|${b}` : `${b}|${a}`);
@@ -62,20 +59,20 @@ const fieldEl = (f) => document.querySelector(`.field[data-facet="${f}"]`);
 function picks(except) { return ["gender", "age", "occasion", "personality"].filter((f) => f !== except).flatMap((f) => (f === "personality" ? state.sel.personality : state.sel[f] ? [state.sel[f]] : [])); }
 function fits(facet, id) { return picks(facet).every((x) => !CLASH.has(clashKey(x, id))); }
 function choices(facet) {
-  if (facet === "budget") return budgetRanges().map((o, i) => ({ ...o, icon: BUDGET_ICONS[i] || "💶" }));
-  return state.opts.facets[facet].filter((o) => o.id !== "unisex").map((o) => ({ ...o, icon: ICONS[o.id] || "🎁" }));
+  if (facet === "budget") return budgetRanges().map((o, i) => ({ ...o, icon: `budget-${Math.min(i, 4)}` }));
+  return state.opts.facets[facet].filter((o) => o.id !== "unisex").map((o) => ({ ...o, icon: o.id }));
 }
 function prune() { ["gender", "age", "occasion"].forEach((f) => { if (state.sel[f] && !fits(f, state.sel[f])) state.sel[f] = ""; }); state.sel.personality = state.sel.personality.filter((l) => fits("personality", l)); }
 function renderPicker(facet) {
   const field = fieldEl(facet), btn = field.querySelector(".pick-btn"), pop = field.querySelector(".pick-pop"), multi = facet === "personality";
   const all = choices(facet), sel = multi ? state.sel.personality : state.sel[facet] ? [state.sel[facet]] : [];
   const shown = sel.map((id) => all.find((o) => o.id === id)).filter(Boolean);
-  btn.innerHTML = shown.length ? `<span class="pi">${shown.map((o) => o.icon).join("")}</span><span class="pl">${esc(shown.map((o) => o.label).join(", "))}</span>` : `<span class="pl">${esc(t("any"))}</span>`;
+  btn.innerHTML = shown.length ? `<span class="pi">${shown.map((o) => icon(o.icon)).join("")}</span><span class="pl">${esc(shown.map((o) => o.label).join(", "))}</span>` : `<span class="pl">${esc(t("any"))}</span>`;
   field.classList.toggle("set", shown.length > 0);
   const opts = all.filter((o) => facet === "budget" || sel.includes(o.id) || fits(facet, o.id));
-  const tile = (id, icon, label, on) => `<button type="button" class="tile${on ? " on" : ""}" data-id="${id}" aria-pressed="${on}"><span class="ti">${icon}</span><span class="tl">${esc(label)}</span></button>`;
+  const tile = (id, ic, label, on) => `<button type="button" class="tile${on ? " on" : ""}" data-id="${id}" aria-pressed="${on}"><span class="ti">${icon(ic)}</span><span class="tl">${esc(label)}</span></button>`;
   pop.innerHTML = `<div class="pick-head"><b>${esc(facet === "budget" ? t("budget") : state.titles[facet])}</b>${multi ? `<small>${esc(t("pick"))}</small>` : ""}</div>` +
-    `<div class="tiles">${tile("", "🎁", t("any"), !sel.length)}${opts.map((o) => tile(o.id, o.icon, o.label, sel.includes(o.id))).join("")}</div>` +
+    `<div class="tiles">${tile("", "gift", t("any"), !sel.length)}${opts.map((o) => tile(o.id, o.icon, o.label, sel.includes(o.id))).join("")}</div>` +
     (multi ? `<div class="pick-foot"><button type="button" class="pick-done">${esc(t("done"))}</button></div>` : "");
 }
 function renderBar() { FIELDS.forEach(renderPicker); renderCats(); }
@@ -83,7 +80,7 @@ function renderBar() { FIELDS.forEach(renderPicker); renderCats(); }
 function renderCats() {
   const cats = (state.opts && state.opts.facets.category) || [], sel = state.sel.category || (state.sel.category = []);
   $("adv-row").hidden = !cats.length;
-  $("cats").innerHTML = cats.map((o) => { const on = sel.includes(o.id); return `<button type="button" class="tile${on ? " on" : ""}" data-id="${o.id}" aria-pressed="${on}"><span class="ti">${CAT_ICONS[o.id] || "🎁"}</span><span class="tl">${esc(o.label)}</span></button>`; }).join("");
+  $("cats").innerHTML = cats.map((o) => { const on = sel.includes(o.id); return `<button type="button" class="tile${on ? " on" : ""}" data-id="${o.id}" aria-pressed="${on}"><span class="ti">${icon(o.id)}</span><span class="tl">${esc(o.label)}</span></button>`; }).join("");
   $("adv-count").textContent = sel.length; $("adv-count").hidden = !sel.length;
 }
 function toggleAdv(open) { open = open == null ? $("adv").hidden : open; $("adv").hidden = !open; $("adv-toggle").setAttribute("aria-expanded", String(open)); if (open) track("advanced_open", {}); }
@@ -110,7 +107,7 @@ function applyI18n(opts) {
   $("t-adv").textContent = t("adv"); $("t-adv-title").textContent = t("advTitle"); $("t-adv-sub").textContent = t("advSub"); $("adv-clear").textContent = t("clear");
   CLASH = new Set((opts.clashes || []).map(([a, b]) => clashKey(a, b))); prune(); renderBar();
   const sel = $("sort"); sel.innerHTML = ""; ["relevance", "price_asc", "price_desc"].forEach((k) => { const o = document.createElement("option"); o.value = k; o.textContent = t(k); sel.appendChild(o); }); sel.value = state.sort;
-  const ex = $("examples"); ex.innerHTML = ""; EXAMPLES.forEach((e) => { const b = document.createElement("button"); b.type = "button"; b.textContent = [e.gender, e.age, e.occasion, ...(e.personality || [])].filter(Boolean).map((l) => state.labels[l]).join(" · "); b.onclick = () => { state.sel = { gender: e.gender || "", age: e.age || "", occasion: e.occasion || "", personality: [...(e.personality || [])], budget: "", category: [] }; applyI18n(opts); showSearch(); search(true); }; ex.appendChild(b); });
+  const ex = $("examples"); ex.innerHTML = ""; EXAMPLES.forEach((e) => { const b = document.createElement("button"); b.type = "button"; b.innerHTML = icon(e.occasion || (e.personality || [])[0] || e.age || e.gender || "gift") + esc([e.gender, e.age, e.occasion, ...(e.personality || [])].filter(Boolean).map((l) => state.labels[l]).join(" · ")); b.onclick = () => { state.sel = { gender: e.gender || "", age: e.age || "", occasion: e.occasion || "", personality: [...(e.personality || [])], budget: "", category: [] }; applyI18n(opts); showSearch(); search(true); }; ex.appendChild(b); });
 }
 /* Settings menu: the visitor's country is picked automatically (see detect); the menu lets them change it. */
 const PICKED = "gd_country";          // set only when the visitor picks a country in the menu
@@ -165,7 +162,7 @@ async function loadUpcoming() {
   let u; try { u = await GF.upcoming(cc); } catch (e) { return; }
   if (!u || cc !== state.country || !u.results.length) return;
   const date = new Date(u.date + "T12:00:00").toLocaleDateString(state.lang, { day: "numeric", month: "long" });
-  $("up-title").textContent = `🎁 ${t("up_title", { occ: u.label })}`;
+  $("up-title").innerHTML = `${icon(u.occasion)} ${esc(t("up_title", { occ: u.label }))}`;
   $("up-sub").textContent = u.days === 0 ? t("up_today", { occ: u.label }) : t("up_days", { occ: u.label, n: u.days, date });
   $("up-all").textContent = t("up_all", { occ: u.label });
   $("up-all").onclick = () => { track("upcoming_all", { occasion: u.occasion }); state.sel = { gender: "", age: "", occasion: u.occasion, personality: [], budget: "", category: [] }; applyI18n(state.opts); search(true); };
@@ -202,7 +199,7 @@ async function search(reset, quiet) {       // quiet: a list page filling in its
     pageView("/search", t("title"));
   }
   $("demo").hidden = !data.demo;
-  if (!data.results.length && state.offset === 0) $("results").innerHTML = `<div class="empty">${t("empty")}</div>`;
+  if (!data.results.length && state.offset === 0) $("results").innerHTML = `<div class="empty">${icon("search")}<span>${t("empty")}</span></div>`;
   data.results.forEach((r) => $("results").appendChild(card(r)));
   state.offset += data.results.length;
   const names = [...(state.sel.category || []), state.sel.gender, state.sel.age, state.sel.occasion, ...state.sel.personality].filter(Boolean).map((l) => state.labels[l] || l);
@@ -213,9 +210,9 @@ async function search(reset, quiet) {       // quiet: a list page filling in its
 }
 function card(r) {
   const el = document.createElement("article"); el.className = "card";
-  const thumb = r.image ? `<img src="${esc(r.image)}" alt="" loading="lazy">` : `<span aria-hidden="true">${r.emoji}</span>`;
+  const thumb = r.image ? `<img src="${esc(r.image)}" alt="" loading="lazy">` : `<span class="noimg" aria-hidden="true">${icon("gift")}</span>`;
   const match = r.match != null ? `<span class="badge match">${t("match", { n: r.match })}</span>` : "";
-  const pics = r.gallery > 1 ? `<span class="badge pics">📷 ${r.gallery}</span>` : "";
+  const pics = r.gallery > 1 ? `<span class="badge pics">${icon("camera")} ${r.gallery}</span>` : "";
   const was = r.rrp_text ? `<s class="was">${esc(r.rrp_text)}</s>` : "";
   el.innerHTML = `<a class="thumb" href="${esc(r.detail)}" data-id="${esc(r.id)}">${thumb}<span class="badge shop">${esc(r.merchant)}</span>${match}${pics}</a>
     <div class="body"><h4><a href="${esc(r.detail)}" data-id="${esc(r.id)}">${esc(r.title)}</a></h4><div class="desc">${esc(r.description)}</div>
@@ -246,7 +243,7 @@ function renderProduct(d) {
   const imgs = d.images && d.images.length ? d.images : [];
   const gallery = imgs.length
     ? `<div class="gallery"><div class="main"><img id="g-main" src="${esc(imgs[0])}" alt="${esc(d.title)}"></div>${imgs.length > 1 ? `<div class="thumbs">${imgs.map((u, i) => `<button type="button" class="${i === 0 ? "on" : ""}" data-src="${esc(u)}"><img src="${esc(u)}" alt="" loading="lazy"></button>`).join("")}</div>` : ""}</div>`
-    : `<div class="gallery"><div class="main emoji">${d.emoji || "🎁"}</div></div>`;
+    : `<div class="gallery"><div class="main emoji">${icon("gift")}</div></div>`;
   const labels = Object.entries(d.labels || {}).filter(([, ls]) => ls.length).map(([facet, ls]) => `<div class="facet-row"><span class="facet-name">${esc(t(facet))}</span>${ls.map((l) => `<span class="chip ${facet}">${esc(l.label)}</span>`).join("")}</div>`).join("");
   const details = DETAIL_KEYS.filter((k) => d.details && d.details[k]).map((k) => `<div class="row"><dt>${esc(t(k))}</dt><dd>${esc(d.details[k])}</dd></div>`).join("");
   const meta = [d.brand ? `<div class="row"><dt>${esc(t("brand"))}</dt><dd>${esc(d.brand)}</dd></div>` : "", d.category ? `<div class="row"><dt>${esc(t("category"))}</dt><dd>${esc(d.category)}</dd></div>` : "", d.product_type && d.product_type !== d.category ? `<div class="row"><dt>${esc(t("category"))}</dt><dd>${esc(d.product_type)}</dd></div>` : ""].join("");
@@ -268,7 +265,7 @@ function renderProduct(d) {
   $("product").querySelector(".cta").onclick = () => track("shop_click", { item_id: d.id, item_name: d.title, merchant: d.merchant, price: d.price, currency: d.currency, from: "product" });
   $("product").querySelectorAll(".thumbs button").forEach((b) => { b.onclick = () => { $("g-main").src = b.dataset.src; $("product").querySelectorAll(".thumbs button").forEach((x) => x.classList.toggle("on", x === b)); }; b.querySelector("img").onerror = () => b.remove(); });
   const main = $("g-main");
-  if (main) main.onerror = () => { const left = imgs.filter((u) => u !== main.src && u !== main.getAttribute("src")); if (left.length) { imgs.splice(0, imgs.length, ...left); main.src = left[0]; } else { reportBroken(d.id); $("product").querySelector(".gallery").innerHTML = `<div class="main emoji">🎁</div>`; } };
+  if (main) main.onerror = () => { const left = imgs.filter((u) => u !== main.src && u !== main.getAttribute("src")); if (left.length) { imgs.splice(0, imgs.length, ...left); main.src = left[0]; } else { reportBroken(d.id); $("product").querySelector(".gallery").innerHTML = `<div class="main emoji">${icon("gift")}</div>`; } };
   document.title = `${d.title} · giftdetect.com`;
   const sims = d.similar || []; $("t-similar").hidden = !sims.length; $("similar").innerHTML = ""; sims.forEach((r) => $("similar").appendChild(card(r)));
 }

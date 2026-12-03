@@ -99,3 +99,22 @@ def test_home_showcase_follows_the_calendar(tmp_path):
     assert "post-card" not in top and low.count("post-card") == 4 and "<svg" in top    # the newest articles go to the bottom of the page
     fr = (tmp_path / "home" / "fr.html").read_text(encoding="utf-8")                    # no list pages in France: guides only
     assert "show-hero" not in fr and "post-card" in fr.split("<!--blog-->")[1]
+
+
+def test_every_search_option_has_a_drawing():
+    import re
+    import icons
+    from app.taxonomy import FACETS
+    ids = {i for f in ("gender", "age", "occasion", "personality", "category") for i in FACETS[f] if i != "unisex"}
+    assert not ids - set(icons.ICONS), ids - set(icons.ICONS)
+    assert {x[4] for x in list_pages.LISTS} <= set(icons.ICONS) and set(icons.FIELD.values()) <= set(icons.ICONS)
+    assert all(f"budget-{n}" in icons.ICONS for n in range(5))
+    web = os.path.join(ROOT, "web")
+    used = set(re.findall(r'icon\("([\w-]+)"\)', open(os.path.join(web, "ui.js"), encoding="utf-8").read()))
+    used |= set(re.findall(r"\{\{i:([\w-]+)\}\}", open(os.path.join(web, "body.html"), encoding="utf-8").read()))
+    assert used and used <= set(icons.ICONS), used - set(icons.ICONS)
+    sprite = icons.sprite()
+    assert sprite.count("<symbol ") == len(icons.ICONS) and "Gradient" not in sprite        # flat fills: the sprite is referenced from another file
+    for name in ("ui.js", "body.html", "style.css"):                                        # no stock emoji left in the interface
+        text = open(os.path.join(web, name), encoding="utf-8").read().replace("\u2713", "")       # the check mark of the country menu is type
+        assert not re.search("[\U0001F300-\U0001FAFF☀-➿]", text), name

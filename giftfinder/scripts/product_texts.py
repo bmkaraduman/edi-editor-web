@@ -23,6 +23,9 @@ import os
 import re
 import sys
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import icons  # noqa: E402
+
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, ".."))
 
@@ -171,7 +174,7 @@ def build_pages(dest, render, items, appears, countries, labels):
         url = f"{SITE}/p/{it['id']}/"
         imgs = ([it["i"]] if it.get("i") else []) + list(it.get("imgs") or [])
         gallery = (f'<div class="gallery"><div class="main"><img id="g-main" src="{esc(imgs[0])}" alt="{esc(it["t"])}"></div></div>' if imgs
-                   else f'<div class="gallery"><div class="main emoji">{esc(it.get("e") or "🎁")}</div></div>')
+                   else f'<div class="gallery"><div class="main emoji">{icons.use("gift")}</div></div>')
         chips = "".join(f'<span class="chip {f}">{esc(labels.get(l, {}).get(lang, l))}</span>' for f, ls in (it.get("lab") or {}).items() for l in ls if l != "unisex")
         lists = "".join(f'<a class="chip-link" href="{u}">{esc(h)}</a>' for u, h in appears.get(it["id"], [])[:6])
         body = f"""{gallery}

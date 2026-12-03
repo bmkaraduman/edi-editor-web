@@ -21,6 +21,7 @@ import statistics
 
 import art
 import blog_pages
+import icons
 
 SITE = "https://giftdetect.com"
 CONTENT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "content", "lists")
@@ -29,52 +30,52 @@ MIN_MATCH = 70           # "fits well": the match badge the search shows, in per
 SHOWN = 36               # products in the HTML (one page of the search)
 POOL = 1000              # how deep we look for good matches
 
-# (id, group, search filters, blog article id or None, emoji)
+# (id, group, search filters, blog article id or None, icon: a drawing of icons.py)
 LISTS = [
-    ("for-her", "who", {"gender": "female"}, "birthday-gifts-for-her", "👩"),
-    ("for-him", "who", {"gender": "male"}, "birthday-gifts-for-him", "👨"),
-    ("for-mom", "who", {"gender": "female", "occasion": "mothers_day"}, "gifts-for-mom", "💐"),
-    ("for-dad", "who", {"gender": "male", "occasion": "fathers_day"}, "gifts-for-dad", "👔"),
-    ("for-girlfriend", "who", {"gender": "female", "occasion": "valentines"}, "valentines-day-gifts", "💝"),
-    ("for-boyfriend", "who", {"gender": "male", "occasion": "valentines"}, "valentines-day-gifts", "💙"),
-    ("for-kids", "who", {"age": "child"}, None, "🧒"),
-    ("for-teens", "who", {"age": "teen"}, "gifts-for-teenagers", "🎧"),
-    ("for-grandparents", "who", {"age": "senior"}, "gifts-for-grandparents", "👵"),
-    ("birthday", "occasion", {"occasion": "birthday"}, None, "🎂"),
-    ("christmas", "occasion", {"occasion": "christmas"}, "christmas-gift-ideas", "🎄"),
-    ("valentines", "occasion", {"occasion": "valentines"}, "valentines-day-gifts", "❤️"),
-    ("anniversary", "occasion", {"occasion": "anniversary"}, "anniversary-gifts", "💑"),
-    ("wedding", "occasion", {"occasion": "wedding"}, None, "💍"),
-    ("housewarming", "occasion", {"occasion": "housewarming"}, "housewarming-gifts", "🏡"),
-    ("graduation", "occasion", {"occasion": "graduation"}, "graduation-gifts", "🎓"),
-    ("retirement", "occasion", {"occasion": "retirement"}, "retirement-gifts", "🏖️"),
-    ("new-baby", "occasion", {"occasion": "new_baby"}, "new-baby-gifts", "🍼"),
-    ("thank-you", "occasion", {"occasion": "thank_you"}, None, "🙏"),
-    ("get-well", "occasion", {"occasion": "get_well"}, None, "🌷"),
-    ("birthday-for-her", "combo", {"gender": "female", "occasion": "birthday"}, "birthday-gifts-for-her", "🎂"),
-    ("birthday-for-him", "combo", {"gender": "male", "occasion": "birthday"}, "birthday-gifts-for-him", "🎉"),
-    ("birthday-for-kids", "combo", {"age": "child", "occasion": "birthday"}, None, "🎈"),
-    ("birthday-for-teens", "combo", {"age": "teen", "occasion": "birthday"}, "gifts-for-teenagers", "🎧"),
-    ("christmas-for-her", "combo", {"gender": "female", "occasion": "christmas"}, "christmas-gift-ideas", "🎄"),
-    ("christmas-for-him", "combo", {"gender": "male", "occasion": "christmas"}, "christmas-gift-ideas", "🎅"),
-    ("christmas-for-kids", "combo", {"age": "child", "occasion": "christmas"}, "christmas-gift-ideas", "🧸"),
-    ("christmas-for-teens", "combo", {"age": "teen", "occasion": "christmas"}, "christmas-gift-ideas", "🎁"),
-    ("tech", "interest", {"personality": "tech"}, None, "💻"),
-    ("gamer", "interest", {"personality": "gamer"}, "gifts-for-gamers", "🎮"),
-    ("foodie", "interest", {"personality": "foodie"}, None, "🍝"),
-    ("coffee_tea", "interest", {"personality": "coffee_tea"}, "coffee-and-tea-gifts", "☕"),
-    ("outdoor", "interest", {"personality": "outdoor"}, None, "🏕️"),
-    ("fitness", "interest", {"personality": "fitness"}, None, "🏋️"),
-    ("bookworm", "interest", {"personality": "bookworm"}, None, "📚"),
-    ("artist", "interest", {"personality": "artist"}, None, "🎨"),
-    ("music", "interest", {"personality": "music"}, None, "🎵"),
-    ("traveler", "interest", {"personality": "traveler"}, "gifts-for-travelers", "✈️"),
-    ("homebody", "interest", {"personality": "homebody"}, None, "🛋️"),
-    ("fashion", "interest", {"personality": "fashion"}, None, "👗"),
-    ("gardener", "interest", {"personality": "gardener"}, "gifts-for-gardeners", "🌱"),
-    ("pet_lover", "interest", {"personality": "pet_lover"}, "gifts-for-pet-lovers", "🐾"),
-    ("wellness", "interest", {"personality": "wellness"}, None, "🧖"),
-    ("maker", "interest", {"personality": "maker"}, None, "🔧"),
+    ("for-her", "who", {"gender": "female"}, "birthday-gifts-for-her", "female"),
+    ("for-him", "who", {"gender": "male"}, "birthday-gifts-for-him", "male"),
+    ("for-mom", "who", {"gender": "female", "occasion": "mothers_day"}, "gifts-for-mom", "mothers_day"),
+    ("for-dad", "who", {"gender": "male", "occasion": "fathers_day"}, "gifts-for-dad", "fathers_day"),
+    ("for-girlfriend", "who", {"gender": "female", "occasion": "valentines"}, "valentines-day-gifts", "heart"),
+    ("for-boyfriend", "who", {"gender": "male", "occasion": "valentines"}, "valentines-day-gifts", "gift-violet"),
+    ("for-kids", "who", {"age": "child"}, None, "child"),
+    ("for-teens", "who", {"age": "teen"}, "gifts-for-teenagers", "teen"),
+    ("for-grandparents", "who", {"age": "senior"}, "gifts-for-grandparents", "senior"),
+    ("birthday", "occasion", {"occasion": "birthday"}, None, "birthday"),
+    ("christmas", "occasion", {"occasion": "christmas"}, "christmas-gift-ideas", "christmas"),
+    ("valentines", "occasion", {"occasion": "valentines"}, "valentines-day-gifts", "valentines"),
+    ("anniversary", "occasion", {"occasion": "anniversary"}, "anniversary-gifts", "anniversary"),
+    ("wedding", "occasion", {"occasion": "wedding"}, None, "wedding"),
+    ("housewarming", "occasion", {"occasion": "housewarming"}, "housewarming-gifts", "housewarming"),
+    ("graduation", "occasion", {"occasion": "graduation"}, "graduation-gifts", "graduation"),
+    ("retirement", "occasion", {"occasion": "retirement"}, "retirement-gifts", "retirement"),
+    ("new-baby", "occasion", {"occasion": "new_baby"}, "new-baby-gifts", "new_baby"),
+    ("thank-you", "occasion", {"occasion": "thank_you"}, None, "thank_you"),
+    ("get-well", "occasion", {"occasion": "get_well"}, None, "get_well"),
+    ("birthday-for-her", "combo", {"gender": "female", "occasion": "birthday"}, "birthday-gifts-for-her", "birthday"),
+    ("birthday-for-him", "combo", {"gender": "male", "occasion": "birthday"}, "birthday-gifts-for-him", "popper"),
+    ("birthday-for-kids", "combo", {"age": "child", "occasion": "birthday"}, None, "balloon"),
+    ("birthday-for-teens", "combo", {"age": "teen", "occasion": "birthday"}, "gifts-for-teenagers", "teen"),
+    ("christmas-for-her", "combo", {"gender": "female", "occasion": "christmas"}, "christmas-gift-ideas", "christmas"),
+    ("christmas-for-him", "combo", {"gender": "male", "occasion": "christmas"}, "christmas-gift-ideas", "santa"),
+    ("christmas-for-kids", "combo", {"age": "child", "occasion": "christmas"}, "christmas-gift-ideas", "teddy"),
+    ("christmas-for-teens", "combo", {"age": "teen", "occasion": "christmas"}, "christmas-gift-ideas", "gift"),
+    ("tech", "interest", {"personality": "tech"}, None, "tech"),
+    ("gamer", "interest", {"personality": "gamer"}, "gifts-for-gamers", "gamer"),
+    ("foodie", "interest", {"personality": "foodie"}, None, "foodie"),
+    ("coffee_tea", "interest", {"personality": "coffee_tea"}, "coffee-and-tea-gifts", "coffee_tea"),
+    ("outdoor", "interest", {"personality": "outdoor"}, None, "outdoor"),
+    ("fitness", "interest", {"personality": "fitness"}, None, "fitness"),
+    ("bookworm", "interest", {"personality": "bookworm"}, None, "bookworm"),
+    ("artist", "interest", {"personality": "artist"}, None, "artist"),
+    ("music", "interest", {"personality": "music"}, None, "music"),
+    ("traveler", "interest", {"personality": "traveler"}, "gifts-for-travelers", "traveler"),
+    ("homebody", "interest", {"personality": "homebody"}, None, "homebody"),
+    ("fashion", "interest", {"personality": "fashion"}, None, "fashion"),
+    ("gardener", "interest", {"personality": "gardener"}, "gifts-for-gardeners", "gardener"),
+    ("pet_lover", "interest", {"personality": "pet_lover"}, "gifts-for-pet-lovers", "pet_lover"),
+    ("wellness", "interest", {"personality": "wellness"}, None, "wellness"),
+    ("maker", "interest", {"personality": "maker"}, None, "maker"),
 ]
 GROUPS = ["who", "occasion", "combo", "interest"]
 BY_ID = {l[0]: l for l in LISTS}
@@ -142,7 +143,7 @@ def showcase(cc, lang, pages, h1_of, intro_of, articles, pics, today, up):
         when = f'<time datetime="{up["date"]}" data-day></time>' if dated else ""
         thumbs = "".join(f'<img src="{esc(r["image"])}" alt="" loading="lazy">' for r in [r for r in p["results"] if r.get("image")][:4])
         parts.append(f'<a class="show-hero" href="{p["url"]}" data-show="hero"><span class="sh-text">'
-                     f'<span class="sh-kicker"><span aria-hidden="true">{emoji}</span> {esc(S["coming"]) if dated else ""}{when}</span>'
+                     f'<span class="sh-kicker">{icons.use(emoji)} {esc(S["coming"]) if dated else ""}{when}</span>'
                      f'<strong class="sh-title">{esc(h1_of(cc, lid, None))}</strong><span class="sh-sub">{esc(intro_of(lid))}</span>'
                      f'<span class="sh-cta">{esc(S["see"])} →</span></span><span class="sh-pics" aria-hidden="true">{thumbs}</span></a>')
     tiles = []
@@ -241,7 +242,7 @@ def card(r, link, view, eager=False):
     """The search's result card (web/ui.js card()), as static HTML."""
     pid = esc(r["id"])
     thumb = (f'<img src="{esc(r["image"])}" alt="{esc(r["title"])}"{"" if eager else " loading=\"lazy\""} '
-             f'onerror="this.closest(\'article\').remove()">' if r.get("image") else f'<span aria-hidden="true">{esc(r.get("emoji") or "🎁")}</span>')
+             f'onerror="this.closest(\'article\').remove()">' if r.get("image") else f'<span class="noimg" aria-hidden="true">{icons.use("gift")}</span>')
     was = f' <s class="was">{esc(r["rrp_text"])}</s>' if r.get("rrp_text") else ""
     return (f'<article class="card"><a class="thumb" href="/p/{pid}" data-id="{pid}">{thumb}<span class="badge shop">{esc(r["merchant"])}</span></a>'
             f'<div class="body"><h4><a href="/p/{pid}" data-id="{pid}">{esc(r["title"])}</a></h4><div class="desc">{esc((r.get("description") or "")[:300])}</div>'
@@ -249,8 +250,9 @@ def card(r, link, view, eager=False):
             f'<a class="buy" href="{esc(link)}" target="_blank" rel="nofollow sponsored noopener">{esc(view)} →</a></div></div></article>')
 
 
-def chip(url, label, emoji=""):
-    return f'<a class="chip-link" href="{url}">{f"<span aria-hidden=\"true\">{emoji}</span> " if emoji else ""}{esc(label)}</a>'
+def chip(url, label, icon="", flag=""):
+    mark = icons.use(icon) + " " if icon else f'<span aria-hidden="true">{flag}</span> ' if flag else ""
+    return f'<a class="chip-link" href="{url}">{mark}{esc(label)}</a>'
 
 
 def hreflang_tags(alts, default=None):
@@ -323,7 +325,7 @@ def build(dest, render, engine, links, shown, countries, format_price):
         open(path, "w", encoding="utf-8").write(text)
 
     homes = {(countries[cc]["lang"], cc): f"{SITE}/{cc.lower()}/" for cc in shown}
-    country_links = "".join(chip(f"/{cc.lower()}/", countries[cc]["name"], countries[cc]["flag"]) for cc in shown)
+    country_links = "".join(chip(f"/{cc.lower()}/", countries[cc]["name"], flag=countries[cc]["flag"]) for cc in shown)
     urls = [(f"{SITE}/", homes, f"{SITE}/")]
 
     def list_chips(cc, keys):
@@ -358,13 +360,13 @@ def build(dest, render, engine, links, shown, countries, format_price):
             budget = chip(base["url"], L["h1"], emoji) + budget
         top = f"""<div class="list-head gutter" id="list-head"><div class="list-in">
 <nav class="crumbs" aria-label="breadcrumb">{'<span>›</span>'.join(f'<a href="{u}">{esc(n)}</a>' if i < len(crumbs) - 1 else f'<span aria-current="page">{esc(n)}</span>' for i, (n, u) in enumerate(crumbs))}</nav>
-<h1><span aria-hidden="true">{emoji}</span> {esc(h1)}</h1>
+<h1>{icons.use(emoji, "gi h1-icon")}{esc(h1)}</h1>
 <p class="list-intro">{esc(L['intro'])}</p>
 <p class="list-stats">{esc(fill(ui['stats'], **nums))}{' ' + esc(fill(ui['under_intro'], **nums)) if ti is not None else ''}</p>
 {f'<p class="chips"><b>{esc(ui["budget"])}</b> {budget}</p>' if budget else ''}
 </div></div>"""
         art = blog_by.get(lang, {}).get(guide) if guide else None
-        guide_html = (f'<p class="list-guide"><a href="/blog/{lang}/{art["slug"]}/">📖 {esc(fill(ui["guide"], title=art["title"]))}</a></p>' if art else "")
+        guide_html = (f'<p class="list-guide"><a href="/blog/{lang}/{art["slug"]}/">{icons.use("book")} {esc(fill(ui["guide"], title=art["title"]))}</a></p>' if art else "")
         same = [(cc, x[0], None) for x in LISTS if x[1] == group and x[0] != lid]
         other = [(cc, x[0], None) for x in LISTS if x[1] != group and x[1] != "combo"]
         related = filters.get("occasion") or filters.get("gender") or filters.get("age")
@@ -374,7 +376,7 @@ def build(dest, render, engine, links, shown, countries, format_price):
 <aside class="hub"><h2>{esc(ui['more'])}</h2>
 <p class="chips">{list_chips(cc, combos + same)}</p>
 <p class="chips">{list_chips(cc, other)}</p>
-<p class="chips"><a class="chip-link" href="/{cc.lower()}/">🎁 {esc(ui['home'])}</a>{f'<a class="chip-link" href="/blog/{lang}/">📖 {esc(ui["blog"])}</a>' if lang in blog else ''}</p>
+<p class="chips"><a class="chip-link" href="/{cc.lower()}/">{icons.use("search")} {esc(ui['home'])}</a>{f'<a class="chip-link" href="/blog/{lang}/">{icons.use("book")} {esc(ui["blog"])}</a>' if lang in blog else ''}</p>
 </aside></div></div>"""
         cards = "".join(card(r, links.get(r["id"], f"/p/{r['id']}"), ui["view"], eager=i < 4) for i, r in enumerate(p["results"]))
         cfg = {"lang": lang, "country": cc, "fixed": True, "root": f"/{cc.lower()}/", "sel": search_qs(filters, None if ti is None else TIERS[countries[cc]["currency"]][ti])}
