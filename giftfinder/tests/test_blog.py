@@ -69,3 +69,16 @@ def test_build_writes_pages_with_alternates(tmp_path):
         assert '"@type": "BlogPosting"' in art and 'class="blog-cta"' in art
     sitemap = (tmp_path / "sitemap-blog.xml").read_text(encoding="utf-8")
     assert sitemap.count("<url>") == sum(len(DATA[l]) + 1 for l in langs)
+
+
+def test_dated_articles_lead_the_index_and_older_ones_go_to_the_archive(monkeypatch):
+    arts = [dict(a) for a in DATA["en"]]
+    for n in range(30):
+        arts.append({"id": f"story-{n}", "slug": f"story-{n}", "title": f"Story {n}", "description": "d", "date": f"2026-12-{n + 1:02d}", "body": "Text.", "words": 1})
+    stream = blog_pages.stream(arts)
+    assert stream[0]["id"] == "story-29" and all(a["id"] not in blog_pages.EMOJI for a in stream)
+    _, page = blog_pages.index_page("en", arts, ["en"])
+    assert 'href="/blog/en/archive/"' in page and page.count('href="/blog/en/story-') == blog_pages.STREAM + 1      # the newest leads, then 24
+    _, archive = blog_pages.archive_page("en", arts, ["en"])
+    assert archive.count("post-card") == len(stream)
+

@@ -1,7 +1,7 @@
 # Writing and translating a giftdetect.com blog article
 
 The format is in README.md (same folder). This file is the brief for whoever writes a new
-article (the weekly job writes one a week) and for its translations.
+article (the daily job writes three a day, see "The daily three") and for its translations.
 
 ## A new article (English first, content/blog/en/<id>.md)
 
@@ -77,3 +77,29 @@ applies, plus:
   If it refuses, try another file; after three refusals go without (the page then shows our
   own illustration). Add `image_alt:` (one sentence describing the picture) when it worked.
   Never take a picture from any other site.
+
+## The daily three
+
+Every day the blog gets three new articles about giving around the world, each in every
+language. They are dated articles: the blog index and the home pages show the newest first,
+older ones move to the archive page. Per day:
+
+* As many of the three as honestly possible are news (`kind: news`, section above): real
+  stories of roughly the last two weeks, from different countries where you can, never one
+  an existing article already covers.
+* The rest are stories (no `kind`): one custom, festival, craft, object or piece of gift
+  history from one country or culture, picked for the calendar where possible (a festival or
+  season of the coming four weeks somewhere in the world). Not a topic an existing article
+  already covers in depth (`ls content/blog/en`; the series of the first fifty guides cover
+  countries broadly, a story goes deep on one thing). Research it on the web like news: at
+  least two independent, reliable sources (encyclopedias, museums, cultural institutes,
+  national tourism or government culture pages, established newspapers), opened and read.
+  Every fact, date and name must be in them. 600-900 words, 4-6 `##` sections, at least 2
+  `[[search ...]]` buttons, 2-3 `blog:` links, a `## FAQ` with three questions. Front matter
+  has `sources:` like news (shown under the article), `date` today, `emoji` and `art`.
+  `id`: `story-<slug>`; for news `news-<slug>`.
+* The three of a day differ in country and in kind of topic (not three Christmas pieces).
+* Pictures as for news (Wikimedia Commons through `scripts/blog_image.py`, else `art:`).
+* Fewer than three is fine and better than a weak or unverified article; none on a day when
+  web search does not work.
+

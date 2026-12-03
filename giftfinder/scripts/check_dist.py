@@ -6,6 +6,8 @@ import json
 import os
 import sys
 
+MAX_FILES = int(os.environ.get("MAX_FILES", "20000"))
+
 
 def main(dest):
     problems = []
@@ -33,6 +35,12 @@ def main(dest):
     for needle in ('id="bar"', 'id="adv-toggle"', "/assets/app."):
         if needle not in page:
             problems.append(f"index.html lacks {needle}")
+    files = sum(len(names) for _, _, names in os.walk(dest))
+    print(f"files: {files} (Cloudflare Pages takes at most {MAX_FILES} per deployment)")
+    if files > MAX_FILES:
+        problems.append(f"{files} files, over Cloudflare Pages' limit of {MAX_FILES}")
+    elif files > MAX_FILES - 1500:
+        print(f"warning: only {MAX_FILES - files} files left under Cloudflare Pages' limit")
     if problems:
         sys.exit("not deploying: " + "; ".join(problems))
     print("build looks good")

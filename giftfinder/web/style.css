@@ -291,6 +291,7 @@ body.blog-mode .examples { display: none }
 .blog-head::before, .blog-head::after { content: "🎁"; position: absolute; font-size: 7rem; opacity: .16; top: -18px; left: 4%; transform: rotate(-14deg) }
 .blog-head::after { content: "🎀"; left: auto; right: 5%; top: auto; bottom: -26px; transform: rotate(12deg) }
 .blog-jump { justify-content: center; margin: 18px 0 0; position: relative }
+.blog-more { text-align: center; margin: 18px 0 0 }
 .blog-jump .chip-link small { opacity: .6; font-weight: 600; margin-left: 2px }
 .blog-in > h2 { font: 700 1.5rem/1.2 var(--display); letter-spacing: -.01em; margin: 40px 0 0; scroll-margin-top: 80px; display: flex; align-items: center; gap: 12px }
 .blog-in > h2::after { content: ""; flex: 1; height: 2px; background: var(--line) }

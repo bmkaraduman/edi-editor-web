@@ -162,6 +162,16 @@ düğmesi kategori kutucuklarını açar; seçilen kategori **kesin filtredir**
   ve vetolu ürünler (yedek parça, ofis mobilyası) katalogda yoktur. Genel "mobilya" kuralı
   (raf, "Möbel" kategorisi) kategoriyi etiketler ama ürünü tek başına kataloğa almaz.
 
+### Günlük blog
+
+Masaüstü uygulamasındaki "giftdetect-daily-blog" zamanlanmış görevi her gün 09:40'ta dünyadan hediye
+konulu üç yazı yazar (doğrulanabildiği kadarı gerçek haber, kalanı tek bir gelenek, bayram ya da zanaat
+üzerine kaynaklı yazı; kurallar `content/blog/WRITING.md`, "The daily three"), tüm dillere çevirtir,
+siteyi yeniden derler, yayınlar ve `content/blog` klasörünü commit eder. Blog dizini en yeni 24 tarihli
+yazıyı gösterir, hepsi `/blog/<dil>/archive/` sayfasındadır; anasayfanın altındaki satır en yenileri
+gösterir. Her yazı dil başına bir sayfa ekler: `check_dist.py` dosya sayısını yazar ve Cloudflare
+Pages'in 20.000 dosya sınırına 1.500 kala uyarır, aşılırsa yayını durdurur.
+
 ### Haftalık güncelleme
 
 Haftada bir kez katalog baştan kurulur (`scripts/weekly.sh`):

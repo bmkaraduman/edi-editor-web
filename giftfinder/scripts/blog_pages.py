@@ -57,6 +57,7 @@ EMOJI = {"christmas-gift-ideas": "🎄", "secret-santa-gifts": "🎅", "gifts-fo
 _IDS = list(EMOJI)
 # the blog index shows the guides in these groups (label key in T, ids)
 GROUPS = [("g_guides", _IDS[:20]), ("g_zodiac", _IDS[50:62]), ("g_world", _IDS[20:50])]
+STREAM = 24                                 # dated articles (news and daily stories) on the index; older ones are on the archive page
 PICKS = 8                                   # products shown under an article
 IMG = os.path.join(CONTENT, "img")          # <id>.jpg plus credits.json: {id: {credit, license, source, width, height}}
 
@@ -368,7 +369,7 @@ def article_page(a, lang, arts, by_id, pics=None, picks=None):
     toc = (f'<nav class="post-toc" aria-label="{esc(t["toc"])}"><b>{esc(t["toc"])}</b>'
            + "".join(f'<a href="#{i_}">{re.sub(r"<[^>]+>", "", h)}</a>' for i_, h in heads) + "</nav>") if len(heads) >= 3 else ""
     sources = ""
-    if a.get("kind") == "news" and a.get("sources"):                 # a news article names where its facts come from
+    if a.get("sources"):                 # a news article names where its facts come from
         links = [u for u in a["sources"].split() if u.startswith("http")]
         sources = (f'<p class="post-sources"><b>{esc(t["sources"])}:</b> '
                    + ", ".join(f'<a href="{esc(u)}" rel="nofollow noopener" target="_blank">{esc(urllib.parse.urlparse(u).netloc.removeprefix("www."))}</a>' for u in links) + "</p>")
@@ -403,13 +404,17 @@ def index_page(lang, arts, langs, pics=None):
     recent = (date.today() - timedelta(days=14)).isoformat()         # a weekly article leads the page for two weeks
     feat = max((a for a in arts if a["id"] not in EMOJI and a.get("date", "") >= recent), key=lambda a: a["date"], default=arts[0])
     done, sections, jump = {feat["id"]}, [], []
-    news = sorted((a["id"] for a in arts if a.get("kind") == "news"), key=lambda i: by[i].get("date", ""), reverse=True)
-    for key, ids in [("g_news", news)] + GROUPS + [("g_guides", [a["id"] for a in arts])]:        # the last one catches ids outside every group
+    news = stream(arts)
+    total = len(news)                                                # the index keeps the newest; the archive page has them all
+    news = [a["id"] for a in news[:STREAM + (1 if feat in news[:STREAM] else 0)]]
+    for key, ids in [("g_news", news)] + GROUPS:
         group = [by[i] for i in ids if i in by and i not in done]
         done.update(a["id"] for a in group)
         if group:
             first = key not in [k for k, _ in jump]
             sections.append((f'<h2 id="{key[2:]}">{esc(t[key])}</h2>' if first else "") + f'<div class="post-grid">{"".join(card(a, lang, pics) for a in group)}</div>')
+            if key == "g_news" and total > STREAM:
+                sections.append(f'<p class="blog-more"><a class="chip-link" href="/blog/{lang}/archive/">{esc(t["g_news"])} <small>{total}</small> →</a></p>')
             if first:
                 jump.append((key, len(group)))
     nav = "".join(f'<a class="chip-link" href="#{k[2:]}">{esc(t[k])} <small>{n}</small></a>' for k, n in jump) if len(jump) > 1 else ""
@@ -420,6 +425,23 @@ def index_page(lang, arts, langs, pics=None):
 <p class="blog-langs">{others}</p>
 </div></div>"""
     return head(lang, f"{t['title']} | giftdetect.com {t['blog']}", t["intro"], url, alt, ld=ld), page
+
+
+def stream(arts):
+    """The dated articles (news and the daily stories: every id outside the fixed series), newest first."""
+    return sorted((a for a in arts if a["id"] not in EMOJI), key=lambda a: (a.get("date", ""), a["id"]), reverse=True)
+
+
+def archive_page(lang, arts, langs, pics=None):
+    """/blog/<lang>/archive/: every dated article, newest first (the index shows only the newest STREAM)."""
+    t = T[lang]
+    url = f"{SITE}/blog/{lang}/archive/"
+    alt = alternates({l: f"{SITE}/blog/{l}/archive/" for l in langs})
+    page = f"""<div class="blog gutter" id="blog-wrap"><div class="blog-in">
+<header class="blog-head"><h1>{esc(t['g_news'])}</h1><nav class="chips blog-jump"><a class="chip-link" href="/blog/{lang}/">← {esc(t['title'])}</a></nav></header>
+<div class="post-grid">{"".join(card(a, lang, pics) for a in stream(arts))}</div>
+</div></div>"""
+    return head(lang, f"{t['g_news']} | giftdetect.com {t['blog']}", t["intro"], url, alt), page
 
 
 def hub_page(langs):
@@ -467,6 +489,10 @@ def build(dest, render, engine=None, links=None):
         h, p = index_page(lang, arts, langs, pics)
         write(lang, render(lang, h, p, cfg))
         urls.append((f"{SITE}/blog/{lang}/", {l: f"{SITE}/blog/{l}/" for l in langs}))
+        if len(stream(arts)) > STREAM:
+            h, p = archive_page(lang, arts, langs, pics)
+            write(os.path.join(lang, "archive"), render(lang, h, p, cfg))
+            urls.append((f"{SITE}/blog/{lang}/archive/", {l: f"{SITE}/blog/{l}/archive/" for l in langs}))
         for a in arts:
             h, p = article_page(a, lang, arts, by_id, pics, picks)
             write(os.path.join(lang, a["slug"]), render(lang, h, p, cfg))
