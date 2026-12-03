@@ -179,6 +179,9 @@ def main(dest):
         f.write("/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n")
     with open(os.path.join(dest, "robots.txt"), "w") as f:
         f.write("User-agent: *\nAllow: /\nSitemap: https://giftdetect.com/sitemap.xml\n")
+    root = os.path.join(WEB, "root")              # files served as they are from the site's root (search engines' ownership checks)
+    for name in os.listdir(root) if os.path.isdir(root) else []:
+        shutil.copy(os.path.join(root, name), os.path.join(dest, name))
     for name in os.listdir(dest):
         if name.startswith("sitemap-") and name.endswith(".xml"):
             os.remove(os.path.join(dest, name))
