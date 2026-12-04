@@ -40,6 +40,10 @@ DESC_CHARS = 400
 FAVICON = urllib.parse.quote(icons.inline("gift", ""), safe="/:=' ")
 
 
+# Part of the asset names' hash. Raise it to rename app.<tag>.css/js when a bad copy is cached under
+# the current name (assets are cached for a year, so a fixed file under the same name is not seen).
+ASSET_REV = "2"
+
 def page_renderer(dest=None):
     """render(lang, head, blog_html="", blog_cfg=None, slots=None) -> a full page: the gift search, plus
     (on blog and list pages) content under the results.
@@ -58,7 +62,7 @@ def page_renderer(dest=None):
         assets = os.path.join(dest, "assets")
         shutil.rmtree(assets, ignore_errors=True)
         os.makedirs(assets)
-        tag = hashlib.sha1((css + js).encode("utf-8")).hexdigest()[:10]
+        tag = hashlib.sha1((ASSET_REV + css + js).encode("utf-8")).hexdigest()[:10]
         open(os.path.join(assets, f"app.{tag}.css"), "w", encoding="utf-8").write(css)
         open(os.path.join(assets, f"app.{tag}.js"), "w", encoding="utf-8").write(js)
         open(os.path.join(assets, os.path.basename(icons.URL)), "w", encoding="utf-8").write(icons.sprite())
@@ -176,7 +180,10 @@ def main(dest):
         # which opens the product in the browser and keeps itself out of the index (web/ui.js)
         f.write("# /p/<id> without a page of its own falls back to /index.html\n")
     with open(os.path.join(dest, "_headers"), "w") as f:
-        f.write("/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n")
+        # browsers keep the assets for a year (their names change with their content); Cloudflare's
+        # own cache keeps none: in the seconds after a deploy an edge still on the old version answers
+        # a new asset name with index.html, and it once kept that answer as the stylesheet for a year
+        f.write("/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n  Cloudflare-CDN-Cache-Control: no-store\n")
     with open(os.path.join(dest, "robots.txt"), "w") as f:
         f.write("User-agent: *\nAllow: /\nSitemap: https://giftdetect.com/sitemap.xml\n")
     root = os.path.join(WEB, "root")              # files served as they are from the site's root (search engines' ownership checks)
