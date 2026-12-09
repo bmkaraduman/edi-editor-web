@@ -39,6 +39,11 @@ def test_lists_use_real_facet_ids():
         for k, v in filters.items():
             assert (k, v) == ("deal", True) or v in FACETS[k], (lid, k, v)
     assert set(list_pages.BUDGET_LISTS) <= set(list_pages.BY_ID)
+    assert set(list_pages.READ) <= set(list_pages.BY_ID)
+    articles = {n[:-3] for n in os.listdir(os.path.join(ROOT, "content", "blog", "en"))}
+    assert {i for ids in list_pages.READ.values() for i in ids} | set(list_pages.READ_ALWAYS) | {l[3] for l in list_pages.LISTS if l[3]} <= articles
+    assert list_pages.article_lists("gifts-for-dad", "gender=male occasion=fathers_day")[0] == "for-dad"
+    assert "christmas-for-her" in list_pages.article_lists("x", "occasion=christmas gender=female")
 
 
 def test_british_english_says_mum_under_the_same_id():
@@ -70,6 +75,13 @@ def test_build_writes_home_and_list_pages(tmp_path):
     assert "<h1>" in page and "Gifts for dad" in page and page.count('<article class="card">') == 20
     assert 'href="https://shop.example/0"' in page and 'rel="nofollow sponsored noopener"' in page
     assert "20 gift ideas from 3 shops in the United Kingdom" in page
+    assert "Shops on this page include: Shop 0, Shop 1, Shop 2." in page        # the country's own shops: pages of one language differ by country
+    assert page.count('class="post-card"') == 3 and 'href="/blog/en/' in page    # the guide and further reading
+    wedding = (tmp_path / "gb" / "gifts" / "wedding" / "index.html").read_text(encoding="utf-8")
+    assert wedding.count('class="post-card"') == 3                               # a list without a guide of its own still leads into the blog
+    chips = built["lists_of"]("de", "gifts-for-dad", "gender=male occasion=fathers_day")
+    assert 'href="/de/geschenke/fuer-papa/"' in chips and 0 < chips.count("chip-link") <= list_pages.ARTICLE_LISTS
+    assert 'href="/de/geschenke/' in built["lists_of"]("de", "story-of-something", "") and built["lists_of"]("fr", "gifts-for-dad", "") == ""
     assert '<link rel="canonical" href="https://giftdetect.com/gb/gifts/for-dad/">' in page
     assert '<link rel="alternate" hreflang="de-DE" href="https://giftdetect.com/de/geschenke/fuer-papa/">' in page
     assert 'hreflang="fr-FR"' not in page                       # too few products in France: no page, no alternate

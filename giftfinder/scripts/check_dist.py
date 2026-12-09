@@ -11,7 +11,7 @@ MAX_FILES = int(os.environ.get("MAX_FILES", "20000"))
 
 def main(dest):
     problems = []
-    for name in ("index.html", "data.json", "where.json", "_redirects", "sitemap.xml"):
+    for name in ("index.html", "404.html", "data.json", "where.json", "_redirects", "sitemap.xml"):
         if not os.path.exists(os.path.join(dest, name)) or os.path.getsize(os.path.join(dest, name)) == 0:
             problems.append(f"{name} is missing or empty")
     if problems:

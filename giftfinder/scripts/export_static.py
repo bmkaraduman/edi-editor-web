@@ -176,9 +176,9 @@ def main(dest):
     render = page_renderer(dest)
     with open(os.path.join(dest, "_redirects"), "w") as f:
         # a product with our own texts has a page of its own (p/<id>/index.html); every other
-        # /p/<id> has no file and gets index.html (Cloudflare Pages serves it for unknown paths),
-        # which opens the product in the browser and keeps itself out of the index (web/ui.js)
-        f.write("# /p/<id> without a page of its own falls back to /index.html\n")
+        # /p/<id> has no file and gets 404.html (written below: Cloudflare Pages serves it, with
+        # status 404, for unknown paths), which still opens the product in the browser
+        f.write("# /p/<id> without a page of its own gets /404.html (the app, status 404)\n")
     with open(os.path.join(dest, "_headers"), "w") as f:
         # browsers keep the assets for a year (their names change with their content); Cloudflare's
         # own cache keeps none: in the seconds after a deploy an edge still on the old version answers
@@ -195,11 +195,20 @@ def main(dest):
     # the home pages and gift lists (they also write index.html), then the blog; sitemap.xml indexes both
     lists = list_pages.build(dest, render, engine, {it["id"]: it["u"] for it in items}, shown, COUNTRIES, format_price)
     parts = [lists["sitemap"]]
+    # 404.html: the home page as the answer to every unknown path, so the app still opens an old or
+    # text-less /p/<id> for a visitor while search engines get a real 404 instead of a copy of the
+    # home page (Search Console listed thousands of old product addresses as "excluded by noindex")
+    home = open(os.path.join(dest, "index.html"), encoding="utf-8").read()
+    missing, n = re.subn(r'<link rel="canonical"[^>]*>', '<meta name="robots" content="noindex">', home, count=1)
+    if not n:
+        missing = home.replace("<head>", '<head><meta name="robots" content="noindex">', 1)
+    missing = re.sub(r'<link rel="alternate" hreflang="[^"]*"[^>]*>\n?', "", missing)
+    open(os.path.join(dest, "404.html"), "w", encoding="utf-8").write(missing)
     json.dump(lists["queue"], open(product_texts.QUEUE, "w", encoding="utf-8"), ensure_ascii=False)     # for product_texts.py todo
     products_map = product_texts.build_pages(dest, render, items, lists["appears"], COUNTRIES, UI_LABELS)
     if products_map:
         parts.append(products_map)
-    blog_map = blog_pages.build(dest, lambda lang, head, html, cfg: render(lang, head, html, cfg), engine, {it["id"]: it["u"] for it in items})
+    blog_map = blog_pages.build(dest, lambda lang, head, html, cfg: render(lang, head, html, cfg), engine, {it["id"]: it["u"] for it in items}, lists["lists_of"])
     if blog_map:
         parts.append(blog_map)
     with open(os.path.join(dest, "sitemap.xml"), "w", encoding="utf-8") as f:

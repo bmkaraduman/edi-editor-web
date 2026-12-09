@@ -99,6 +99,11 @@ older ones move to the archive page. Per day:
   has `sources:` like news (shown under the article), `date` today, `emoji` and `art`.
   `id`: `story-<slug>`; for news `news-<slug>`.
 * The three of a day differ in country and in kind of topic (not three Christmas pieces).
+* One of the three is, whenever an honest one can be found, from Denmark, Sweden, Finland or
+  Norway, or about something readers there search for in the coming weeks (a Nordic custom,
+  festival, craft or gift news). In the first week of Search Console data (December 2026) the
+  Danish and Swedish pages earned over half of the blog's impressions, English and Dutch almost
+  none. Not at the price of a weak or unverified article: then the day has no Nordic piece.
 * Pictures as for news (Wikimedia Commons through `scripts/blog_image.py`, else `art:`).
 * Fewer than three is fine and better than a weak or unverified article; none on a day when
   web search does not work.

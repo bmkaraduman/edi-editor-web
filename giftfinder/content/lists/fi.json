@@ -26,7 +26,8 @@
     "blog": "Lahjaoppaat blogissa",
     "view": "Katso",
     "deal": "Tarjoukset",
-    "deal_stats": "{n} tarjouslahjaa, jopa {off} % alennusta"
+    "deal_stats": "{n} tarjouslahjaa, jopa {off} % alennusta",
+    "from_shops": "Kaupoista muun muassa: {names}."
   },
   "lists": {
     "deals": {

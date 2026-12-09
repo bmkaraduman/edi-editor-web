@@ -26,7 +26,8 @@
     "blog": "Guides cadeaux sur le blog",
     "view": "Voir",
     "deal": "Promos",
-    "deal_stats": "{n} cadeaux en promotion, jusqu'à -{off} %"
+    "deal_stats": "{n} cadeaux en promotion, jusqu'à -{off} %",
+    "from_shops": "Parmi les boutiques : {names}."
   },
   "lists": {
     "deals": {

@@ -26,7 +26,8 @@
     "blog": "Presentguider i bloggen",
     "view": "Visa",
     "deal": "Erbjudanden",
-    "deal_stats": "{n} presenter på kampanj, upp till {off} % rabatt"
+    "deal_stats": "{n} presenter på kampanj, upp till {off} % rabatt",
+    "from_shops": "Bland butikerna: {names}."
   },
   "lists": {
     "deals": {

@@ -26,7 +26,8 @@
     "blog": "Gift guides on the blog",
     "view": "View",
     "deal": "Deals",
-    "deal_stats": "{n} gifts on offer, up to {off}% off"
+    "deal_stats": "{n} gifts on offer, up to {off}% off",
+    "from_shops": "Shops on this page include: {names}."
   },
   "lists": {
     "deals": {

@@ -336,7 +336,7 @@ def picker(engine, links):
     return picks
 
 
-def article_page(a, lang, arts, by_id, pics=None, picks=None):
+def article_page(a, lang, arts, by_id, pics=None, picks=None, lists_of=None):
     t = T[lang]
     pic = (pics or {}).get(a["id"])
     slugs = {x["id"]: x["slug"] for x in arts}
@@ -379,6 +379,8 @@ def article_page(a, lang, arts, by_id, pics=None, picks=None):
                    + ", ".join(f'<a href="{esc(u)}" rel="nofollow noopener" target="_blank">{esc(urllib.parse.urlparse(u).netloc.removeprefix("www."))}</a>' for u in links) + "</p>")
     cards = picks(a, lang) if picks else ""
     shop = (f'<section class="post-picks"><h2>{esc(t["picks"])}</h2><div class="grid">{cards}</div>{main_cta}</section>' if cards else "")
+    chips = lists_of(lang, a["id"], a.get("search", "")) if lists_of else ""      # the gift lists this article is about (list_pages.build)
+    lists = f'<aside class="post-lists"><h2>{esc(t["lead"])}</h2><p class="chips">{chips}</p></aside>' if chips else ""
     page = f"""<div class="blog gutter" id="blog-wrap"><div class="blog-in">
 <nav class="crumbs" aria-label="breadcrumb"><a href="/">giftdetect.com</a><span>›</span><a href="/blog/{lang}/">{esc(t['blog'])}</a><span>›</span><span aria-current="page">{esc(a['title'])}</span></nav>
 <article class="post">
@@ -391,6 +393,7 @@ def article_page(a, lang, arts, by_id, pics=None, picks=None):
 {'' if cards else main_cta}
 </article>
 {shop}
+{lists}
 <aside class="related"><h2>{esc(t['related'])}</h2><div class="post-grid">{''.join(card(x, lang, pics) for x in related)}</div></aside>
 </div></div>"""
     og = f'\n<meta property="og:image" content="{SITE}/blog/img/{a["id"]}.jpg"><meta name="twitter:card" content="summary_large_image">' if pic else ""
@@ -459,9 +462,10 @@ def hub_page(langs):
     return head("en", "giftdetect.com Blog: gift guides", T["en"]["intro"], f"{SITE}/blog/", alt, robots="noindex, follow"), page
 
 
-def build(dest, render, engine=None, links=None):
+def build(dest, render, engine=None, links=None, lists_of=None):
     """Write every blog page with `render(lang, head_html, blog_html, blog_cfg) -> full page`.
     With the search engine (and links: {product id: shop link}) an article ends with the products its search finds.
+    With lists_of (list_pages.build) it also links to the gift lists it is about.
     Returns the sitemap file name (to add to sitemap.xml) or None when there is no content."""
     data = load(shown=ACTIVE_COUNTRIES)
     if not data:
@@ -498,7 +502,7 @@ def build(dest, render, engine=None, links=None):
             write(os.path.join(lang, "archive"), render(lang, h, p, cfg))
             urls.append((f"{SITE}/blog/{lang}/archive/", {l: f"{SITE}/blog/{l}/archive/" for l in langs}))
         for a in arts:
-            h, p = article_page(a, lang, arts, by_id, pics, picks)
+            h, p = article_page(a, lang, arts, by_id, pics, picks, lists_of)
             write(os.path.join(lang, a["slug"]), render(lang, h, p, cfg))
             urls.append((f"{SITE}/blog/{lang}/{a['slug']}/", {l: f"{SITE}/blog/{l}/{x['slug']}/" for l, x in by_id[a["id"]].items()}))
     with open(os.path.join(dest, "sitemap-blog.xml"), "w", encoding="utf-8") as f:

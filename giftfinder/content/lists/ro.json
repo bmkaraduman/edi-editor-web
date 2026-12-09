@@ -26,7 +26,8 @@
     "blog": "Ghiduri de cadouri pe blog",
     "view": "Vezi",
     "deal": "Oferte",
-    "deal_stats": "{n} cadouri la ofertă, cu până la {off}% reducere"
+    "deal_stats": "{n} cadouri la ofertă, cu până la {off}% reducere",
+    "from_shops": "Printre magazine: {names}."
   },
   "lists": {
     "deals": {

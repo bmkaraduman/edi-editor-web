@@ -26,7 +26,8 @@
     "blog": "Blogdaki hediye rehberleri",
     "view": "İncele",
     "deal": "Kampanyalar",
-    "deal_stats": "{n} kampanyalı hediye, %{off} varan indirim"
+    "deal_stats": "{n} kampanyalı hediye, %{off} varan indirim",
+    "from_shops": "Mağazalar arasında: {names}."
   },
   "lists": {
     "deals": {

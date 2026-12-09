@@ -26,7 +26,8 @@
     "blog": "Guías de regalos en el blog",
     "view": "Ver",
     "deal": "Ofertas",
-    "deal_stats": "{n} regalos en oferta, hasta un {off}% de descuento"
+    "deal_stats": "{n} regalos en oferta, hasta un {off}% de descuento",
+    "from_shops": "Entre las tiendas: {names}."
   },
   "lists": {
     "deals": {

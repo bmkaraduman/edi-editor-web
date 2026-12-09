@@ -26,7 +26,8 @@
     "blog": "Cadeaugidsen op het blog",
     "view": "Bekijken",
     "deal": "Aanbiedingen",
-    "deal_stats": "{n} cadeaus in de aanbieding, tot {off}% korting"
+    "deal_stats": "{n} cadeaus in de aanbieding, tot {off}% korting",
+    "from_shops": "Onder meer van: {names}."
   },
   "lists": {
     "deals": {

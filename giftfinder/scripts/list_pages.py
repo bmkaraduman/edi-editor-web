@@ -80,6 +80,27 @@ LISTS = [
 ]
 GROUPS = ["deal", "who", "occasion", "combo", "interest"]
 BY_ID = {l[0]: l for l in LISTS}
+# further reading under a list besides its guide (blog article ids), and the articles every list falls back on.
+# The same pairs link back: an article shows the lists it is read under (article_lists).
+READ = {
+    "for-mom": ["mothers-day-around-the-world"], "for-girlfriend": ["valentines-day-around-the-world"], "for-boyfriend": ["valentines-day-around-the-world"],
+    "for-kids": ["birthday-traditions-around-the-world", "coming-of-age-gifts-around-the-world"], "for-teens": ["coming-of-age-gifts-around-the-world"],
+    "birthday": ["birthday-gifts-for-her", "birthday-gifts-for-him", "birthday-traditions-around-the-world"],
+    "birthday-for-her": ["birthday-traditions-around-the-world"], "birthday-for-him": ["birthday-traditions-around-the-world"],
+    "birthday-for-kids": ["birthday-traditions-around-the-world"], "birthday-for-teens": ["birthday-traditions-around-the-world"],
+    "christmas": ["secret-santa-gifts", "christmas-gift-bringers-around-the-world"], "christmas-for-her": ["secret-santa-gifts", "christmas-gift-bringers-around-the-world"],
+    "christmas-for-him": ["secret-santa-gifts", "christmas-gift-bringers-around-the-world"], "christmas-for-kids": ["christmas-gift-bringers-around-the-world", "gift-exchange-games"],
+    "christmas-for-teens": ["gifts-for-teenagers", "gift-exchange-games"], "valentines": ["valentines-day-around-the-world", "flowers-as-gifts-around-the-world"],
+    "anniversary": ["flowers-as-gifts-around-the-world"], "wedding": ["wedding-gift-traditions-around-the-world", "anniversary-gifts"],
+    "housewarming": ["housewarming-traditions-around-the-world"], "graduation": ["coming-of-age-gifts-around-the-world"],
+    "new-baby": ["new-baby-traditions-around-the-world"], "thank-you": ["flowers-as-gifts-around-the-world", "food-gifts-around-the-world"],
+    "get-well": ["flowers-as-gifts-around-the-world"], "foodie": ["food-gifts-around-the-world", "coffee-and-tea-gifts"],
+    "coffee_tea": ["tea-and-coffee-gift-traditions"], "artist": ["handmade-gifts-from-around-the-world"], "maker": ["handmade-gifts-from-around-the-world"],
+    "gardener": ["flowers-as-gifts-around-the-world"], "deals": ["secret-santa-gifts"],
+}
+READ_ALWAYS = ["how-to-choose-a-gift", "gift-wrapping-traditions", "why-we-give-gifts"]
+READ_SHOWN = 3           # article cards under a list
+ARTICLE_LISTS = 6        # list links under an article
 # lists that also get "under <price>" pages, and the three price ceilings per currency
 # (the first three steps of the search bar's budget picker, web/ui.js BUDGETS)
 BUDGET_LISTS = ["christmas", "birthday", "for-her", "for-him", "for-mom", "for-dad", "for-kids"]
@@ -250,6 +271,28 @@ def search_qs(filters, price_max=None):
     return "&".join(q)
 
 
+def shop_name(m):
+    """A shop as a sentence names it: without the affiliate network's additions ("X Partnerprogramm AWIN", "Y DE", "Z (DE)")."""
+    m = re.sub(r"\s*[-|]?\s*(Partnerprogramm|Affiliate Program(me)?)?\s*\bAWIN\b", "", m, flags=re.I)
+    return re.sub(r"\s*(\([A-Z]{2}\)|\b[A-Z]{2})$", "", m).strip(" -|") or m
+
+
+def reading(lid):
+    """The blog article ids to read under a list: its guide, its further reading, then the general ones."""
+    ids = ([BY_ID[lid][3]] if BY_ID[lid][3] else []) + READ.get(lid, []) + READ_ALWAYS
+    return list(dict.fromkeys(ids))
+
+
+def article_lists(article_id, search=""):
+    """The list ids an article leads to: the lists it is read under, then the lists its own search
+    (`search` front matter, "occasion=christmas gender=female") is about, most specific first."""
+    f = dict(p.split("=", 1) for p in search.split() if "=" in p)
+    mine = {(k, v) for k in ("gender", "age", "occasion", "personality") for v in f.get(k, "").split(",") if v}
+    named = [l[0] for l in LISTS if article_id == l[3] or article_id in READ.get(l[0], [])]
+    about = [l[0] for l in sorted(LISTS, key=lambda l: -len(l[2])) if l[0] != "deals" and set(l[2].items()) <= mine]
+    return list(dict.fromkeys(named + about))
+
+
 # ---------------------------------------------------------------- html pieces
 def off_badge(r):
     """The campaign mark of a card: "-25%", or a percent sign for a voucher code."""
@@ -294,8 +337,9 @@ def sitemap_links(alts, default=None):
 # ---------------------------------------------------------------- build
 def build(dest, render, engine, links, shown, countries, format_price):
     """Write the home pages, the list pages and sitemap-pages.xml. Returns
-    {"sitemap": its name, "appears": {product id: [(list url, heading)]}, "queue": [{"id", "lists"}]}:
-    the products the lists show, most visible first (the order our own texts are written in).
+    {"sitemap": its name, "appears": {product id: [(list url, heading)]}, "queue": [{"id", "lists"}], "lists_of": ...}:
+    the products the lists show, most visible first (the order our own texts are written in), and
+    lists_of(lang, article id, search) -> the links an article shows to its gift lists.
 
     render(lang, head, blog_html, cfg, slots) -> page;  links: {product id: shop link};
     shown: the countries with products;  countries: app.config.COUNTRIES."""
@@ -325,8 +369,11 @@ def build(dest, render, engine, links, shown, countries, format_price):
                 if ti is not None:
                     url += t["under_slug"].replace("{n}", str(ceiling)) + "/"
                 prices = sorted(r["price"] for r in good)
+                per_shop = {}
+                for r in good:
+                    per_shop[r["merchant"]] = per_shop.get(r["merchant"], 0) + 1
                 pages[(cc, lid, ti)] = {
-                    "url": url, "results": good[:SHOWN], "n": len(good), "shops": len({r["merchant"] for r in good}),
+                    "url": url, "results": good[:SHOWN], "n": len(good), "shops": len(per_shop), "names": sorted(per_shop, key=lambda m: -per_shop[m])[:5],
                     "min": format_price(prices[0], cc), "max": format_price(prices[-1], cc),
                     "median": format_price(statistics.median(prices), cc), "off": max(((r.get("deal") or {}).get("off") or 0) for r in good), "price": None if ti is None else re.sub(r"[.,]00(?!\d)", "", format_price(ceiling, cc)),     # "under £40", not "£40.00"
                 }
@@ -352,6 +399,16 @@ def build(dest, render, engine, links, shown, countries, format_price):
 
     def list_chips(cc, keys):
         return "".join(chip(pages[k]["url"], h1_of(*k), BY_ID[k[1]][4]) for k in keys if k in pages)
+
+    pics = blog_pages.pictures()
+
+    def lists_of(lang, article_id, search=""):
+        """The links from an article to the gift lists of its language's main country (blog_pages.article_page)."""
+        cc = blog_pages.LANG_COUNTRY.get(lang)
+        keys = [(cc, lid, None) for lid in article_lists(article_id, search)]
+        if not any(k in pages for k in keys):
+            keys = [(cc, lid, None) for lid in ("birthday", "for-her", "for-him", "christmas")]
+        return list_chips(cc, [k for k in keys if k in pages][:ARTICLE_LISTS])
 
     # 2) list pages ------------------------------------------------------------------------
     for (cc, lid, ti), p in pages.items():
@@ -384,11 +441,15 @@ def build(dest, render, engine, links, shown, countries, format_price):
 <nav class="crumbs" aria-label="breadcrumb">{'<span>›</span>'.join(f'<a href="{u}">{esc(n)}</a>' if i < len(crumbs) - 1 else f'<span aria-current="page">{esc(n)}</span>' for i, (n, u) in enumerate(crumbs))}</nav>
 <h1>{icons.use(emoji, "gi h1-icon")}{esc(h1)}</h1>
 <p class="list-intro">{esc(L['intro'])}</p>
-<p class="list-stats">{esc(fill(ui['stats'], **nums))}{' ' + esc(fill(ui['under_intro'], **nums)) if ti is not None else ''}</p>
+<p class="list-stats">{esc(fill(ui['stats'], **nums))}{' ' + esc(fill(ui['under_intro'], **nums)) if ti is not None else ''}{' ' + esc(fill(ui['from_shops'], names=', '.join(dict.fromkeys(shop_name(m) for m in p['names'])))) if len(p['names']) > 1 else ''}</p>
 {f'<p class="chips"><b>{esc(ui["budget"])}</b> {budget}</p>' if budget else ''}
 </div></div>"""
         art = blog_by.get(lang, {}).get(guide) if guide else None
         guide_html = (f'<p class="list-guide"><a href="/blog/{lang}/{art["slug"]}/">{icons.use("book")} {esc(fill(ui["guide"], title=art["title"]))}</a></p>' if art else "")
+        read = [blog_by.get(lang, {}).get(i) for i in reading(lid)]
+        read_html = "".join(blog_pages.card(a, lang, pics) for a in [a for a in read if a][:READ_SHOWN])
+        if read_html:                            # the guide and further reading as cards: the list's way into the blog
+            guide_html += f'<aside class="related"><h2>{esc(ui["blog"])}</h2><div class="post-grid">{read_html}</div></aside>'
         same = [(cc, x[0], None) for x in LISTS if x[1] == group and x[0] != lid]
         other = [(cc, x[0], None) for x in LISTS if x[1] != group and x[1] != "combo"]
         related = filters.get("occasion") or filters.get("gender") or filters.get("age")
@@ -407,7 +468,7 @@ def build(dest, render, engine, links, shown, countries, format_price):
     # 3) country home pages ----------------------------------------------------------------
     import datetime
     from app.occasions import upcoming
-    today, pics = datetime.date.today(), blog_pages.pictures()
+    today = datetime.date.today()
     os.makedirs(os.path.join(dest, "home"), exist_ok=True)
     for cc in shown:
         lang = countries[cc]["lang"]
@@ -464,4 +525,4 @@ def build(dest, render, engine, links, shown, countries, format_price):
     queue = [{"id": pid, "lists": [h for _, h in appears.get(pid, [])]} for pid in sorted(rank, key=lambda x: (rank[x], -len(appears.get(x, []))))]
     per = {cc: sum(1 for k in pages if k[0] == cc) for cc in shown}
     print(f"lists: {len(pages)} pages in {len(shown)} countries ({', '.join(f'{cc} {n}' for cc, n in per.items())})")
-    return {"sitemap": "sitemap-pages.xml", "appears": appears, "queue": queue}
+    return {"sitemap": "sitemap-pages.xml", "appears": appears, "queue": queue, "lists_of": lists_of}

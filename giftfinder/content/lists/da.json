@@ -26,7 +26,8 @@
     "blog": "Gaveguides på bloggen",
     "view": "Se gaven",
     "deal": "Tilbud",
-    "deal_stats": "{n} gaver på tilbud, op til {off} % rabat"
+    "deal_stats": "{n} gaver på tilbud, op til {off} % rabat",
+    "from_shops": "Blandt butikkerne: {names}."
   },
   "lists": {
     "deals": {

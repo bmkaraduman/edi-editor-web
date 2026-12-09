@@ -26,7 +26,8 @@
     "blog": "Poradniki prezentowe na blogu",
     "view": "Zobacz",
     "deal": "Promocje",
-    "deal_stats": "{n} prezentów w promocji, do {off}% taniej"
+    "deal_stats": "{n} prezentów w promocji, do {off}% taniej",
+    "from_shops": "Między innymi ze sklepów: {names}."
   },
   "lists": {
     "deals": {

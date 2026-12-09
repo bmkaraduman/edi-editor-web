@@ -26,7 +26,8 @@
     "blog": "Geschenkratgeber im Blog",
     "view": "Ansehen",
     "deal": "Angebote",
-    "deal_stats": "{n} Geschenke im Angebot, bis zu {off} % günstiger"
+    "deal_stats": "{n} Geschenke im Angebot, bis zu {off} % günstiger",
+    "from_shops": "Unter anderem von: {names}."
   },
   "lists": {
     "deals": {
