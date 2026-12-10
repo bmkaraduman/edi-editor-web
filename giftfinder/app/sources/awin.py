@@ -64,13 +64,13 @@ NOT_GIFT_CATEGORIES = {
     459: "Garden Tools", 425: "Garden", 457: "Garden & Leisure", 458: "Sheds & Garden Furniture", 428: "DIY",
 }
 # shops whose whole range is adult products: nothing of theirs is listed (see the `adult` rule for single products)
-ADULT_SHOP = re.compile(r"\b(sex|sexual|sextoys?|erotic|erotik|erotiek|pleasure|intimat\w*|adult toys?|tu mando circle|body body)\b", re.I)
+ADULT_SHOP = re.compile(r"\b(sex|sexual|sextoys?|erotic|erotik|erotiek|pleasure|intimat\w*|adult toys?|tu mando circle|body body|sedusia)\b", re.I)
 # single adult products of general shops, by the shop's own category path ("... > Intiem > Intieme speeltjes") or plain words
 # anywhere in the row; the `adult` rule only sees title, keywords and category, and these shops give coy titles
 ADULT_PATH = re.compile(r"(^|>)\s*(intiem|intimate|intiimi|intim|intieme speeltjes|intimate play|intiimilelut|intim leget\S*|voksen leget\S*|"
                         r"vuxen ?leksaker[^>]*|intimo per gambe|anello fallico)\s*(>|$)", re.I)
 ADULT_TEXT = re.compile(r"\b(sex ?toys?|sexspielzeug|sexleget\S*|dildos?|penis ?ring\w*|cock ?ring\w*|anal ?plug\w*|butt ?plug\w*|clitor\w+|klitor\w+|"
-                        r"g-?spot|masturbat\w+|bondage|bdsm|crotchless|loveboxxx?)\b", re.I)
+                        r"g-?spot|masturbat\w+|bondage|bdsm|crotchless|loveboxxx?|ouvert[\w .-]{0,30}strumpfhose|condoms?|kondome?)\b", re.I)
 
 
 def adult_row(title, desc, category_path):
