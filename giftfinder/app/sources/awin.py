@@ -16,7 +16,7 @@ The feed's `aw_deep_link` is already a tracked URL, so it is kept as the product
 
 A combined feed can hold hundreds of thousands of rows from shops that mostly
 sell non-gifts (office supplies, network cables ...). The download is streamed
-and every advertiser gets at most `limit` products, picked by reservoir
+and every advertiser gets at most `limit` products, picked by `Sample`
 sampling so the catalog gets a spread of each shop's range instead of its first
 rows; rows whose text mentions a gift word ("Geschenk", "gift", "cadeau" ...)
 are preferred.
@@ -29,11 +29,12 @@ picked, so both checks run here.
 """
 import csv
 import gzip
+import heapq
 import html
 import io
 import itertools
+import json
 import os
-import random
 import re
 
 import requests
@@ -119,24 +120,49 @@ def open_feed(url, timeout=120):
     return io.TextIOWrapper(buf, encoding="utf-8-sig", errors="ignore", newline="")   # Google-format feeds start with a BOM
 
 
-class Reservoir:
-    """Keep a uniform random sample of at most `cap` items from a stream."""
+class Sample:
+    """At most `cap` items of a stream, the same ones every week: an item's rank is its id (a
+    hash, so the choice is as even as a random one) and the lowest ranks stay. A product therefore
+    keeps its place for as long as its shop lists it, whatever else the feed gains or loses, and a
+    product in `first` (we wrote our own texts for it) comes before every other. A random sample
+    drew a new set at each ingest and threw two thirds of the written texts away."""
 
-    def __init__(self, cap, rng):
-        self.cap, self.rng, self.items, self.seen = cap, rng, [], 0
+    def __init__(self, cap, first=()):
+        self.cap, self.first, self.heap, self.seen = cap, first, [], 0
 
     def add(self, item, keep=None):
-        """`keep(item)` is only asked when the item would enter the sample (it can be
-        slow); a rejected item leaves the slot as it was, so the sample stays uniform
-        over the kept items."""
+        """`keep(item)` is only asked when the item would enter the sample (it can be slow)."""
         self.seen += 1
-        if len(self.items) < self.cap:
-            if keep is None or keep(item):
-                self.items.append(item)
-        else:
-            j = self.rng.randrange(self.seen)
-            if j < self.cap and (keep is None or keep(item)):
-                self.items[j] = item
+        rank = (item.id not in self.first, item.id)
+        if self.cap <= 0 or (len(self.heap) >= self.cap and rank >= self.heap[0][0].rank):
+            return
+        if keep is not None and not keep(item):
+            return
+        entry = (_Last(rank), item)
+        heapq.heappush(self.heap, entry) if len(self.heap) < self.cap else heapq.heapreplace(self.heap, entry)
+
+    @property
+    def items(self):
+        return [item for _, item in sorted(self.heap, key=lambda e: e[0].rank)]
+
+
+class _Last:
+    """Orders a heap by highest rank first, so its top is the item to drop next."""
+
+    def __init__(self, rank):
+        self.rank = rank
+
+    def __lt__(self, other):
+        return self.rank > other.rank
+
+
+def with_texts(country):
+    """Ids of the country's products that have our own texts (content/products/<CC>.json)."""
+    path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "content", "products", f"{country}.json")
+    try:
+        return set(json.load(open(path, encoding="utf-8")))
+    except (OSError, ValueError):
+        return set()
 
 
 class AwinSource(Source):
@@ -177,7 +203,7 @@ class AwinSource(Source):
         cinfo = COUNTRIES[self.country]
         words = {w for q in queries for w in q.lower().split()}
         gift_words = GIFT_WORDS.get(cinfo["lang"], []) + GIFT_WORDS["en"]
-        rng = random.Random(7)
+        texted = with_texts(self.country)
         max_rows = int(os.environ.get("AWIN_MAX_ROWS", "150000"))      # of one feed; some shops list a million posters
         failed = 0
         for feed_merchant, url in self.feeds.items():
@@ -255,6 +281,8 @@ class AwinSource(Source):
                 stock = pick(row, "in_stock", "stock_status", "availability").strip().lower()
                 if stock:
                     details["stock"] = "out" if stock in ("0", "no", "false") or "out" in stock or "sold" in stock else "in"
+                if details.get("stock") == "out":      # nothing to give: a product the shop cannot deliver is not listed
+                    continue
                 product = Product(
                     id=Product.make_id(merchant_id, external_id(self.country, pick(row, "aw_product_id", "merchant_product_id", "id"))),
                     country=self.country, lang=cinfo["lang"], merchant_id=merchant_id, title=title,
@@ -266,10 +294,11 @@ class AwinSource(Source):
                     rrp=rrp if rrp > price else 0.0, details=details,
                 )
                 if merchant_id not in pools:
-                    pools[merchant_id] = (Reservoir(limit, rng), Reservoir(limit, rng))
+                    pools[merchant_id] = (Sample(limit, texted), Sample(limit, texted))
                 tier = 0 if any(g in text for g in gift_words) else 1
                 pools[merchant_id][tier].add(product, keep=is_gift)
             for merchant_id, (gifts, rest) in pools.items():
-                chosen = gifts.items + rest.items[:max(0, limit - len(gifts.items))]
+                # products with our texts first (of either kind), then gift-word rows, then the rest
+                chosen = sorted(gifts.items + rest.items[:limit], key=lambda p: p.id not in texted)[:limit]
                 print(f"  awin {merchant_id}: {len(chosen)} of {gifts.seen + rest.seen} matching rows ({gifts.seen} mention a gift word)")
                 yield from chosen

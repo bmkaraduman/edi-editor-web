@@ -9,7 +9,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(__file__), ".."))
 from app.sources.awin import AwinSource  # noqa: E402
 
 COLUMNS = ["aw_deep_link", "product_name", "aw_product_id", "description", "search_price",
-           "merchant_name", "merchant_id", "currency", "merchant_image_url", "alternate_image", "brand_name", "rrp_price", "category_id", "merchant_category"]
+           "merchant_name", "merchant_id", "currency", "merchant_image_url", "alternate_image", "brand_name", "rrp_price", "category_id", "merchant_category", "in_stock", "ean"]
 
 
 def write_feed(path, rows):
@@ -31,7 +31,9 @@ def test_combined_feed_samples_per_merchant_and_prefers_gifts(tmp_path, monkeypa
     rows.append({"aw_deep_link": "https://awin1.com/otto", "product_name": "Kaffeemaschine", "aw_product_id": "o1",
                  "description": "Geschenk für Kaffee Liebhaber", "search_price": "49,90", "merchant_name": "OTTO",
                  "merchant_id": "14336", "currency": "EUR", "merchant_image_url": "https://img/otto.jpg",
-                 "alternate_image": "https://img/otto-2.jpg", "brand_name": "DeLonghi", "rrp_price": "79.90"})
+                 "alternate_image": "https://img/otto-2.jpg", "brand_name": "DeLonghi", "rrp_price": "79.90", "in_stock": "1", "ean": "4006381333931"})
+    rows.append({"aw_deep_link": "https://awin1.com/gone", "product_name": "Ausverkauft", "aw_product_id": "o2", "description": "Geschenk für Kaffee Liebhaber",
+                 "search_price": "19,90", "merchant_name": "OTTO", "merchant_id": "14336", "currency": "EUR", "merchant_image_url": "https://img/gone.jpg", "in_stock": "0"})
     rows.append({"aw_deep_link": "https://awin1.com/x", "product_name": "Ohne Preis", "aw_product_id": "x1",
                  "description": "Geschenk", "search_price": "", "merchant_name": "Big Shop", "merchant_id": "15079", "currency": "EUR", "merchant_image_url": "https://img/x.jpg"})
     feed = tmp_path / "de.csv.gz"
@@ -54,6 +56,7 @@ def test_combined_feed_samples_per_merchant_and_prefers_gifts(tmp_path, monkeypa
     assert otto.price == 49.9 and otto.url.startswith("https://awin1.com/") and otto.merchant_name == "OTTO"
     assert otto.images == ["https://img/otto-2.jpg"] and otto.brand == "DeLonghi" and otto.rrp == 79.9
     assert all(p.title != "Ohne Preis" for p in products)
+    assert all(p.title != "Ausverkauft" for p in products) and otto.details["stock"] == "in" and otto.details["gtin"] == "4006381333931"   # sold out: not listed
 
 
 def test_google_format_feed_next_to_awin_feed(tmp_path, monkeypatch):
@@ -115,3 +118,23 @@ def test_one_shop_in_several_countries_gets_a_product_per_country(tmp_path, monk
     assert len(set(ids.values())) == 3
     from app.sources.base import Product
     assert ids["NL"] == Product.make_id("awin_777", "w1")
+
+
+def test_sample_is_stable_and_keeps_products_with_texts():
+    """The same products are picked whatever else the feed holds, and one with our texts stays."""
+    from types import SimpleNamespace as P
+    from app.sources.awin import Sample
+    ids = [f"{i * 7919 % 1000:04d}" for i in range(300)]
+    a = Sample(20)
+    for i in ids:
+        a.add(P(id=i))
+    b = Sample(20)
+    for i in reversed(ids[:150] + ["zzzz"] + ids[150:]):      # another order, one more product
+        b.add(P(id=i))
+    assert [p.id for p in a.items] == [p.id for p in b.items] == sorted(ids)[:20]
+    late = max(ids)
+    c = Sample(20, first={"zzzz", late})
+    for i in ids + ["zzzz"]:
+        c.add(P(id=i), keep=lambda p: p.id != "0000")
+    got = [p.id for p in c.items]
+    assert got[:2] == [late, "zzzz"] and "0000" not in got and len(got) == 20 and c.seen == 301

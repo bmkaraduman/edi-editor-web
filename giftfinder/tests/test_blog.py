@@ -74,7 +74,7 @@ def test_build_writes_pages_with_alternates(tmp_path):
 def test_dated_articles_lead_the_index_and_older_ones_go_to_the_archive(monkeypatch):
     arts = [dict(a) for a in DATA["en"]]
     for n in range(30):
-        arts.append({"id": f"story-{n}", "slug": f"story-{n}", "title": f"Story {n}", "description": "d", "date": f"2026-12-{n + 1:02d}", "body": "Text.", "words": 1})
+        arts.append({"id": f"story-{n}", "slug": f"story-{n}", "title": f"Story {n}", "description": "d", "date": f"2099-12-{n + 1:02d}", "body": "Text.", "words": 1})
     stream = blog_pages.stream(arts)
     assert stream[0]["id"] == "story-29" and all(a["id"] not in blog_pages.EMOJI for a in stream)
     _, page = blog_pages.index_page("en", arts, ["en"])
