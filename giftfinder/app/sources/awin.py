@@ -65,7 +65,7 @@ NOT_GIFT_CATEGORIES = {
     459: "Garden Tools", 425: "Garden", 457: "Garden & Leisure", 458: "Sheds & Garden Furniture", 428: "DIY",
 }
 # shops whose whole range is adult products: nothing of theirs is listed (see the `adult` rule for single products)
-ADULT_SHOP = re.compile(r"\b(sex|sexual|sextoys?|erotic|erotik|erotiek|pleasure|intimat\w*|adult toys?|tu mando circle|body body|sedusia)\b", re.I)
+ADULT_SHOP = re.compile(r"\b(sex|sexual|sextoys?|erotic|erotik|erotiek|pleasure|intimat\w*|adult toys?|tu mando circle|body body|sedusia|sitre)\b", re.I)
 # single adult products of general shops, by the shop's own category path ("... > Intiem > Intieme speeltjes") or plain words
 # anywhere in the row; the `adult` rule only sees title, keywords and category, and these shops give coy titles
 ADULT_PATH = re.compile(r"(^|>)\s*(intiem|intimate|intiimi|intim|intieme speeltjes|intimate play|intiimilelut|intim leget\S*|voksen leget\S*|"
