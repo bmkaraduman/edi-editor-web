@@ -29,6 +29,9 @@ CONTENT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "conten
 # the languages of the countries the site shows; a blog page opens the search in its language
 LANG_COUNTRY = {"en": "US", "de": "DE", "nl": "NL", "fr": "FR", "pl": "PL", "it": "IT", "es": "ES", "sv": "SE",
                 "fi": "FI", "da": "DK", "pt": "BR", "ro": "RO", "tr": "TR"}
+# languages whose new articles are not translated for now (2026-12-21): Türkiye is not shown (no
+# feed yet) and Romania has one shop. Their earlier articles stay; new ones exist in the others only.
+PAUSED = ("ro", "tr")
 LOCALE = {"en": "en_US", "de": "de_DE", "nl": "nl_NL", "fr": "fr_FR", "pl": "pl_PL", "it": "it_IT", "es": "es_ES",
           "sv": "sv_SE", "fi": "fi_FI", "da": "da_DK", "pt": "pt_BR", "ro": "ro_RO", "tr": "tr_TR"}
 LANG_NAME = {"en": "English", "de": "Deutsch", "nl": "Nederlands", "fr": "Français", "pl": "Polski", "it": "Italiano",

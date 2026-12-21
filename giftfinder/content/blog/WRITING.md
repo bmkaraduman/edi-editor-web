@@ -49,7 +49,8 @@ and kept complete, but only built once Türkiye is in ACTIVE_COUNTRIES).
 * Keep `## FAQ` with three `###` questions ending in "?".
 
 `python3 -m pytest tests/test_blog.py` checks that every language has every article with the
-same filters and links.
+same filters and links. Languages in PAUSED (scripts/blog_pages.py; now ro and tr) get no new
+translations: their earlier articles stay published, new ones exist in the other languages only.
 
 ## A news article (`kind: news`)
 

@@ -93,6 +93,22 @@ NEAR_TITLE = 0.33
 NEAR_FULL = 0.9
 HIDDEN_FILE = os.path.join(DATA, "hidden.jsonl")
 BLOCKED_FILE = os.path.join(os.path.dirname(DATA), "..", "content", "blocked.json")     # ids, kept in the repository
+REVIEWED_FILE = os.path.join(os.path.dirname(DATA), "..", "content", "labels.json")      # labels checked by a reader (scripts/review_labels.py)
+
+
+def apply_reviewed(products, path=REVIEWED_FILE):
+    """Give products the labels a reader checked (unless the shop renamed the product since).
+    Marks them `reviewed`: the index then takes these labels as they are. Returns how many."""
+    if not os.path.exists(path):
+        return 0
+    reviewed = json.load(open(path, encoding="utf-8"))
+    n = 0
+    for p in products:
+        r = reviewed.get(p["id"])
+        if r and r.get("t") == p["title"]:
+            p["labels"], p["reviewed"] = r["l"], True
+            n += 1
+    return n
 
 
 SPREAD_WINDOW = 24    # how far down the ranking the next card may be fetched from to avoid a look-alike neighbour
@@ -129,6 +145,7 @@ class GiftSearch:
         model_path = model_path or os.path.join(DATA, "models", "facet_model.joblib")
         with open(catalog_path, encoding="utf-8") as f:
             self.products = json.load(f)
+        apply_reviewed(self.products)
         bundle = load(model_path)
         self.vecs = bundle["vectorizers"]
         self.heads = bundle["heads"]
@@ -154,6 +171,9 @@ class GiftSearch:
             # stored labels override the classifier where they exist
             for i, p in enumerate(self.products):
                 given = p.get("labels", {}).get(facet)
+                if p.get("reviewed"):          # checked by a reader: exactly these labels, nothing of the classifier
+                    P[i] = np.array([1.0 if l in (given or []) else 0.0 for l in classes])
+                    continue
                 if facet == "category" and not given and p.get("source", "feed") not in LABEL_TRUST:
                     # rows ingested before the category facet: the rules still know
                     cat = rule_category(p)

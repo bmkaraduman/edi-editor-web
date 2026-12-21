@@ -110,6 +110,13 @@ def train(catalog_path=None, out_dir=MODELS, test_size=0.2, seed=42, max_feed_do
                 p["labels"] = dict(p["labels"], category=[cat])
     labelled += rule_docs
     print(f"{len(labelled)} docs after adding {len(rule_docs)} rule-labelled feed products")
+    # products whose labels a reader checked (content/labels.json) are the best real examples there are
+    from .search import apply_reviewed
+    apply_reviewed(products)
+    taken = {id(p) for p in labelled}
+    reviewed = [p for p in products if p.get("reviewed") and id(p) not in taken]
+    labelled += reviewed
+    print(f"{len(labelled)} docs after adding {len(reviewed)} products with reviewed labels")
 
     texts = [product_doc(p) for p in labelled]
     concept = [p.get("concept_id") or p["id"] for p in labelled]

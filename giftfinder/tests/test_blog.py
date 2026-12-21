@@ -1,4 +1,4 @@
-"""The blog: every language has the same guides with the same search filters, and the export
+"""The blog: every language (but the paused ones, which keep their older articles) has the same guides with the same search filters, and the export
 writes crawlable pages with hreflang alternates and a sitemap."""
 import os
 import re
@@ -25,7 +25,8 @@ def test_every_language_has_the_english_guides_with_the_same_filters():
     assert len(en) >= 62
     for lang, arts in DATA.items():
         assert lang in blog_pages.LANG_COUNTRY and lang in blog_pages.T
-        assert {a["id"] for a in arts} == set(en), lang
+        ids = {a["id"] for a in arts}
+        assert ids <= set(en) if lang in blog_pages.PAUSED else ids == set(en), (lang, set(en) ^ ids)
         for a in arts:
             assert filters(a) == filters(en[a["id"]]), (lang, a["id"])
             assert re.findall(r"\]\(blog:([^)]+)\)", a["body"]) == re.findall(r"\]\(blog:([^)]+)\)", en[a["id"]]["body"]), (lang, a["id"])
