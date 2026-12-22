@@ -306,8 +306,8 @@ def card(r, link, view, eager=False):
     thumb = (f'<img src="{esc(r["image"])}" alt="{esc(r["title"])}"{"" if eager else " loading=\"lazy\""} '
              f'onerror="this.closest(\'article\').remove()">' if r.get("image") else f'<span class="noimg" aria-hidden="true">{icons.use("gift")}</span>')
     was = f' <s class="was">{esc(r["rrp_text"])}</s>' if r.get("rrp_text") else ""
-    return (f'<article class="card"><a class="thumb" href="/p/{pid}" data-id="{pid}">{thumb}<span class="badge shop">{esc(r["merchant"])}</span>{off_badge(r)}</a>'
-            f'<div class="body"><h4><a href="/p/{pid}" data-id="{pid}">{esc(r["title"])}</a></h4><div class="desc">{esc((r.get("description") or "")[:300])}</div>'
+    return (f'<article class="card"><a class="thumb" href="/p/{pid}/" data-id="{pid}">{thumb}<span class="badge shop">{esc(r["merchant"])}</span>{off_badge(r)}</a>'
+            f'<div class="body"><h4><a href="/p/{pid}/" data-id="{pid}">{esc(r["title"])}</a></h4><div class="desc">{esc((r.get("description") or "")[:300])}</div>'
             f'<div class="foot"><span class="price">{esc(r["price_text"])}{was}</span>'
             f'<a class="buy" href="{esc(link)}" target="_blank" rel="nofollow sponsored noopener">{esc(view)} →</a></div></div></article>')
 
@@ -429,7 +429,7 @@ def build(dest, render, engine, links, shown, countries, format_price):
         crumbs = [("giftdetect.com", f"/{cc.lower()}/"), (L["h1"], base["url"])] + ([(p["price"], p["url"])] if ti is not None else [])
         ld = [{"@context": "https://schema.org", "@type": "CollectionPage", "name": h1, "description": desc, "url": url, "inLanguage": lang,
                "mainEntity": {"@type": "ItemList", "numberOfItems": len(p["results"]), "itemListElement": [
-                   {"@type": "ListItem", "position": i + 1, "name": r["title"], "url": f"{SITE}/p/{r['id']}"} for i, r in enumerate(p["results"])]}},
+                   {"@type": "ListItem", "position": i + 1, "name": r["title"], "url": f"{SITE}/p/{r['id']}/"} for i, r in enumerate(p["results"])]}},
               {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
                   {"@type": "ListItem", "position": i + 1, "name": n, "item": SITE + u} for i, (n, u) in enumerate(crumbs)]}]
         head = blog_pages.head(lang, title if "giftdetect" in title else f"{title} | giftdetect.com", desc, url, hreflang_tags(alts, default), ld=ld)
@@ -461,7 +461,7 @@ def build(dest, render, engine, links, shown, countries, format_price):
 <p class="chips">{list_chips(cc, other)}</p>
 <p class="chips"><a class="chip-link" href="/{cc.lower()}/">{icons.use("search")} {esc(ui['home'])}</a>{f'<a class="chip-link" href="/blog/{lang}/">{icons.use("book")} {esc(ui["blog"])}</a>' if lang in blog else ''}</p>
 </aside></div></div>"""
-        cards = "".join(card(r, links.get(r["id"], f"/p/{r['id']}"), ui["view"], eager=i < 4) for i, r in enumerate(p["results"]))
+        cards = "".join(card(r, links.get(r["id"], f"/p/{r['id']}/"), ui["view"], eager=i < 4) for i, r in enumerate(p["results"]))
         cfg = {"lang": lang, "country": cc, "fixed": True, "root": f"/{cc.lower()}/", "sel": search_qs(filters, None if ti is None else TIERS[countries[cc]["currency"]][ti])}
         write(p["url"], render(lang, head, after, cfg, {"before_results": top, "results": cards, "title": ui["picks"]}))
 

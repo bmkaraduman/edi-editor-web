@@ -335,7 +335,7 @@ def picker(engine, links):
         rows, used[key] = kept, seen
         if len(rows) < 4:
             return ""
-        return "".join(list_pages.card(r, links.get(r["id"], f"/p/{r['id']}"), T[lang]["view"]) for r in rows)
+        return "".join(list_pages.card(r, links.get(r["id"], f"/p/{r['id']}/"), T[lang]["view"]) for r in rows)
     return picks
 
 

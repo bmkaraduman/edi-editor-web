@@ -217,26 +217,37 @@ girilene kadar yalnızca elle başlatılır.
 
 ### Ürün metinleri
 
-Mağazaların ürün açıklamaları aynı feed'i okuyan her sitede aynıdır. Listelerde en önde
-çıkan ürünler için iki metni kendimiz tutarız (`content/products/<CC>.json`, Claude
-yazar): kendi cümlelerimizle bir açıklama ve "neden iyi bir hediye". Metni olan ürünün
-kendi statik sayfası vardır (`/p/<id>/`, canonical kendisi, Product yapısal verisi,
-`sitemap-products.xml`); metni olmayan ürün mağazanın metniyle açılır ve dizine girmez.
+Mağazaların ürün açıklamaları aynı feed'i okuyan her sitede aynıdır. Her ürün için zamanla
+kendi metinlerimizi yazarız (`content/products/<CC>.json`, Claude yazar; günlük görev
+günde 1000 ürün): kendi başlığımız (`n`), kendi cümlelerimizle bir açıklama (`d`) ve
+"neden iyi bir hediye" (`w`). Metni olan ürünün dizine giren kendi sayfası vardır
+(`/p/<id>/`, canonical kendisi, Product yapısal verisi, `sitemap-products-<n>.xml`);
+metni olmayan ürün mağazanın metniyle açılır ve dizine girmez. Kendi başlığımız
+sayfada, kartlarda ve `<title>`'da mağazanınkinin yerine geçer; aramada mağazanın
+başlığı kullanılmaya devam eder.
+
+Cloudflare Pages bir dağıtımda en çok 20000 dosya kabul eder, bu yüzden ürün sayfaları
+dosya değildir: `dist/pdata/<id'nin ilk 3 karakteri>.json` her ürünün head ve gövdesini,
+`dist/pdata/shell-<CC>.tpl` çevresindeki sayfayı tutar; `functions/p/[[path]].js`
+(Pages Function) ikisini birleştirir, metni olmayan ürüne 404.html'i 404 durumuyla verir.
+Uygulama açıklama ve hediye nedenini de bu dosyalardan okur (`items-<CC>.json` 25 MB
+sınırının altında kalsın diye orada yoklar).
 
 ```bash
-python3 scripts/product_texts.py todo /tmp/texts --limit 600   # sıradaki ürünler: batch-<n>.json
-# ... her batch için out-<n>.json yazılır: {"<id>": {"d": "...", "w": "..."}} ...
-python3 scripts/product_texts.py merge /tmp/texts              # denetler ve kaydeder
+python3 scripts/product_texts.py todo /tmp/texts --limit 1000          # metni olmayanlar: batch-<n>.json
+python3 scripts/product_texts.py todo-titles /tmp/titles --limit 1000  # metni olup başlığımız olmayanlar
+# ... her batch için out-<n>.json yazılır: {"<id>": {"n": "...", "d": "...", "w": "..."}} ya da {"<id>": {"n": "..."}} ...
+python3 scripts/product_texts.py merge /tmp/texts                      # denetler ve kaydeder
 ```
 
-Sıra `export_static.py` tarafından yazılır (`app/data/product_queue.json`): liste
-sayfalarında en üstte çıkan ürünler önce. Mağaza ürünün adını değiştirirse metin
-yeniden yazılır. `merge` çok kısa/uzun, bağlantı içeren ya da mağazanın cümlesini
-kopyalayan metni reddeder.
+Sıra `export_static.py` tarafından yazılır (`app/data/product_queue.json`): önce liste
+sayfalarında en üstte çıkan ürünler, sonra diğer tüm ürünler, en hediyelik olan önce.
+Mağaza ürünün adını değiştirirse metin yeniden yazılır. `merge` çok kısa/uzun, bağlantı
+içeren ya da mağazanın cümlesini kopyalayan metni reddeder.
 
 ### Arama motorları için sayfalar
 
-Kendi metnimiz olmayan ürün sayfaları (`/p/<id>`) mağazaların metinlerini tekrarlar; bu
+Kendi metnimiz olmayan ürün sayfaları (`/p/<id>/`) mağazaların metinlerini tekrarlar; bu
 yüzden dizine alınmaz (ana sayfanın HTML'i ile açılırlar, site haritasında yoklar). Bulunmasını
 istediğimiz sayfaları `scripts/list_pages.py` üretir:
 

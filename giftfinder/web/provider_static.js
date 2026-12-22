@@ -109,7 +109,14 @@
     return p.sort && p.sort !== "relevance" ? picked : spread(picked.slice(0, need)).concat(picked.slice(need));
   }
   const lab = (l, lang) => (DATA.labels[l] || {})[lang] || l;
-  const render = (it, lang, why = [], match = null) => ({ id: it.id, title: it.t, description: it.d, price: it.p, price_text: it.pt, rrp_text: it.rt || null, deal: it.dl || null, merchant: it.m, brand: it.b || "", emoji: it.e, image: it.i || "", gallery: it.i ? 1 + (it.imgs || []).length : 0, why: why.map((w) => lab(w, lang)), match, link: it.u, detail: `/p/${it.id}` });
+  /* dist/pdata/<first 3 id characters>.json: our texts of the products that have them (scripts/product_texts.py) */
+  const shards = {};
+  const ownTexts = async (id) => {
+    const key = id.slice(0, 3);
+    if (!(key in shards)) shards[key] = fetch(`/pdata/${key}.json`).then((r) => (r.ok ? r.json() : {})).catch(() => ({}));
+    return (await shards[key])[id] || null;
+  };
+  const render = (it, lang, why = [], match = null) => ({ id: it.id, title: it.on || it.t, description: it.d, price: it.p, price_text: it.pt, rrp_text: it.rt || null, deal: it.dl || null, merchant: it.m, brand: it.b || "", emoji: it.e, image: it.i || "", gallery: it.i ? 1 + (it.imgs || []).length : 0, why: why.map((w) => lab(w, lang)), match, link: it.u, detail: `/p/${it.id}/` });
   window.GF = {
     countries: async () => (await ready).countries,
     options: async (lang) => { await ready; return { facets: Object.fromEntries(Object.entries(DATA.facets).map(([f, ls]) => [f, ls.map((l) => ({ id: l, label: lab(l, lang) }))])), titles: Object.fromEntries(Object.entries(DATA.titles).map(([f, v]) => [f, v[lang]])), clashes: DATA.clashes || [] }; },
@@ -127,7 +134,8 @@
       await ready; const cc = await countryOf(id); if (!cc) return null;
       const docs = await items(cc); const it = docs.find((x) => x.id === id); if (!it) return null;
       const lang = DATA.countries[it.c].lang; const d = render(it, lang);
-      Object.assign(d, { own: it.od || "", why_gift: it.why || "", why_title: (DATA.why || {})[lang] || (DATA.why || {}).en || "", country: it.c, lang, images: it.i ? [it.i, ...(it.imgs || [])] : [], category: it.cat || "", product_type: "", keywords: it.kw || [], details: it.det || {}, rules: it.r || [], source: it.src || "feed",
+      const own = (await ownTexts(id)) || {};   /* our description and "why it makes a good gift": dist/pdata, not items-<CC>.json */
+      Object.assign(d, { own: own.d || "", why_gift: own.w || "", why_title: (DATA.why || {})[lang] || (DATA.why || {}).en || "", country: it.c, lang, images: it.i ? [it.i, ...(it.imgs || [])] : [], category: it.cat || "", product_type: "", keywords: it.kw || [], details: it.det || {}, rules: it.r || [], source: it.src || "feed",
         labels: Object.fromEntries(Object.entries(it.lab || {}).filter(([f, ls]) => ls.length && !(f === "gender" && ls[0] === "unisex")).map(([f, ls]) => [f, ls.map((l) => ({ id: l, label: lab(l, lang) }))])) });
       if (!index || index.cc !== it.c) buildIndex(it.c, docs);
       const qv = queryVec([it.t, (it.kw || []).join(" "), it.cat || ""].join(" "));

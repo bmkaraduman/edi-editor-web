@@ -128,8 +128,10 @@ def main(dest):
             "s": scores, "lab": p.get("labels", {}), "src": p.get("source", "feed"),
         }
         own = product_texts.current(texts, p["id"], p["title"])
-        if own:                                   # our own description and "why it makes a good gift"
+        if own:                                   # our own description and "why it makes a good gift" (in dist/pdata only)
             item["od"], item["why"] = own["d"], own["w"]
+            if own.get("n"):                      # our title: shown instead of the shop's, which stays for search
+                item["on"] = own["n"]
         if p.get("concept_id"):
             item["cid"] = p["concept_id"]
         for key, field in (("i", "image"), ("imgs", "images"), ("b", "brand"), ("r", "rules"), ("det", "details")):
@@ -171,19 +173,20 @@ def main(dest):
     dump = lambda name, obj: json.dump(obj, open(os.path.join(dest, name), "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
     dump("data.json", data)
     for cc in shown:
-        dump(f"items-{cc}.json", [it for it in items if it["c"] == cc])
+        # our descriptions stay out (they would push items-GB.json past 25 MB): the app reads them from dist/pdata
+        dump(f"items-{cc}.json", [{k: v for k, v in it.items() if k not in ("od", "why")} for it in items if it["c"] == cc])
     dump("where.json", {cc: "".join(it["id"] for it in items if it["c"] == cc) for cc in shown})
     render = page_renderer(dest)
     with open(os.path.join(dest, "_redirects"), "w") as f:
-        # a product with our own texts has a page of its own (p/<id>/index.html); every other
-        # /p/<id> has no file and gets 404.html (written below: Cloudflare Pages serves it, with
-        # status 404, for unknown paths), which still opens the product in the browser
-        f.write("# /p/<id> without a page of its own gets /404.html (the app, status 404)\n")
+        # /p/<id>/ is served by functions/p/[[path]].js: the product's page when it has our texts
+        # (dist/pdata), otherwise 404.html with status 404, which still opens the product in the browser
+        f.write("# /p/<id>/: functions/p/[[path]].js\n")
     with open(os.path.join(dest, "_headers"), "w") as f:
         # browsers keep the assets for a year (their names change with their content); Cloudflare's
         # own cache keeps none: in the seconds after a deploy an edge still on the old version answers
         # a new asset name with index.html, and it once kept that answer as the stylesheet for a year
         f.write("/assets/*\n  Cache-Control: public, max-age=31536000, immutable\n  Cloudflare-CDN-Cache-Control: no-store\n")
+        f.write("/pdata/*\n  X-Robots-Tag: noindex\n")              # the parts of the product pages, not pages
     with open(os.path.join(dest, "robots.txt"), "w") as f:
         f.write("User-agent: *\nAllow: /\nSitemap: https://giftdetect.com/sitemap.xml\n")
     root = os.path.join(WEB, "root")              # files served as they are from the site's root (search engines' ownership checks)
@@ -204,10 +207,11 @@ def main(dest):
         missing = home.replace("<head>", '<head><meta name="robots" content="noindex">', 1)
     missing = re.sub(r'<link rel="alternate" hreflang="[^"]*"[^>]*>\n?', "", missing)
     open(os.path.join(dest, "404.html"), "w", encoding="utf-8").write(missing)
-    json.dump(lists["queue"], open(product_texts.QUEUE, "w", encoding="utf-8"), ensure_ascii=False)     # for product_texts.py todo
-    products_map = product_texts.build_pages(dest, render, items, lists["appears"], COUNTRIES, UI_LABELS)
-    if products_map:
-        parts.append(products_map)
+    # for product_texts.py todo: the products our lists show first, then every other one, most gift-like first
+    queued = {q["id"] for q in lists["queue"]}
+    rest = [{"id": it["id"], "lists": []} for it in sorted(items, key=lambda it: -it["g"]) if it["id"] not in queued]
+    json.dump(lists["queue"] + rest, open(product_texts.QUEUE, "w", encoding="utf-8"), ensure_ascii=False)
+    parts.extend(product_texts.build_pages(dest, render, items, lists["appears"], COUNTRIES, UI_LABELS))
     blog_map = blog_pages.build(dest, lambda lang, head, html, cfg: render(lang, head, html, cfg), engine, {it["id"]: it["u"] for it in items}, lists["lists_of"])
     if blog_map:
         parts.append(blog_map)

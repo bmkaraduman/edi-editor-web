@@ -233,7 +233,7 @@ function card(r) {
 const reported = new Set();
 function reportBroken(id) { if (reported.has(id) || !GF.broken) return; reported.add(id); GF.broken(id).catch(() => {}); }
 async function openProduct(id, push) {
-  if (push) history.pushState({ product: id }, "", `/p/${id}`);
+  if (push) history.pushState({ product: id }, "", `/p/${id}/`);
   state.view = "product"; state.product = id;
   document.body.classList.add("product-mode"); document.body.classList.remove("results-mode");
   $("hero").hidden = true; $("bar-wrap").hidden = true; $("results-wrap").hidden = true; $("product-wrap").hidden = false; if ($("blog-wrap")) $("blog-wrap").hidden = true; listHead();
@@ -243,7 +243,7 @@ async function openProduct(id, push) {
   if (!d) { $("product").innerHTML = `<div class="empty">${t("notfound")}</div>`; return; }
   renderProduct(d);
   track("view_item", { item_id: d.id, item_name: d.title, merchant: d.merchant, price: d.price, currency: d.currency, country: state.country });
-  pageView(`/p/${id}`, d.title);
+  pageView(`/p/${id}/`, d.title);
 }
 function renderProduct(d) {
   const imgs = d.images && d.images.length ? d.images : [];
