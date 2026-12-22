@@ -27,6 +27,7 @@ import blog_pages  # noqa: E402
 import icons  # noqa: E402
 import list_pages  # noqa: E402
 import product_texts  # noqa: E402
+import partners  # noqa: E402
 from app.ml.preprocess import normalize  # noqa: E402
 from app.ml.search import GiftSearch  # noqa: E402
 from app.occasions import upcoming  # noqa: E402
@@ -159,6 +160,7 @@ def main(dest):
         "real": sorted(engine.real_countries & set(shown)),
         "upcoming": {cc: dict(upcoming(cc), label=UI_LABELS[upcoming(cc)["occasion"]][COUNTRIES[cc]["lang"]]) for cc in shown},
         "facets": FACETS, "titles": FACET_TITLES, "clashes": clashes(), "labels": UI_LABELS, "lexicon": lex, "why": product_texts.WHY,
+        "partners": {cc: c for cc in shown for c in [partners.cards(cc, COUNTRIES[cc]["lang"])] if c},   # products of partner shops, above fitting searches
         "counts": {cc: sum(it["c"] == cc for it in items) for cc in shown},
         "report": json.load(open(report_path)) if os.path.exists(report_path) else {},
     }
@@ -177,6 +179,7 @@ def main(dest):
         dump(f"items-{cc}.json", [{k: v for k, v in it.items() if k not in ("od", "why")} for it in items if it["c"] == cc])
     dump("where.json", {cc: "".join(it["id"] for it in items if it["c"] == cc) for cc in shown})
     render = page_renderer(dest)
+    partners.copy_images(dest)
     with open(os.path.join(dest, "_redirects"), "w") as f:
         # /p/<id>/ is served by functions/p/[[path]].js: the product's page when it has our texts
         # (dist/pdata), otherwise 404.html with status 404, which still opens the product in the browser

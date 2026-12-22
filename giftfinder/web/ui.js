@@ -213,7 +213,17 @@ async function search(reset, quiet) {       // quiet: a list page filling in its
   $("more").hidden = state.offset >= data.total;
   if (reset && !quiet) $("results-wrap").scrollIntoView({ behavior: "smooth", block: "start" });
 }
+function partnerCard(r) {   // a partner shop's product (scripts/partners.py): every link opens its Instagram post
+  const el = document.createElement("article"); el.className = "card partner-card";
+  const to = `href="${esc(r.link)}" target="_blank" rel="noopener"`;
+  el.innerHTML = `<a class="thumb" ${to}><img src="${esc(r.image)}" alt="" loading="lazy"><span class="badge shop">${esc(r.merchant)}</span><span class="badge insta">Instagram</span></a>
+    <div class="body"><h4><a ${to}>${esc(r.title)}</a></h4><div class="desc">${esc(r.description)}</div><div class="why"></div>
+    <div class="foot"><span class="price ask">${esc(r.price_text)}</span><a class="buy" ${to}>${esc(r.view)} →</a></div></div>`;
+  el.querySelectorAll("a").forEach((a) => { a.onclick = () => track("partner_click", { item_id: r.id, item_name: r.title, merchant: r.merchant, from: state.view }); });
+  return el;
+}
 function card(r) {
+  if (r.partner) return partnerCard(r);
   const el = document.createElement("article"); el.className = "card";
   const thumb = r.image ? `<img src="${esc(r.image)}" alt="" loading="lazy">` : `<span class="noimg" aria-hidden="true">${icon("gift")}</span>`;
   const match = r.match != null ? `<span class="badge match">${t("match", { n: r.match })}</span>` : "";

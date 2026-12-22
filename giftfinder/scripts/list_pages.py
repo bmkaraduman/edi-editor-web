@@ -22,6 +22,7 @@ import statistics
 import art
 import blog_pages
 import icons
+import partners
 
 SITE = "https://giftdetect.com"
 CONTENT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "content", "lists")
@@ -202,6 +203,9 @@ def showcase(cc, lang, pages, h1_of, intro_of, articles, pics, today, up, ui=Non
         parts.insert(0, f'<div class="show-tiles">{"".join(tiles)}</div>')
     if strip:
         parts.append(strip)
+    made = partners.module(cc, lang)             # personalised gifts of a partner shop (DE, NL, BE: content/partners)
+    if made:
+        parts.append(made)
     week, group_of = today.isocalendar()[1], {i: g for g, ids in blog_pages.GROUPS for i in ids}
     ranked = sorted((a for a in articles if a["id"] not in used),           # newest first, news before guides of the same day; the rest take turns by week
                     key=lambda a: (a.get("date", ""), a.get("kind") == "news", (blog_pages.hue(a["id"]) + week * 37) % 360), reverse=True)

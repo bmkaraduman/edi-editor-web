@@ -440,3 +440,20 @@ body.blog-mode .examples { display: none }
 @media (max-width: 1000px) { .sd-pic:nth-child(n+4) { display: none } }
 @media (max-width: 700px) { .show-deal { flex-wrap: wrap; gap: 12px; border-radius: 18px } .sd-icon { width: 46px; height: 46px } .sd-icon .gi { width: 34px; height: 34px } .sd-text { flex: 1 1 60% } .sd-pics { display: none } .sd-cta { margin-left: auto; padding: 8px 14px; font-size: .9rem } }
 @media (prefers-reduced-motion: reduce) { .deal-toggle::after { animation: none; display: none } .deal-toggle, .show-deal, .deal-card .switch, .deal-card .switch::after { transition: none } .show-deal:hover, .deal-toggle:hover { transform: none } }
+
+/* a partner shop's personalised gifts on the home page (scripts/partners.py) and its cards above a search */
+.partner { margin-top: 26px; padding: 22px 22px 20px; border-radius: 26px; background: linear-gradient(135deg, #fff4ec 0%, #ffeaf3 55%, #f1ecff 100%); border: 1px solid var(--line) }
+.pt-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px }
+.pt-kicker { display: inline-block; font-weight: 700; font-size: .8rem; letter-spacing: .02em; color: #fff; background: linear-gradient(90deg, #f58529, #dd2a7b 55%, #8134af); border-radius: 999px; padding: 3px 11px }
+.pt-head h2 { font: 700 1.6rem/1.2 var(--display); letter-spacing: -.01em; margin: 8px 0 4px; color: #1d1b2f }
+.pt-head p { margin: 0; color: #4b4860; max-width: 62ch }
+.pt-all { flex: none; color: #c2185b; font-weight: 700; text-decoration: none; white-space: nowrap }
+.pt-row { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(190px, 1fr); gap: 14px; margin-top: 16px; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 6px; scrollbar-width: thin }
+.pt-card { scroll-snap-align: start; display: flex; flex-direction: column; background: #fff; border-radius: 18px; overflow: hidden; text-decoration: none; color: #1d1b2f; box-shadow: 0 6px 18px rgba(60, 30, 80, .08); transition: transform .15s, box-shadow .15s }
+.pt-card:hover { transform: translateY(-3px); box-shadow: 0 12px 26px rgba(60, 30, 80, .16) }
+.pt-pic { display: block; aspect-ratio: 1 / 1; overflow: hidden } .pt-pic img { width: 100%; height: 100%; object-fit: cover; display: block }
+.pt-body { display: flex; flex-direction: column; gap: 6px; padding: 11px 13px 13px; flex: 1 }
+.pt-body b { font-size: .93rem; line-height: 1.3 } .pt-body small { margin-top: auto; color: #c2185b; font-weight: 700 }
+.badge.insta { right: 10px; left: auto; color: #fff; background: linear-gradient(90deg, #f58529, #dd2a7b 55%, #8134af) }
+.partner-card { border-color: #f3b6d2; box-shadow: 0 0 0 2px #fde3ef } .partner-card .price.ask { font-size: .85rem; font-weight: 600; color: var(--muted, #6b6880) }
+@media (max-width: 700px) { .partner { padding: 16px 14px; border-radius: 20px } .pt-head { flex-direction: column; align-items: flex-start; gap: 8px } .pt-head h2 { font-size: 1.3rem } .pt-row { grid-auto-columns: 62% } }

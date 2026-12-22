@@ -117,13 +117,26 @@
     return (await shards[key])[id] || null;
   };
   const render = (it, lang, why = [], match = null) => ({ id: it.id, title: it.on || it.t, description: it.d, price: it.p, price_text: it.pt, rrp_text: it.rt || null, deal: it.dl || null, merchant: it.m, brand: it.b || "", emoji: it.e, image: it.i || "", gallery: it.i ? 1 + (it.imgs || []).length : 0, why: why.map((w) => lab(w, lang)), match, link: it.u, detail: `/p/${it.id}/` });
+  /* which partner products fit a search: the chosen category, every facet with a choice, and the typed words; none among the campaign products */
+  const partnersFor = (p) => {
+    const cats = p.category || []; const words = norm(p.q || "").split(" ").filter((w) => w.length > 3);
+    if (p.deal || p.price_max != null) return [];
+    return ((DATA.partners || {})[p.country] || []).filter((c) => {
+      if (cats.length && !cats.some((x) => c.cat.includes(x))) return false;
+      if ([p.age, p.occasion, p.personality].some((ls) => ls && ls.length && !ls.some((l) => c.labels.includes(l)))) return false;
+      const text = norm(c.kw); return !words.length || words.some((w) => text.includes(w));
+    }).slice(0, 4);
+  };
   window.GF = {
     countries: async () => (await ready).countries,
     options: async (lang) => { await ready; return { facets: Object.fromEntries(Object.entries(DATA.facets).map(([f, ls]) => [f, ls.map((l) => ({ id: l, label: lab(l, lang) }))])), titles: Object.fromEntries(Object.entries(DATA.titles).map(([f, v]) => [f, v[lang]])), clashes: DATA.clashes || [] }; },
     stats: async () => { await ready; return { products: Object.values(DATA.counts).reduce((a, b) => a + b, 0), model: DATA.report }; },
     search: async (p) => {
       await ready; const lang = DATA.countries[p.country].lang; const all = rank(p, await items(p.country));
-      return { total: all.length, demo: !DATA.real.includes(p.country), results: all.slice(p.offset, p.offset + p.limit).map((r) => render(r.it, lang, r.why, r.match)) };
+      const results = all.slice(p.offset, p.offset + p.limit).map((r) => render(r.it, lang, r.why, r.match));
+      /* a partner shop's handmade products (scripts/partners.py; DE, NL, BE) lead the first page of every search they fit */
+      const top = p.offset ? [] : partnersFor(p).map((c) => Object.assign({ partner: true, why: [], match: null, price: null, detail: c.link, gallery: 1, emoji: "" }, c));
+      return { total: all.length + top.length, demo: !DATA.real.includes(p.country), results: top.concat(results) };
     },
     upcoming: async (cc) => {
       await ready; const u = DATA.upcoming[cc]; if (!u) return null; const lang = DATA.countries[cc].lang;
