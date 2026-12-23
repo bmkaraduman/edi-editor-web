@@ -22,6 +22,7 @@ def pages(cc, lang):
     T, seller = json.load(open(path, encoding="utf-8")), json.load(open(os.path.join(CONTENT, "seller.json"), encoding="utf-8"))
     complete = all(seller.get(k) for k in NEEDED) and bool(seller.get("small_business") or seller.get("vat"))
     vals = {k: seller.get(k) or T["missing"].get(k, "") for k in ("name", "owner", "street", "city", "country", "email", "phone", "delivery_days")}
+    vals["country"] = T.get("countries", {}).get(vals["country"], vals["country"])      # the country in the page's language
     vals["vat_line"] = T["vat_small"] if seller.get("small_business") else T["vat_id"].format(vat=seller["vat"]) if seller.get("vat") else T["vat_none"]
     nav = " · ".join(f'<a href="/{cc.lower()}/{slug}/">{esc(p["title"])}</a>' for slug, p in T["pages"].items())
     out = []

@@ -130,5 +130,8 @@
   "email": "[E-mailadres]",
   "phone": "[Telefoonnummer]",
   "delivery_days": "[aantal]"
+ },
+ "countries": {
+  "Deutschland": "Duitsland"
  }
 }

@@ -1,12 +1,12 @@
 {
- "name": "",
- "owner": "",
- "street": "",
- "city": "",
- "country": "",
- "email": "",
- "phone": "",
+ "name": "Anka",
+ "owner": "Metin Karaduman",
+ "street": "Oststraße 4",
+ "city": "48624 Schöppingen",
+ "country": "Deutschland",
+ "email": "bmkaraduman@proton.me",
+ "phone": "+49 176 69158646",
  "vat": "",
- "small_business": false,
- "delivery_days": ""
+ "small_business": true,
+ "delivery_days": "3–5"
 }
