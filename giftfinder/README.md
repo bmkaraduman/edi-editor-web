@@ -269,6 +269,14 @@ Partner ürünlerinin kendi sayfası vardır (`/de/personalisierte-geschenke/<ü
 bizim yazdığımız başlık ve açıklama (`h1`, `long`), tasarım (müşteri **yazı** ya da **resim**
 seçer; `web/shop.js`) ve iki sipariş yolu: Instagram mesajı ya da PayPal.
 
+* **Boş ürünler** (`content/partners/studio.json`, `"own": true`): tişört (renk ve beden seçilir), beyaz kupa,
+  beyaz termos ve bez çanta. Her ürünün `base` alanı vardır: bizim çizimimiz (`art`, içinde `{color}`), baskı
+  alanı (`area`, 600x600 birimde), renkler ve bedenler. Sayfada fotoğraf yerine bir tuval durur: müşterinin
+  resmi ya da yazısı ürünün üzerinde görünür, sürüklenir ve büyütülüp küçültülür. "Hintergrund entfernen"
+  resmin kenarına bağlı düz zemini siler (kenardan taşma; fotoğraflardaki karışık zeminler için değildir).
+  Siparişle birlikte basılacak resim (zemin silindiyse şeffaf PNG), müşterinin gördüğü ürün görüntüsü
+  (`mockup`) ve seçenekler (`options`: renk, beden, yazı rengi) saklanır; panel hepsini gösterir.
+  Liste görselleri: `python scripts/studio_images.py` (Chrome ve `sips` ister; sonuç depoda durur).
 * `functions/api/shop/` (ortak kod `shop/lib.js`): `config` (fiyatlar, PayPal client id),
   `upload` (müşterinin resmi, KV `UPLOADS`, en çok 6 MB, 60 gün; ödeme kalıcı yapar),
   `order` (siparişi tasarımıyla D1'e yazar, PayPal siparişini **panelde belirlenen fiyatla**

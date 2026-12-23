@@ -18,11 +18,14 @@ function address(o) {
 }
 function orderCard(o) {
   const design = el("div", { className: "design" });
-  if (o.mode === "image" && o.upload) { const src = `/api/upload/${o.upload}`; design.append(el("img", { src, alt: "" }), el("a", { href: src, target: "_blank", textContent: "Resmi aç / indir" })); }
-  else design.textContent = o.text || "";
+  const shot = (key, label) => { const src = `/api/upload/${key}`; design.append(el("figure", {}, el("img", { src, alt: "" }), el("a", { href: src, target: "_blank", textContent: label }))); };
+  if (o.mockup) shot(o.mockup, "Ürün üzerinde · aç");
+  if (o.mode === "image" && o.upload) shot(o.upload, "Basılacak resim · aç / indir");
+  else design.append(el("p", { className: "words", textContent: o.text || "" }));
+  let opt = {}; try { opt = JSON.parse(o.options || "{}"); } catch (e) { /* none */ }
   const dl = el("dl"); const row = (k, v) => { if (v) dl.append(el("dt", { textContent: k }), el("dd", { textContent: v, style: "white-space:pre-wrap" })); };
   row("Sipariş no", o.id); row("Tarih", when(o.paid || o.created)); row("Tutar", `${eur(o.item_cents + o.ship_cents)}${o.ship_cents ? ` (kargo ${eur(o.ship_cents)})` : ""}`);
-  row("Tasarım", o.mode === "image" ? "Resim" : "Yazı"); row("Müşteri notu", o.note); row("Müşteri", o.payer_email); row("Adres", address(o)); row("Ülke / dil", [o.cc, o.lang].filter(Boolean).join(" / ")); row("PayPal", o.paypal_capture || o.paypal_order);
+  row("Tasarım", o.mode === "image" ? "Resim" : "Yazı"); row("Renk", opt.color); row("Beden", opt.size); row("Yazı rengi", opt.text_color); row("Arka plan", opt.background_removed ? "Müşteri kaldırdı (şeffaf PNG)" : ""); row("Müşteri notu", o.note); row("Müşteri", o.payer_email); row("Adres", address(o)); row("Ülke / dil", [o.cc, o.lang].filter(Boolean).join(" / ")); row("PayPal", o.paypal_capture || o.paypal_order);
   const sel = el("select", {}, ...Object.entries(STATES).filter(([k]) => k !== "created").map(([k, v]) => el("option", { value: k, textContent: v, selected: k === o.status })));
   const note = el("textarea", { placeholder: "Kendi notumuz", value: o.admin_note || "" }); const msg = el("p", { className: "msg ok", hidden: true, textContent: "Kaydedildi" });
   const save = el("button", { textContent: "Kaydet", onclick: async () => { await post(`/api/orders/${o.id}`, o.status === "created" ? { admin_note: note.value } : { status: sel.value, admin_note: note.value }); msg.hidden = false; setTimeout(loadOrders, 600); } });

@@ -10,9 +10,9 @@ button { font: inherit; font-weight: 700; padding: 9px 16px; border-radius: 10px
 .msg { margin: 0; padding: 9px 12px; border-radius: 10px; background: #ffe3e6; color: #a1122b; font-weight: 600 } .msg.ok { background: #e3f7ea; color: #0f5a2c }
 pre { background: #1d1b2f; color: #fff; padding: 12px; border-radius: 10px; overflow-x: auto }
 .bar { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin-bottom: 14px } .bar #sum { color: var(--muted); margin-right: auto } .chk { flex-direction: row; align-items: center; font-weight: 500; gap: 6px }
-.order { display: grid; grid-template-columns: 150px minmax(0, 1fr) 260px; gap: 16px; margin-bottom: 14px }
-.order .design { border: 1px dashed var(--accent); border-radius: 12px; padding: 8px; display: grid; place-items: center; min-height: 120px; text-align: center; font-weight: 700; overflow-wrap: anywhere; white-space: pre-wrap; background: #fff8fb }
-.order .design img { max-width: 100%; max-height: 150px; border-radius: 8px; display: block } .order .design a { font-weight: 600; font-size: .8rem; color: var(--accent) }
+.order { display: grid; grid-template-columns: 230px minmax(0, 1fr) 260px; gap: 16px; margin-bottom: 14px }
+.order .design { border: 1px dashed var(--accent); border-radius: 12px; padding: 8px; display: flex; flex-direction: column; gap: 8px; align-items: center; justify-content: center; min-height: 120px; text-align: center; font-weight: 700; overflow-wrap: anywhere; white-space: pre-wrap; background: #fff8fb }
+.order .design img { max-width: 100%; max-height: 210px; border-radius: 8px; display: block; margin: 0 auto; background: repeating-conic-gradient(#eee 0 25%, #fff 0 50%) 0 0 / 16px 16px } .order .design figure { margin: 0 } .order .design .words { margin: 0 } .order .design a { font-weight: 600; font-size: .8rem; color: var(--accent) }
 .order h2 { font-size: 1.05rem; margin: 0 0 4px } .order dl { margin: 8px 0 0; display: grid; grid-template-columns: 110px 1fr; gap: 3px 10px } .order dt { color: var(--muted) } .order dd { margin: 0; overflow-wrap: anywhere }
 .order .side { display: flex; flex-direction: column; gap: 8px } .order .side textarea { min-height: 60px; resize: vertical }
 .tag { display: inline-block; font-size: .75rem; font-weight: 700; border-radius: 999px; padding: 2px 9px; background: #eee; margin-left: 6px }

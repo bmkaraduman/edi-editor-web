@@ -525,6 +525,14 @@ body.blog-mode .examples { display: none }
 .pz-legal { margin: 0; font-size: .8rem; line-height: 1.45; color: #5b5870 } .pz-legal a { color: #c2185b }
 .pz-soon { margin: 0; color: var(--muted); font-size: .9rem } .pz-post { margin: 0 } .pz-post a { color: var(--berry); font-weight: 700; text-decoration: none }
 .pz-note a { color: var(--berry) }
+.pz-mock { border-radius: 20px; overflow: hidden; background: #ece8f6 } .pz-mock canvas { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1 } .pz-mock canvas.has { cursor: grab; touch-action: none } .pz-mock canvas.has:active { cursor: grabbing }
+.pz-mocknote { margin: 0; font-size: .85rem; line-height: 1.45; color: var(--muted) } .pz-mocknote b { color: var(--ink) }
+.pz-swatches { display: flex; flex-wrap: wrap; gap: 9px } .pz-swatches button { width: 36px; height: 36px; border-radius: 50%; background: var(--c); border: 2px solid rgba(128, 128, 150, .55); cursor: pointer; padding: 0 }
+.pz-swatches button.on { outline: 3px solid #dd2a7b; outline-offset: 2px }
+.pz-field select { font: inherit; color: var(--ink); background: var(--surface); border: 1px solid var(--line-2, var(--line)); border-radius: 14px; padding: 11px 13px; max-width: 220px }
+.pz-check { display: flex; align-items: center; gap: 9px; font-weight: 700; cursor: pointer } .pz-check input { width: 20px; height: 20px; accent-color: #dd2a7b }
+.pz-range { display: flex; flex-direction: column; gap: 6px } .pz-range[hidden] { display: none } .pz-range input { width: 100%; accent-color: #dd2a7b } .pz-field small { color: var(--muted); font-size: .82rem; line-height: 1.4 }
+@media (min-width: 861px) { .pz-stage:has(.pz-mock) { position: sticky; top: 84px; align-self: start } }
 @media (max-width: 860px) { .pz-product { grid-template-columns: 1fr; gap: 18px; padding: 14px; border-radius: 22px } }
 .post.legal h1 { font: 700 2rem/1.15 var(--display); margin: 0 0 14px } .post.legal h2 { font: 700 1.15rem var(--display); margin: 22px 0 6px } .post.legal p { line-height: 1.6; margin: 0 }
 .legal-draft { background: #fff1cc; color: #7a5200; border-radius: 12px; padding: 10px 14px; font-weight: 600 } .legal-nav { margin-top: 28px !important; color: var(--muted) } .legal-nav a { color: var(--berry) }

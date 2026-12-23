@@ -1,0 +1,328 @@
+{
+ "name": "Gift Press",
+ "handle": "giftpress.de",
+ "profile": "https://www.instagram.com/giftpress.de/",
+ "dm": "https://ig.me/m/giftpress.de",
+ "own": true,
+ "order": 0,
+ "countries": [
+  "DE",
+  "NL",
+  "BE"
+ ],
+ "heading": {
+  "de": "Selbst gestalten",
+  "nl": "Zelf ontwerpen"
+ },
+ "sub": {
+  "de": "Lade dein Bild hoch oder schreib deinen Text und sieh sofort, wie es auf dem Produkt aussieht.",
+  "nl": "Upload je afbeelding of typ je tekst en zie meteen hoe het er op het product uitziet."
+ },
+ "view": {
+  "de": "Auf Instagram ansehen",
+  "nl": "Bekijk op Instagram"
+ },
+ "products": [
+  {
+   "code": "shirt",
+   "category": [
+    "clothing"
+   ],
+   "labels": [
+    "birthday",
+    "christmas",
+    "mothers_day",
+    "fathers_day",
+    "valentines",
+    "young_adult",
+    "adult",
+    "teen",
+    "fitness"
+   ],
+   "design": "image",
+   "title": {
+    "de": "T-Shirt selbst gestalten",
+    "nl": "T-shirt zelf ontwerpen"
+   },
+   "desc": {
+    "de": "Dein Bild oder dein Text auf einem T-Shirt in deiner Wunschfarbe, mit Vorschau direkt am Bildschirm.",
+    "nl": "Jouw afbeelding of tekst op een T-shirt in de kleur van je keuze, met direct een voorbeeld op het scherm."
+   },
+   "kw": "t-shirt tshirt shirt bedrucken selbst gestalten foto text personalisiert bedrukken zelf ontwerpen gepersonaliseerd",
+   "slug": {
+    "de": "t-shirt-selbst-gestalten",
+    "nl": "t-shirt-zelf-ontwerpen"
+   },
+   "h1": {
+    "de": "T-Shirt selbst gestalten: dein Bild oder Text",
+    "nl": "T-shirt zelf ontwerpen: jouw afbeelding of tekst"
+   },
+   "long": {
+    "de": "Gestalte dein eigenes T-Shirt: Wähle zuerst die Farbe und die Größe, lade dann ein Bild hoch oder schreib deinen Text. Die Vorschau zeigt sofort, wie dein Motiv auf dem Shirt sitzt; du kannst es verschieben und größer oder kleiner machen. Bei Bildern mit einfarbigem Hintergrund lässt sich der Hintergrund mit einem Klick entfernen, damit nur das Motiv gedruckt wird. Ein Geschenk für Geburtstage, Junggesellenabschiede, Vereine oder einfach für dich selbst.",
+    "nl": "Ontwerp je eigen T-shirt: kies eerst de kleur en de maat, upload daarna een afbeelding of typ je tekst. Het voorbeeld laat meteen zien hoe je ontwerp op het shirt staat; je kunt het verschuiven en groter of kleiner maken. Bij afbeeldingen met een egale achtergrond haal je de achtergrond met één klik weg, zodat alleen het motief wordt gedrukt. Een cadeau voor verjaardagen, vrijgezellenfeesten, verenigingen of gewoon voor jezelf."
+   },
+   "base": {
+    "art": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 600\" width=\"900\" height=\"900\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f4f1fb\"/><stop offset=\"1\" stop-color=\"#e6e2f3\"/></linearGradient><linearGradient id=\"sh\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#000\" stop-opacity=\".10\"/><stop offset=\".25\" stop-color=\"#000\" stop-opacity=\"0\"/><stop offset=\".7\" stop-color=\"#000\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#000\" stop-opacity=\".14\"/></linearGradient></defs><rect width=\"600\" height=\"600\" fill=\"url(#bg)\"/><ellipse cx=\"300\" cy=\"548\" rx=\"170\" ry=\"12\" fill=\"#000\" opacity=\".10\"/><path d=\"M212 92 L150 112 L58 190 L104 268 L160 234 L160 520 Q160 536 176 536 L424 536 Q440 536 440 520 L440 234 L496 268 L542 190 L450 112 L388 92 Q370 138 300 138 Q230 138 212 92 Z\" fill=\"{color}\" stroke=\"#000\" stroke-opacity=\".22\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M212 92 L150 112 L58 190 L104 268 L160 234 L160 520 Q160 536 176 536 L424 536 Q440 536 440 520 L440 234 L496 268 L542 190 L450 112 L388 92 Q370 138 300 138 Q230 138 212 92 Z\" fill=\"url(#sh)\"/><path d=\"M212 92 Q230 152 300 152 Q370 152 388 92\" fill=\"none\" stroke=\"#000\" stroke-opacity=\".16\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M160 234 L172 150 M440 234 L428 150\" fill=\"none\" stroke=\"#000\" stroke-opacity=\".10\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M190 536 Q200 470 186 400 M412 536 Q402 480 416 420\" fill=\"none\" stroke=\"#000\" stroke-opacity=\".05\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>",
+    "area": [
+     205,
+     190,
+     190,
+     235
+    ],
+    "colors": [
+     {
+      "id": "white",
+      "hex": "#ffffff",
+      "name": {
+       "de": "Weiß",
+       "nl": "Wit"
+      }
+     },
+     {
+      "id": "black",
+      "hex": "#1f1f23",
+      "name": {
+       "de": "Schwarz",
+       "nl": "Zwart"
+      }
+     },
+     {
+      "id": "navy",
+      "hex": "#1f2a48",
+      "name": {
+       "de": "Navy",
+       "nl": "Navy"
+      }
+     },
+     {
+      "id": "grey",
+      "hex": "#9da2ab",
+      "name": {
+       "de": "Grau",
+       "nl": "Grijs"
+      }
+     },
+     {
+      "id": "red",
+      "hex": "#c62828",
+      "name": {
+       "de": "Rot",
+       "nl": "Rood"
+      }
+     },
+     {
+      "id": "pink",
+      "hex": "#f6bfd0",
+      "name": {
+       "de": "Rosa",
+       "nl": "Roze"
+      }
+     },
+     {
+      "id": "green",
+      "hex": "#2e7d5b",
+      "name": {
+       "de": "Grün",
+       "nl": "Groen"
+      }
+     },
+     {
+      "id": "sky",
+      "hex": "#a9cdea",
+      "name": {
+       "de": "Hellblau",
+       "nl": "Lichtblauw"
+      }
+     }
+    ],
+    "sizes": [
+     "S",
+     "M",
+     "L",
+     "XL",
+     "XXL"
+    ]
+   }
+  },
+  {
+   "code": "mug",
+   "category": [
+    "kitchen",
+    "home"
+   ],
+   "labels": [
+    "birthday",
+    "christmas",
+    "mothers_day",
+    "fathers_day",
+    "valentines",
+    "young_adult",
+    "adult",
+    "senior",
+    "homebody",
+    "foodie",
+    "coffee_tea"
+   ],
+   "design": "image",
+   "title": {
+    "de": "Tasse selbst gestalten",
+    "nl": "Mok zelf ontwerpen"
+   },
+   "desc": {
+    "de": "Weiße Tasse mit deinem Foto oder deinem Text: mit Vorschau, bevor du bestellst.",
+    "nl": "Witte mok met jouw foto of tekst: met een voorbeeld voordat je bestelt."
+   },
+   "kw": "tasse becher kaffeetasse fototasse bedrucken selbst gestalten personalisiert mok fotomok bedrukken zelf ontwerpen",
+   "slug": {
+    "de": "tasse-selbst-gestalten",
+    "nl": "mok-zelf-ontwerpen"
+   },
+   "h1": {
+    "de": "Tasse selbst gestalten: Fototasse mit Bild oder Text",
+    "nl": "Mok zelf ontwerpen: fotomok met afbeelding of tekst"
+   },
+   "long": {
+    "de": "Eine weiße Tasse, die es nur einmal gibt: Lade ein Foto hoch oder schreib einen Namen, einen Spruch oder ein Datum. In der Vorschau siehst du sofort, wie dein Motiv auf der Tasse wirkt, und kannst es verschieben und in der Größe anpassen. Hat dein Bild einen einfarbigen Hintergrund, entfernst du ihn mit einem Klick. Passt zum Geburtstag, zum Muttertag oder Vatertag, als Geschenk für Kolleginnen und Kollegen oder für den eigenen Schreibtisch.",
+    "nl": "Een witte mok die maar één keer bestaat: upload een foto of typ een naam, een spreuk of een datum. In het voorbeeld zie je meteen hoe je ontwerp op de mok staat en kun je het verschuiven en de grootte aanpassen. Heeft je afbeelding een egale achtergrond, dan haal je die met één klik weg. Past bij een verjaardag, Moederdag of Vaderdag, als cadeau voor collega's of voor je eigen bureau."
+   },
+   "base": {
+    "art": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 600\" width=\"900\" height=\"900\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f4f1fb\"/><stop offset=\"1\" stop-color=\"#e6e2f3\"/></linearGradient><linearGradient id=\"sh\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#000\" stop-opacity=\".10\"/><stop offset=\".25\" stop-color=\"#000\" stop-opacity=\"0\"/><stop offset=\".7\" stop-color=\"#000\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#000\" stop-opacity=\".14\"/></linearGradient></defs><rect width=\"600\" height=\"600\" fill=\"url(#bg)\"/><ellipse cx=\"290\" cy=\"462\" rx=\"170\" ry=\"13\" fill=\"#000\" opacity=\".10\"/><path d=\"M404 236 C506 226 506 398 404 388\" fill=\"none\" stroke=\"#b9bccb\" stroke-width=\"36\" stroke-linecap=\"round\"/><path d=\"M404 236 C506 226 506 398 404 388\" fill=\"none\" stroke=\"#fff\" stroke-width=\"30\" stroke-linecap=\"round\"/><path d=\"M150 182 L150 418 Q150 456 188 456 L372 456 Q410 456 410 418 L410 182 Z\" fill=\"{color}\" stroke=\"#000\" stroke-opacity=\".2\" stroke-width=\"3\"/><path d=\"M150 182 L150 418 Q150 456 188 456 L372 456 Q410 456 410 418 L410 182 Z\" fill=\"url(#sh)\"/><ellipse cx=\"280\" cy=\"182\" rx=\"130\" ry=\"22\" fill=\"#fff\" stroke=\"#000\" stroke-opacity=\".2\" stroke-width=\"3\"/><ellipse cx=\"280\" cy=\"184\" rx=\"116\" ry=\"15\" fill=\"#d5d8e3\"/></svg>",
+    "area": [
+     180,
+     232,
+     200,
+     190
+    ],
+    "colors": [
+     {
+      "id": "white",
+      "hex": "#ffffff",
+      "name": {
+       "de": "Weiß",
+       "nl": "Wit"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "code": "thermos",
+   "category": [
+    "home",
+    "sports"
+   ],
+   "labels": [
+    "birthday",
+    "christmas",
+    "mothers_day",
+    "fathers_day",
+    "valentines",
+    "young_adult",
+    "adult",
+    "fitness",
+    "traveler",
+    "outdoor"
+   ],
+   "design": "text",
+   "title": {
+    "de": "Thermoflasche selbst gestalten",
+    "nl": "Thermosfles zelf ontwerpen"
+   },
+   "desc": {
+    "de": "Weiße Thermoflasche mit Namen, Spruch oder eigenem Motiv, mit Vorschau am Bildschirm.",
+    "nl": "Witte thermosfles met naam, spreuk of eigen ontwerp, met een voorbeeld op het scherm."
+   },
+   "kw": "thermoflasche thermosflasche trinkflasche thermobecher bedrucken selbst gestalten personalisiert thermosfles drinkfles bedrukken zelf ontwerpen",
+   "slug": {
+    "de": "thermoflasche-selbst-gestalten",
+    "nl": "thermosfles-zelf-ontwerpen"
+   },
+   "h1": {
+    "de": "Thermoflasche selbst gestalten: mit Namen oder Motiv",
+    "nl": "Thermosfles zelf ontwerpen: met naam of ontwerp"
+   },
+   "long": {
+    "de": "Die weiße Thermoflasche wird mit deinem Namen, einem kurzen Spruch oder deinem eigenen Motiv bedruckt. Schreib deinen Text oder lade ein Bild hoch: Die Vorschau zeigt, wie es auf der Flasche aussieht, und du bestimmst Position und Größe selbst. Bei Bildern mit einfarbigem Hintergrund kannst du den Hintergrund entfernen. So verwechselt im Büro, im Verein oder in der Schule niemand mehr die Flasche; auch ein schönes Geschenk für alle, die viel unterwegs sind.",
+    "nl": "De witte thermosfles wordt bedrukt met je naam, een korte spreuk of je eigen ontwerp. Typ je tekst of upload een afbeelding: het voorbeeld laat zien hoe het er op de fles uitziet en je bepaalt zelf de plaats en de grootte. Bij afbeeldingen met een egale achtergrond kun je de achtergrond weghalen. Zo haalt op kantoor, bij de vereniging of op school niemand de flessen meer door elkaar; ook een mooi cadeau voor wie veel onderweg is."
+   },
+   "base": {
+    "art": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 600\" width=\"900\" height=\"900\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f4f1fb\"/><stop offset=\"1\" stop-color=\"#e6e2f3\"/></linearGradient><linearGradient id=\"sh\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#000\" stop-opacity=\".10\"/><stop offset=\".25\" stop-color=\"#000\" stop-opacity=\"0\"/><stop offset=\".7\" stop-color=\"#000\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#000\" stop-opacity=\".14\"/></linearGradient></defs><rect width=\"600\" height=\"600\" fill=\"url(#bg)\"/><ellipse cx=\"300\" cy=\"536\" rx=\"110\" ry=\"11\" fill=\"#000\" opacity=\".10\"/><rect x=\"250\" y=\"70\" width=\"100\" height=\"92\" rx=\"14\" fill=\"#c9ccd6\" stroke=\"#000\" stroke-opacity=\".22\" stroke-width=\"3\"/><rect x=\"250\" y=\"70\" width=\"100\" height=\"92\" rx=\"14\" fill=\"url(#sh)\"/><path d=\"M250 96 H350 M250 138 H350\" stroke=\"#000\" stroke-opacity=\".14\" stroke-width=\"3\"/><path d=\"M232 196 Q232 168 252 160 L348 160 Q368 168 368 196 L368 506 Q368 530 344 530 L256 530 Q232 530 232 506 Z\" fill=\"{color}\" stroke=\"#000\" stroke-opacity=\".2\" stroke-width=\"3\"/><path d=\"M232 196 Q232 168 252 160 L348 160 Q368 168 368 196 L368 506 Q368 530 344 530 L256 530 Q232 530 232 506 Z\" fill=\"url(#sh)\"/><path d=\"M232 500 H368\" stroke=\"#000\" stroke-opacity=\".10\" stroke-width=\"3\"/></svg>",
+    "area": [
+     246,
+     222,
+     108,
+     250
+    ],
+    "colors": [
+     {
+      "id": "white",
+      "hex": "#ffffff",
+      "name": {
+       "de": "Weiß",
+       "nl": "Wit"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "code": "tote",
+   "category": [
+    "clothing",
+    "home"
+   ],
+   "labels": [
+    "birthday",
+    "christmas",
+    "mothers_day",
+    "fathers_day",
+    "valentines",
+    "young_adult",
+    "adult",
+    "teen",
+    "bookworm"
+   ],
+   "design": "image",
+   "title": {
+    "de": "Stoffbeutel selbst gestalten",
+    "nl": "Katoenen tas zelf ontwerpen"
+   },
+   "desc": {
+    "de": "Stoffbeutel mit deinem Bild oder Text: mit Vorschau, bevor du bestellst.",
+    "nl": "Katoenen tas met jouw afbeelding of tekst: met een voorbeeld voordat je bestelt."
+   },
+   "kw": "stoffbeutel stofftasche jutebeutel einkaufstasche tasche bedrucken selbst gestalten personalisiert katoenen tas draagtas bedrukken zelf ontwerpen",
+   "slug": {
+    "de": "stoffbeutel-selbst-gestalten",
+    "nl": "katoenen-tas-zelf-ontwerpen"
+   },
+   "h1": {
+    "de": "Stoffbeutel selbst gestalten: mit Bild oder Text",
+    "nl": "Katoenen tas zelf ontwerpen: met afbeelding of tekst"
+   },
+   "long": {
+    "de": "Ein Stoffbeutel mit deinem eigenen Motiv: Lade ein Bild hoch, zum Beispiel eine Zeichnung, ein Logo oder ein Foto, oder schreib einen Text. Die Vorschau zeigt sofort, wie dein Design auf der Tasche aussieht; du kannst es verschieben und die Größe anpassen. Einfarbige Hintergründe entfernst du mit einem Klick, damit nur das Motiv auf dem Stoff landet. Praktisch für den Einkauf, die Uni oder den Kindergarten und ein persönliches Geschenk, das täglich benutzt wird.",
+    "nl": "Een katoenen tas met je eigen ontwerp: upload een afbeelding, bijvoorbeeld een tekening, een logo of een foto, of typ een tekst. Het voorbeeld laat meteen zien hoe je ontwerp op de tas staat; je kunt het verschuiven en de grootte aanpassen. Egale achtergronden haal je met één klik weg, zodat alleen het motief op de stof komt. Handig voor de boodschappen, de studie of het kinderdagverblijf en een persoonlijk cadeau dat elke dag wordt gebruikt."
+   },
+   "base": {
+    "art": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 600 600\" width=\"900\" height=\"900\"><defs><linearGradient id=\"bg\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"1\"><stop offset=\"0\" stop-color=\"#f4f1fb\"/><stop offset=\"1\" stop-color=\"#e6e2f3\"/></linearGradient><linearGradient id=\"sh\" x1=\"0\" x2=\"1\"><stop offset=\"0\" stop-color=\"#000\" stop-opacity=\".10\"/><stop offset=\".25\" stop-color=\"#000\" stop-opacity=\"0\"/><stop offset=\".7\" stop-color=\"#000\" stop-opacity=\"0\"/><stop offset=\"1\" stop-color=\"#000\" stop-opacity=\".14\"/></linearGradient></defs><rect width=\"600\" height=\"600\" fill=\"url(#bg)\"/><ellipse cx=\"300\" cy=\"552\" rx=\"190\" ry=\"11\" fill=\"#000\" opacity=\".10\"/><path d=\"M208 236 C204 60 396 60 392 236\" fill=\"none\" stroke=\"#c9b896\" stroke-width=\"24\"/><path d=\"M208 236 C204 60 396 60 392 236\" fill=\"none\" stroke=\"{color}\" stroke-width=\"18\"/><path d=\"M132 232 L468 232 L484 528 Q485 544 468 544 L132 544 Q115 544 116 528 Z\" fill=\"{color}\" stroke=\"#000\" stroke-opacity=\".22\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M132 232 L468 232 L484 528 Q485 544 468 544 L132 544 Q115 544 116 528 Z\" fill=\"url(#sh)\"/><path d=\"M132 250 H468\" stroke=\"#000\" stroke-opacity=\".10\" stroke-width=\"3\" stroke-dasharray=\"7 6\"/><rect x=\"196\" y=\"226\" width=\"26\" height=\"30\" rx=\"3\" fill=\"#000\" opacity=\".08\"/><rect x=\"378\" y=\"226\" width=\"26\" height=\"30\" rx=\"3\" fill=\"#000\" opacity=\".08\"/></svg>",
+    "area": [
+     195,
+     295,
+     210,
+     210
+    ],
+    "colors": [
+     {
+      "id": "natural",
+      "hex": "#eadfc8",
+      "name": {
+       "de": "Natur",
+       "nl": "Naturel"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -10,7 +10,9 @@ categories and labels it fits, search words). Used in two places:
   cards(cc, lang)    the same products for data.json; web/provider_static.js puts the ones that fit
                      a search above its results
 
-Every product link opens the Instagram post in a new tab. The products have no price and no page of ours.
+Every product has a page of ours (product_page) with the design and the checkout. A shop with "own": true
+(content/partners/studio.json) sells blank products the customer designs: each has a "base" (our drawing with
+{color}, the print area in the drawing's 600x600 units, colours, sizes) instead of an Instagram post.
 """
 import html
 import json
@@ -27,7 +29,11 @@ def load():
     for name in sorted(os.listdir(CONTENT)) if os.path.isdir(CONTENT) else []:
         if name.endswith(".json"):
             out.append(dict(json.load(open(os.path.join(CONTENT, name), encoding="utf-8")), key=name[:-5]))
-    return out
+    return sorted(out, key=lambda p: (p.get("order", 9), p["key"]))
+
+
+def pic(p, prod):
+    return f'/partners/{p["key"]}/{prod["code"]}.jpg'
 
 
 def copy_images(dest):
@@ -35,7 +41,7 @@ def copy_images(dest):
     may sell: {code: {"title": {lang: ...}, "partner": name}}) and dist/partners/shop.js (web/shop.js)."""
     shutil.rmtree(os.path.join(dest, "partners"), ignore_errors=True)
     os.makedirs(os.path.join(dest, "partners"))
-    json.dump({prod["code"]: {"title": prod["title"], "partner": p["key"], "image": f'/partners/{p["key"]}/{prod["code"]}.jpg'} for p in load() for prod in p["products"]},
+    json.dump({prod["code"]: {"title": prod["title"], "partner": p["key"], "image": pic(p, prod), "own": bool(prod.get("base"))} for p in load() for prod in p["products"]},
               open(os.path.join(dest, "partners", "products.json"), "w", encoding="utf-8"), ensure_ascii=False)
     shutil.copy(os.path.join(HERE, "..", "web", "shop.js"), os.path.join(dest, "partners", "shop.js"))
     for p in load():
@@ -77,7 +83,11 @@ PAGE = {   # the texts of the page and of the home page's banner
                     "legal": "Mit dem Kauf akzeptierst du die {agb} und die {widerruf}. Informationen zur Datenverarbeitung: {datenschutz}.", "soon": "Der Kauf mit PayPal ist bald verfügbar. Bis dahin nimmt der Shop Bestellungen per Instagram an.",
                     "need_text": "Bitte gib zuerst deinen Text ein.", "need_image": "Bitte wähle zuerst ein Bild aus.", "uploading": "Bild wird hochgeladen …", "bad_image": "Dieses Bild konnte nicht hochgeladen werden (JPG, PNG oder WebP, höchstens 6 MB).",
                     "bad_country": "Wir liefern nur nach Deutschland, in die Niederlande und nach Belgien.", "failed": "Die Zahlung konnte nicht abgeschlossen werden. Es wurde nichts abgebucht; bitte versuche es noch einmal.",
-                    "thanks": "Danke für deine Bestellung!", "thanks_sub": "Bestellnummer {id}. Der Shop meldet sich, falls es Fragen zu deinem Design gibt.", "back": "Alle personalisierten Geschenke", "more": "Weitere Ideen"}},
+                    "thanks": "Danke für deine Bestellung!", "thanks_sub": "Bestellnummer {id}. Der Shop meldet sich, falls es Fragen zu deinem Design gibt.", "back": "Alle personalisierten Geschenke", "more": "Weitere Ideen",
+                    "color": "Farbe", "size": "Größe", "size_pick": "Bitte wählen", "need_size": "Bitte wähle zuerst eine Größe.", "text_color": "Textfarbe",
+                    "bg": "Hintergrund entfernen", "bg_tol": "Stärke", "bg_hint": "Funktioniert am besten bei einfarbigem Hintergrund, zum Beispiel bei Logos und Zeichnungen.",
+                    "scale": "Größe des Motivs", "drag": "Zieh dein Motiv in der Vorschau an die gewünschte Stelle.", "mock": "Vorschau: {title}",
+                    "mock_note": "Die Vorschau dient der Orientierung; Farben und Position können im Druck leicht abweichen.", "making": "Vorschau wird gespeichert …"}},
     "nl": {"kicker": "Handgemaakt & met naam", "h1": "Gepersonaliseerde cadeaus", "title": "Gepersonaliseerde cadeaus: handgemaakt met naam, foto of eigen ontwerp",
            "intro": "Cadeaus die maar één keer bestaan: kleine ateliers bedrukken ze met een naam, foto of eigen ontwerp. Kies iets uit en bestel rechtstreeks bij de shop op Instagram.",
            "banner": "Met naam, foto of eigen ontwerp: unieke stukken van kleine ateliers, rechtstreeks via Instagram te bestellen.",
@@ -93,7 +103,11 @@ PAGE = {   # the texts of the page and of the home page's banner
                     "legal": "Met je aankoop ga je akkoord met de {agb} en het {widerruf}. Informatie over gegevensverwerking: {datenschutz}.", "soon": "Kopen met PayPal is binnenkort mogelijk. Tot dan neemt de shop bestellingen aan via Instagram.",
                     "need_text": "Vul eerst je tekst in.", "need_image": "Kies eerst een afbeelding.", "uploading": "Afbeelding wordt geüpload …", "bad_image": "Deze afbeelding kon niet worden geüpload (JPG, PNG of WebP, maximaal 6 MB).",
                     "bad_country": "We leveren alleen in Duitsland, Nederland en België.", "failed": "De betaling kon niet worden afgerond. Er is niets afgeschreven; probeer het opnieuw.",
-                    "thanks": "Bedankt voor je bestelling!", "thanks_sub": "Bestelnummer {id}. De shop neemt contact op als er vragen over je ontwerp zijn.", "back": "Alle gepersonaliseerde cadeaus", "more": "Meer ideeën"}},
+                    "thanks": "Bedankt voor je bestelling!", "thanks_sub": "Bestelnummer {id}. De shop neemt contact op als er vragen over je ontwerp zijn.", "back": "Alle gepersonaliseerde cadeaus", "more": "Meer ideeën",
+                    "color": "Kleur", "size": "Maat", "size_pick": "Maak een keuze", "need_size": "Kies eerst een maat.", "text_color": "Tekstkleur",
+                    "bg": "Achtergrond verwijderen", "bg_tol": "Sterkte", "bg_hint": "Werkt het best bij een egale achtergrond, bijvoorbeeld bij logo's en tekeningen.",
+                    "scale": "Grootte van het ontwerp", "drag": "Sleep je ontwerp in het voorbeeld naar de gewenste plek.", "mock": "Voorbeeld: {title}",
+                    "mock_note": "Het voorbeeld is ter oriëntatie; kleuren en positie kunnen in druk iets afwijken.", "making": "Voorbeeld wordt opgeslagen …"}},
 }
 # our own drawing for the banner and the page: a mug, a tote bag, a shirt and a framed star map, each with a name on it
 ART = """<svg class="pz-art" viewBox="0 0 420 260" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -132,18 +146,36 @@ def product_page(cc, lang, p, prod, alternates):
     """The page of one product: photo, our title and description, the design (a text or a picture of the
     customer's own) and the two ways to order: a message on Instagram or PayPal (web/shop.js, functions/api/shop)."""
     T, S = PAGE[lang], PAGE[lang]["shop"]
-    img, here = f'/partners/{p["key"]}/{prod["code"]}.jpg', SITE + product_url(cc, lang, prod)
+    img, here, base = pic(p, prod), SITE + product_url(cc, lang, prod), prod.get("base")
     links = {k: f'<a href="{legal_url(cc, slug)}">{esc(name)}</a>' for k, (name, slug) in LEGAL[lang].items()}
     others = "".join(
-        f'<a class="pz-card" href="{product_url(cc, lang, o)}"><span class="pz-pic"><img src="/partners/{p["key"]}/{o["code"]}.jpg" alt="{esc(o["title"][lang])}" loading="lazy" width="640" height="640"></span>'
+        f'<a class="pz-card" href="{product_url(cc, lang, o)}"><span class="pz-pic"><img src="{pic(p, o)}" alt="{esc(o["title"][lang])}" loading="lazy" width="640" height="640"></span>'
         f'<span class="pz-body"><b>{esc(o["title"][lang])}</b><small>{esc(S["design"])} →</small></span></a>' for o in p["products"] if o["code"] != prod["code"])
     cfg = {"code": prod["code"], "cc": cc, "lang": lang, "mode": prod.get("design", "text"), "locale": "nl_NL" if lang == "nl" else "de_DE",
-           "t": {k: S[k] for k in ("price_ship", "price_free", "need_text", "need_image", "uploading", "bad_image", "bad_country", "failed", "thanks", "thanks_sub", "image_pick", "image_change", "soon")}}
+           "t": {k: S[k] for k in ("price_ship", "price_free", "need_text", "need_image", "uploading", "bad_image", "bad_country", "failed", "thanks", "thanks_sub", "image_pick", "image_change", "soon", "need_size", "making")}}
+    stage = (f'<div class="pz-photo"><img src="{img}" alt="{esc(prod["title"][lang])}" width="640" height="640"><span class="pz-insta">Instagram</span></div>\n'
+             f'<div class="pz-preview" id="pz-preview" hidden><small>{esc(S["preview"])}</small><div class="pz-preview-box" id="pz-preview-box"></div></div>')
+    first = tcolor = bgcut = scale = ""
+    if base:                                 # a blank product: the design is drawn on our mockup (web/shop.js)
+        cfg["base"] = {"art": base["art"], "area": base["area"], "sizes": base.get("sizes", []),
+                       "colors": [{"id": c["id"], "hex": c["hex"], "name": c["name"][lang]} for c in base["colors"]]}
+        stage = (f'<div class="pz-mock"><canvas id="pz-canvas" width="900" height="900" role="img" aria-label="{esc(fill(S["mock"], title=prod["title"][lang]))}"></canvas></div>'
+                 f'<p class="pz-mocknote"><b>{esc(S["drag"])}</b> {esc(S["mock_note"])}</p>')
+        if len(base["colors"]) > 1:
+            first += (f'<div class="pz-field"><span>{esc(S["color"])}: <b id="pz-color-name"></b></span><div class="pz-swatches" id="pz-colors">'
+                      + "".join(f'<button type="button" data-color="{c["id"]}" style="--c:{c["hex"]}" title="{esc(c["name"][lang])}" aria-label="{esc(c["name"][lang])}"></button>' for c in base["colors"]) + '</div></div>\n')
+        if base.get("sizes"):
+            first += (f'<label class="pz-field"><span>{esc(S["size"])}</span><select id="pz-size"><option value="">{esc(S["size_pick"])}</option>'
+                      + "".join(f'<option>{esc(x)}</option>' for x in base["sizes"]) + '</select></label>\n')
+        tcolor = (f'<div class="pz-field" data-for="text"><span>{esc(S["text_color"])}</span><div class="pz-swatches" id="pz-tcolors">'
+                  + "".join(f'<button type="button" data-color="{h}" style="--c:{h}" aria-label="{h}"></button>' for h in ("#1f1f23", "#ffffff", "#c62828", "#1f4fd8", "#2e7d5b", "#e0a100", "#dd2a7b")) + '</div></div>\n')
+        bgcut = (f'<div class="pz-field" data-for="image"><label class="pz-check"><input type="checkbox" id="pz-bg"> {esc(S["bg"])}</label>'
+                 f'<label class="pz-range" id="pz-tol-row" hidden><span>{esc(S["bg_tol"])}</span><input type="range" id="pz-tol" min="2" max="60" value="14"></label><small>{esc(S["bg_hint"])}</small></div>\n')
+        scale = f'<label class="pz-field pz-range"><span>{esc(S["scale"])}</span><input type="range" id="pz-scale" min="25" max="100" value="80"></label>\n'
     html_ = f"""<div class="blog gutter" id="blog-wrap"><div class="list-in pz-page">
 <nav class="crumbs" aria-label="breadcrumb"><a href="/{cc.lower()}/">giftdetect.com</a><span>›</span><a href="{url(cc, lang)}">{esc(T["h1"])}</a><span>›</span><span aria-current="page">{esc(prod["title"][lang])}</span></nav>
 <article class="pz-product" id="pz-product">
-<div class="pz-stage"><div class="pz-photo"><img src="{img}" alt="{esc(prod["title"][lang])}" width="640" height="640"><span class="pz-insta">Instagram</span></div>
-<div class="pz-preview" id="pz-preview" hidden><small>{esc(S["preview"])}</small><div class="pz-preview-box" id="pz-preview-box"></div></div></div>
+<div class="pz-stage">{stage}</div>
 <div class="pz-info">
 <p class="pz-by"><span class="pz-avatar sm" aria-hidden="true">{esc(p["name"][:1])}</span>{esc(fill(S["by"], name=p["name"]))} · <a href="{esc(p["profile"])}" target="_blank" rel="noopener">@{esc(p["handle"])}</a></p>
 <h1>{esc(prod["h1"][lang])}</h1>
@@ -151,10 +183,10 @@ def product_page(cc, lang, p, prod, alternates):
 <p class="pz-long">{esc(prod["long"][lang])}</p>
 <form class="pz-design" id="pz-design" onsubmit="return false">
 <h2>{esc(S["design"])}</h2>
-<div class="pz-modes" role="tablist"><button type="button" role="tab" data-mode="text">{esc(S["m_text"])}</button><button type="button" role="tab" data-mode="image">{esc(S["m_image"])}</button></div>
+{first}<div class="pz-modes" role="tablist"><button type="button" role="tab" data-mode="text">{esc(S["m_text"])}</button><button type="button" role="tab" data-mode="image">{esc(S["m_image"])}</button></div>
 <label class="pz-field" data-for="text"><span>{esc(S["text_label"])}</span><textarea id="pz-text" rows="2" maxlength="300" placeholder="{esc(S["text_ph"])}"></textarea></label>
-<div class="pz-field" data-for="image"><span>{esc(S["image_label"])}</span><label class="pz-file"><input type="file" id="pz-file" accept="image/jpeg,image/png,image/webp"><b id="pz-file-name">{esc(S["image_pick"])}</b></label></div>
-<label class="pz-field"><span>{esc(S["note_label"])}</span><textarea id="pz-note" rows="2" maxlength="600"></textarea></label>
+{tcolor}<div class="pz-field" data-for="image"><span>{esc(S["image_label"])}</span><label class="pz-file"><input type="file" id="pz-file" accept="image/jpeg,image/png,image/webp"><b id="pz-file-name">{esc(S["image_pick"])}</b></label></div>
+{bgcut}{scale}<label class="pz-field"><span>{esc(S["note_label"])}</span><textarea id="pz-note" rows="2" maxlength="600"></textarea></label>
 </form>
 <p class="pz-msg" id="pz-msg" role="status" hidden></p>
 <div class="pz-buy">
@@ -164,7 +196,7 @@ def product_page(cc, lang, p, prod, alternates):
 <p class="pz-legal">{fill(esc(S["legal"]), **links)} {esc(S["ship_to"])}</p></div>
 <p class="pz-soon" id="pz-soon" hidden>{esc(S["soon"])}</p>
 </div>
-<p class="pz-post"><a href="https://www.instagram.com/p/{prod["code"]}/" target="_blank" rel="noopener">{esc(p["view"][lang])} →</a></p>
+{"" if base else f'''<p class="pz-post"><a href="https://www.instagram.com/p/{prod["code"]}/" target="_blank" rel="noopener">{esc(p["view"][lang])} →</a></p>'''}
 </div></article>
 <section class="pz-shop"><header class="pz-shophead"><div><h2>{esc(S["more"])}</h2></div><a class="pz-follow" href="{url(cc, lang)}">{esc(S["back"])} →</a></header><div class="pz-grid">{others}</div></section>
 <p class="pz-note">{esc(T["note"])} · {links["impressum"]}</p>
@@ -197,6 +229,7 @@ def banner(cc, lang):
     if not ps:
         return ""
     T, prods = PAGE[lang], [(p, prod) for p in ps for prod in p["products"]]
+    prods.sort(key=lambda x: bool(x[1].get("base")))                       # the photos first, our drawings after them
     pics = "".join(f'<span class="pz-snap"><img src="/partners/{p["key"]}/{prod["code"]}.jpg" alt="" loading="lazy" width="640" height="640"><i>{esc(tag)}</i></span>'
                    for (p, prod), tag in zip(prods[:3], T["snaps"]))
     return (f'<a class="pz-tile" href="{url(cc, lang)}" data-show="personalised"><span class="pz-fan" aria-hidden="true">{pics}</span>'
@@ -216,11 +249,11 @@ def page(cc, lang, alternates):
         cards = "".join(
             f'<a class="pz-card" href="{product_url(cc, lang, prod)}" data-partner="{esc(prod["code"])}">'
             f'<span class="pz-pic"><img src="/partners/{p["key"]}/{prod["code"]}.jpg" alt="{esc(prod["title"][lang])}" loading="{"eager" if i < 4 else "lazy"}" width="640" height="640">'
-            f'<span class="pz-insta">Instagram</span></span>'
+            f'{"" if prod.get("base") else """<span class="pz-insta">Instagram</span>"""}</span>'
             f'<span class="pz-body"><b>{esc(prod["title"][lang])}</b><span>{esc(prod["desc"][lang])}</span><small>{esc(T["shop"]["design"])} →</small></span></a>'
             for i, prod in enumerate(p["products"]))
         sections.append(f'<section class="pz-shop" id="{p["key"]}"><header class="pz-shophead"><span class="pz-avatar" aria-hidden="true">{esc(p["name"][:1])}</span>'
-                        f'<div><h2>{esc(p["name"])}</h2><p><b>@{esc(p["handle"])}</b> · {esc(p["sub"][lang])}</p></div>'
+                        f'<div><h2>{esc(p["heading"][lang] if p.get("own") else p["name"])}</h2><p><b>@{esc(p["handle"])}</b> · {esc(p["sub"][lang])}</p></div>'
                         f'<a class="pz-follow" href="{esc(p["profile"])}" target="_blank" rel="noopener">{esc(T["follow"])} →</a></header>'
                         f'<div class="pz-grid">{cards}</div></section>')
     steps = "".join(f'<li><span class="pz-num">{i + 1}</span><b>{esc(h)}</b><span>{esc(d)}</span></li>' for i, (h, d) in enumerate(T["steps"]))

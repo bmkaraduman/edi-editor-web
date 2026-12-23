@@ -48,3 +48,19 @@ def test_legal_pages_stay_drafts_until_the_seller_is_filled_in():
     assert [u for u, *_ in pages] == ["/de/impressum/", "/de/datenschutz/", "/de/widerruf/", "/de/agb/"] and legal.pages("FR", "fr") == []
     for u, title, desc, html, complete in pages:
         assert complete or "legal-draft" in html
+
+
+def test_blank_products_are_designed_on_our_mockup():
+    studio = next(p for p in partners.load() if p.get("own"))
+    assert partners.load()[0] is not None and {prod["code"] for prod in studio["products"]} == {"shirt", "mug", "thermos", "tote"}
+    for prod in studio["products"]:
+        base = prod["base"]
+        x, y, w, h = base["area"]
+        assert "{color}" in base["art"] and base["art"].startswith("<svg") and 0 <= x and x + w <= 600 and 0 <= y and y + h <= 600
+        assert base["colors"] and all(c["hex"].startswith("#") and c["name"]["de"] and c["name"]["nl"] for c in base["colors"])
+        pg = partners.product_page("DE", "de", studio, prod, {})["html"]
+        assert 'id="pz-canvas"' in pg and 'id="pz-bg"' in pg and 'id="pz-scale"' in pg and "instagram.com/p/" not in pg
+        assert ('id="pz-size"' in pg) == bool(base.get("sizes")) and ('id="pz-colors"' in pg) == (len(base["colors"]) > 1)
+    photo = next(p for p in partners.load() if not p.get("own"))
+    assert 'id="pz-canvas"' not in partners.product_page("DE", "de", photo, photo["products"][0], {})["html"]
+    assert "/partners/studio/" not in partners.banner("DE", "de")            # the banner shows the photos, not our drawings

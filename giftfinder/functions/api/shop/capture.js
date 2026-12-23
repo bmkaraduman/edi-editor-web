@@ -20,9 +20,10 @@ export async function onRequestPost({ request, env }) {
   const name = (ship.name && ship.name.full_name) || [payer.name && payer.name.given_name, payer.name && payer.name.surname].filter(Boolean).join(" ");
   await env.DB.prepare("UPDATE orders SET status = 'paid', paid = ?, paypal_capture = ?, payer_name = ?, payer_email = ?, ship_to = ? WHERE id = ?")
     .bind(Math.floor(Date.now() / 1000), cap.id || "", name || "", payer.email_address || "", JSON.stringify(ship.address || {}), o.id).run();
-  if (o.upload) {                                        // the picture now belongs to an order: keep it
-    const f = await env.UPLOADS.getWithMetadata(o.upload, "arrayBuffer");
-    if (f.value) await env.UPLOADS.put(o.upload, f.value, { metadata: Object.assign({}, f.metadata, { order: o.id }) });
+  for (const key of [o.upload, o.mockup]) {              // the pictures now belong to an order: keep them
+    if (!key) continue;
+    const f = await env.UPLOADS.getWithMetadata(key, "arrayBuffer");
+    if (f.value) await env.UPLOADS.put(key, f.value, { metadata: Object.assign({}, f.metadata, { order: o.id }) });
   }
   return json({ id: o.id, status: "paid" });
 }
