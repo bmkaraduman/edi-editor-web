@@ -441,19 +441,42 @@ body.blog-mode .examples { display: none }
 @media (max-width: 700px) { .show-deal { flex-wrap: wrap; gap: 12px; border-radius: 18px } .sd-icon { width: 46px; height: 46px } .sd-icon .gi { width: 34px; height: 34px } .sd-text { flex: 1 1 60% } .sd-pics { display: none } .sd-cta { margin-left: auto; padding: 8px 14px; font-size: .9rem } }
 @media (prefers-reduced-motion: reduce) { .deal-toggle::after { animation: none; display: none } .deal-toggle, .show-deal, .deal-card .switch, .deal-card .switch::after { transition: none } .show-deal:hover, .deal-toggle:hover { transform: none } }
 
-/* a partner shop's personalised gifts on the home page (scripts/partners.py) and its cards above a search */
-.partner { margin-top: 26px; padding: 22px 22px 20px; border-radius: 26px; background: linear-gradient(135deg, #fff4ec 0%, #ffeaf3 55%, #f1ecff 100%); border: 1px solid var(--line) }
-.pt-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px }
-.pt-kicker { display: inline-block; font-weight: 700; font-size: .8rem; letter-spacing: .02em; color: #fff; background: linear-gradient(90deg, #f58529, #dd2a7b 55%, #8134af); border-radius: 999px; padding: 3px 11px }
-.pt-head h2 { font: 700 1.6rem/1.2 var(--display); letter-spacing: -.01em; margin: 8px 0 4px; color: #1d1b2f }
-.pt-head p { margin: 0; color: #4b4860; max-width: 62ch }
-.pt-all { flex: none; color: #c2185b; font-weight: 700; text-decoration: none; white-space: nowrap }
-.pt-row { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(190px, 1fr); gap: 14px; margin-top: 16px; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 6px; scrollbar-width: thin }
-.pt-card { scroll-snap-align: start; display: flex; flex-direction: column; background: #fff; border-radius: 18px; overflow: hidden; text-decoration: none; color: #1d1b2f; box-shadow: 0 6px 18px rgba(60, 30, 80, .08); transition: transform .15s, box-shadow .15s }
-.pt-card:hover { transform: translateY(-3px); box-shadow: 0 12px 26px rgba(60, 30, 80, .16) }
-.pt-pic { display: block; aspect-ratio: 1 / 1; overflow: hidden } .pt-pic img { width: 100%; height: 100%; object-fit: cover; display: block }
-.pt-body { display: flex; flex-direction: column; gap: 6px; padding: 11px 13px 13px; flex: 1 }
-.pt-body b { font-size: .93rem; line-height: 1.3 } .pt-body small { margin-top: auto; color: #c2185b; font-weight: 700 }
+/* personalised gifts of partner shops (scripts/partners.py): the banner on the home page, their page, and their cards above a search */
 .badge.insta { right: 10px; left: auto; color: #fff; background: linear-gradient(90deg, #f58529, #dd2a7b 55%, #8134af) }
 .partner-card { border-color: #f3b6d2; box-shadow: 0 0 0 2px #fde3ef } .partner-card .price.ask { font-size: .85rem; font-weight: 600; color: var(--muted, #6b6880) }
-@media (max-width: 700px) { .partner { padding: 16px 14px; border-radius: 20px } .pt-head { flex-direction: column; align-items: flex-start; gap: 8px } .pt-head h2 { font-size: 1.3rem } .pt-row { grid-auto-columns: 62% } }
+.pz-banner { position: relative; overflow: hidden; display: flex; align-items: center; gap: 26px; margin-top: 16px; padding: 22px 30px 22px 14px; border-radius: 28px; text-decoration: none; color: #fff; background: radial-gradient(120% 140% at 0% 0%, #ffb347 0%, transparent 46%), linear-gradient(115deg, #f0603c 0%, #dd2a7b 48%, #7b3fc4 100%); box-shadow: var(--shadow); transition: transform .15s, box-shadow .15s }
+.pz-banner:hover { transform: translateY(-2px) }
+.pz-banner::after { content: ""; position: absolute; right: -70px; top: -90px; width: 300px; height: 300px; border-radius: 50%; background: rgba(255, 255, 255, .1); pointer-events: none }
+.pz-art { flex: none; width: 380px; max-width: 42%; height: auto; filter: drop-shadow(0 12px 22px rgba(40, 10, 60, .28)) }
+.pz-text { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; min-width: 0 }
+.pz-kicker { display: inline-block; font-weight: 700; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; background: rgba(255, 255, 255, .2); border: 1px solid rgba(255, 255, 255, .35); border-radius: 999px; padding: 4px 12px }
+.pz-title { font: 700 clamp(1.6rem, 3vw, 2.3rem)/1.1 var(--display); letter-spacing: -.02em }
+.pz-sub { font-size: 1.02rem; line-height: 1.45; max-width: 46ch; opacity: .95 }
+.pz-foot { display: flex; align-items: center; flex-wrap: wrap; gap: 14px; margin-top: 8px }
+.pz-cta { background: #fff; color: #c2185b; font-weight: 800; border-radius: 999px; padding: 11px 20px; white-space: nowrap; box-shadow: 0 6px 16px rgba(40, 10, 60, .22) }
+.pz-pics { display: flex } .pz-pics img { width: 46px; height: 46px; border-radius: 50%; object-fit: cover; border: 3px solid #fff; margin-left: -12px; box-shadow: 0 3px 8px rgba(40, 10, 60, .25) } .pz-pics img:first-child { margin-left: 0 }
+.pz-foot small { font-weight: 700; opacity: .92 }
+.pz-page { padding-block: 6px 60px }
+.pz-hero { position: relative; overflow: hidden; display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 34px 36px; border-radius: 30px; color: #fff; background: radial-gradient(120% 140% at 0% 0%, #ffb347 0%, transparent 46%), linear-gradient(115deg, #f0603c 0%, #dd2a7b 48%, #7b3fc4 100%); box-shadow: var(--shadow) }
+.pz-herotext { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; min-width: 0 }
+.pz-hero h1 { font: 700 clamp(2rem, 4.4vw, 3.1rem)/1.05 var(--display); letter-spacing: -.02em; margin: 0 }
+.pz-hero p { margin: 0; font-size: 1.08rem; line-height: 1.5; max-width: 52ch; opacity: .96 }
+.pz-how { margin-top: 30px } .pz-how h2, .pz-shophead h2 { font: 700 1.5rem/1.2 var(--display); letter-spacing: -.01em; margin: 0 }
+.pz-how ol { list-style: none; margin: 14px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px }
+.pz-how li { display: flex; flex-direction: column; gap: 6px; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 18px 18px 20px; color: var(--muted); line-height: 1.45 }
+.pz-how li b { color: var(--ink); font-size: 1.05rem }
+.pz-num { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-weight: 800; color: #fff; background: linear-gradient(135deg, #f58529, #dd2a7b 60%, #8134af) }
+.pz-shop { margin-top: 38px; scroll-margin-top: 80px }
+.pz-shophead { display: flex; align-items: center; gap: 14px }
+.pz-shophead p { margin: 4px 0 0; color: var(--muted); line-height: 1.4 } .pz-shophead p b { color: var(--ink) }
+.pz-avatar { flex: none; width: 58px; height: 58px; border-radius: 50%; display: grid; place-items: center; font: 800 1.5rem var(--display); color: #dd2a7b; background: linear-gradient(var(--surface), var(--surface)) padding-box, linear-gradient(135deg, #f58529, #dd2a7b 55%, #8134af) border-box; border: 3px solid transparent }
+.pz-follow { margin-left: auto; flex: none; color: #fff; font-weight: 700; text-decoration: none; white-space: nowrap; border-radius: 999px; padding: 10px 18px; background: linear-gradient(90deg, #f58529, #dd2a7b 55%, #8134af) }
+.pz-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 18px; margin-top: 18px }
+.pz-card { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; overflow: hidden; text-decoration: none; color: var(--ink); transition: transform .15s, box-shadow .15s }
+.pz-card:hover { transform: translateY(-4px); box-shadow: var(--shadow) }
+.pz-pic { position: relative; display: block; aspect-ratio: 1 / 1; overflow: hidden } .pz-pic img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s } .pz-card:hover .pz-pic img { transform: scale(1.04) }
+.pz-insta { position: absolute; top: 12px; right: 12px; font-size: .72rem; font-weight: 700; color: #fff; border-radius: 999px; padding: 4px 10px; background: linear-gradient(90deg, #f58529, #dd2a7b 55%, #8134af) }
+.pz-body { display: flex; flex-direction: column; gap: 7px; padding: 15px 17px 17px; flex: 1 }
+.pz-body b { font-size: 1.04rem; line-height: 1.3 } .pz-body span { color: var(--muted); font-size: .92rem; line-height: 1.45 } .pz-body small { margin-top: auto; padding-top: 6px; color: var(--berry); font-weight: 700; font-size: .92rem }
+.pz-note { margin: 34px 0 14px; color: var(--muted); font-size: .92rem }
+@media (max-width: 860px) { .pz-banner { flex-direction: column; align-items: stretch; gap: 6px; padding: 10px 18px 20px; border-radius: 22px } .pz-banner .pz-art { width: 250px; max-width: 78%; margin: 0 auto } .pz-hero { flex-direction: column-reverse; align-items: stretch; padding: 14px 20px 24px; border-radius: 24px } .pz-hero .pz-art { width: 250px; max-width: 78%; margin: 0 auto } .pz-how ol { grid-template-columns: 1fr } .pz-shophead { flex-wrap: wrap } .pz-follow { margin-left: 0 } .pz-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px } .pz-body { padding: 11px 12px 13px } .pz-body span { display: none } }

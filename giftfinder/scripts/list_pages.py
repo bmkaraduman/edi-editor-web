@@ -203,7 +203,7 @@ def showcase(cc, lang, pages, h1_of, intro_of, articles, pics, today, up, ui=Non
         parts.insert(0, f'<div class="show-tiles">{"".join(tiles)}</div>')
     if strip:
         parts.append(strip)
-    made = partners.module(cc, lang)             # personalised gifts of a partner shop (DE, NL, BE: content/partners)
+    made = partners.banner(cc, lang)             # personalised gifts of partner shops (DE, NL, BE: content/partners), to their page
     if made:
         parts.append(made)
     week, group_of = today.isocalendar()[1], {i: g for g, ids in blog_pages.GROUPS for i in ids}
@@ -502,6 +502,16 @@ def build(dest, render, engine, links, shown, countries, format_price):
         # the detecting home page loads both parts from this file (web/ui.js loadShow)
         open(os.path.join(dest, "home", f"{cc.lower()}.html"), "w", encoding="utf-8").write(f"{show}<!--blog-->{news}")
         write(f"/{cc.lower()}/", render(lang, head, hub, cfg, {"hero": (fill(H["h1"], country=cname), fill(H["sub"], country=cname)), "show": show}))
+
+    # 3b) personalised gifts of partner shops (scripts/partners.py): one page per country that has them
+    made = {k: v for k, v in partners.pages(countries).items() if k[0] in shown}
+    alts = {(lang, cc): SITE + u for (cc, lang), u in made.items()}
+    for (cc, lang), u in made.items():
+        pg = partners.page(cc, lang, alts)
+        head = blog_pages.head(lang, pg["title"], pg["description"], pg["url"], hreflang_tags(alts, None), ld=pg["ld"])
+        head += f'\n<meta property="og:image" content="{pg["image"]}"><meta name="twitter:image" content="{pg["image"]}">'
+        write(u, render(lang, head, pg["html"], {"lang": lang, "country": cc, "fixed": True, "root": f"/{cc.lower()}/"}))
+        urls.append((SITE + u, alts, None))
 
     # 4) the detecting home page (x-default) -------------------------------------------------
     en = texts.get("en")

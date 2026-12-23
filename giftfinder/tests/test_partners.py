@@ -20,8 +20,10 @@ def test_partner_products_are_complete_and_link_to_their_post():
 
 
 def test_partners_show_only_in_their_countries():
-    assert partners.module("GB", "en") == "" and partners.cards("FR", "fr") == []
+    assert partners.banner("GB", "en") == "" and partners.cards("FR", "fr") == [] and partners.page("FR", "fr", {}) is None
     for cc, lang in (("DE", "de"), ("NL", "nl"), ("BE", "nl")):
-        html, cards = partners.module(cc, lang), partners.cards(cc, lang)
+        cards, pg = partners.cards(cc, lang), partners.page(cc, lang, {})
         assert cards and all(c["link"].startswith("https://www.instagram.com/p/") for c in cards)
-        assert html.count('target="_blank"') == len(cards) + 1 and "https://www.instagram.com/giftpress.de/" in html
+        assert f'href="{partners.url(cc, lang)}"' in partners.banner(cc, lang)                 # the banner leads to the page
+        assert pg["html"].count('class="pz-card"') == len(cards) and "https://www.instagram.com/giftpress.de/" in pg["html"]
+        assert pg["url"] == "https://giftdetect.com" + partners.url(cc, lang) and pg["image"].endswith(".jpg")

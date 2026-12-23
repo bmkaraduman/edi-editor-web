@@ -245,16 +245,23 @@ sayfalarında en üstte çıkan ürünler, sonra diğer tüm ürünler, en hediy
 Mağaza ürünün adını değiştirirse metin yeniden yazılır. `merge` çok kısa/uzun, bağlantı
 içeren ya da mağazanın cümlesini kopyalayan metni reddeder.
 
-### Partner mağazalar
+### Partner mağazalar (kişiye özel hediyeler)
 
-Feed'i olmayan bir mağazanın ürünleri elle eklenir: `content/partners/<ad>.json` (Instagram
-profili, gösterileceği ülkeler, dillere göre başlık ve metinler, ürünler: Instagram gönderi
-kodu, başlık, açıklama, kategori ve etiketler, arama kelimeleri) ve fotoğraflar
-`content/partners/<ad>/img/<kod>.jpg`. `scripts/partners.py` bunlardan ülkenin ana sayfasına
-"kişiye özel hediyeler" satırını üretir ve ürünleri `data.json`'a koyar; uygulama bir aramaya
-uyanları (seçilen kategori, seçim yapılan her özellik, yazılan kelime) ilk sayfanın en üstüne
-koyar. Her bağlantı yeni sekmede Instagram gönderisini açar; ürünlerin fiyatı ve bizde
-sayfası yoktur. Şu an: Gift Press (@giftpress.de), yalnızca DE, NL ve BE.
+Feed'i olmayan, Instagram'dan satan mağazaların ürünleri elle eklenir: her mağaza için
+`content/partners/<ad>.json` (Instagram profili, gösterileceği ülkeler, dillere göre başlık
+ve metinler, ürünler: Instagram gönderi kodu, başlık, açıklama, kategori ve etiketler, arama
+kelimeleri) ve fotoğraflar `content/partners/<ad>/img/<kod>.jpg`. Yeni bir Instagram mağazası
+eklemek için bu iki şey yeter. `scripts/partners.py` bunlardan şunları üretir:
+
+* ülkenin ana sayfasında "kişiye özel hediyeler" banner'ı (kendi çizimimizle);
+* banner'ın götürdüğü sayfa: `/de/personalisierte-geschenke/`, `/nl/gepersonaliseerde-cadeaus/`,
+  `/be/gepersonaliseerde-cadeaus/` (mağaza başına bir bölüm; Instagram'dan paylaşılacak sayfa,
+  og:image ilk ürünün fotoğrafı; site haritasında);
+* `data.json`'daki ürünler: uygulama bir aramaya uyanları (seçilen kategori, seçim yapılan her
+  özellik, yazılan kelime) ilk sayfanın en üstüne koyar.
+
+Her ürün bağlantısı yeni sekmede Instagram gönderisini açar; ürünlerin fiyatı ve bizde sayfası
+yoktur. Şu an: Gift Press (@giftpress.de), yalnızca DE, NL ve BE.
 
 ### Arama motorları için sayfalar
 
