@@ -20,3 +20,7 @@ dist/
 app/data/product_queue.json
 .texts-run/
 app/data/offers.json
+
+# local test values for wrangler pages dev
+.dev.vars
+.wrangler/

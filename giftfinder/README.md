@@ -263,6 +263,29 @@ eklemek için bu iki şey yeter. `scripts/partners.py` bunlardan şunları üret
 Her ürün bağlantısı yeni sekmede Instagram gönderisini açar; ürünlerin fiyatı ve bizde sayfası
 yoktur. Şu an: Gift Press (@giftpress.de), yalnızca DE, NL ve BE.
 
+### Sipariş ve ödeme (kişiye özel hediyeler)
+
+Partner ürünlerinin kendi sayfası vardır (`/de/personalisierte-geschenke/<ürün>/`): fotoğraf,
+bizim yazdığımız başlık ve açıklama (`h1`, `long`), tasarım (müşteri **yazı** ya da **resim**
+seçer; `web/shop.js`) ve iki sipariş yolu: Instagram mesajı ya da PayPal.
+
+* `functions/api/shop/` (ortak kod `shop/lib.js`): `config` (fiyatlar, PayPal client id),
+  `upload` (müşterinin resmi, KV `UPLOADS`, en çok 6 MB, 60 gün; ödeme kalıcı yapar),
+  `order` (siparişi tasarımıyla D1'e yazar, PayPal siparişini **panelde belirlenen fiyatla**
+  sunucuda açar), `capture` (ödemeyi alır; PayPal COMPLETED ve tutar doğruysa `paid`).
+  Alıcı adı, e-posta ve teslimat adresi ödemeden sonra PayPal'dan gelir.
+* Veritabanı: D1 `giftdetect-shop` (`shop/schema.sql`: `orders`, `settings`). Bağlantılar
+  `wrangler.toml` içinde. Varsayılan fiyat 20 €, kargo 0 €; panelden değişir.
+* Gizli değerler depoda yoktur, sahibi şu komutlarla girer:
+  `npx wrangler pages secret put PAYPAL_SECRET --project-name giftdetect` ve
+  `npx wrangler pages secret put PANEL_PASSWORD --project-name giftdetect-panel`.
+  PayPal client id gizli değildir: `wrangler.toml` `[vars] PAYPAL_CLIENT_ID`. İkisi de yokken
+  sayfa yalnızca Instagram düğmesini ve "yakında" notunu gösterir.
+* Panel: `panel/` ayrı bir Pages projesidir (`giftdetect-panel`, panel.giftdetect.com): siparişler
+  (tasarım yazısı/resmi, adres, durum, not) ve fiyatlar. Yayın: `panel/` klasöründe
+  `npx wrangler pages deploy public --project-name giftdetect-panel --branch main`.
+* Yasal sayfalar: `content/legal/` (taslak; `seller.json` dolana kadar yer tutuculu ve noindex).
+
 ### Arama motorları için sayfalar
 
 Kendi metnimiz olmayan ürün sayfaları (`/p/<id>/`) mağazaların metinlerini tekrarlar; bu

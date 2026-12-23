@@ -1,0 +1,134 @@
+{
+ "draft": "Concept: deze pagina is nog niet volledig. Gegevens tussen vierkante haken worden aangevuld.",
+ "pages": {
+  "impressum": {
+   "title": "Colofon",
+   "body": [
+    [
+     "Aanbieder",
+     "{name}\n{owner}\n{street}\n{city}\n{country}"
+    ],
+    [
+     "Contact",
+     "E-mail: {email}\nTelefoon: {phone}"
+    ],
+    [
+     "Btw",
+     "{vat_line}"
+    ],
+    [
+     "Over partnerlinks",
+     "giftdetect.com is een cadeauzoeker. Veel productlinks leiden naar partnerwinkels; voor aankopen daar ontvangen wij mogelijk een commissie. De gepersonaliseerde cadeaus op de pagina's \"Gepersonaliseerde cadeaus\" verkopen wij zelf."
+    ]
+   ]
+  },
+  "datenschutz": {
+   "title": "Privacyverklaring",
+   "body": [
+    [
+     "Verwerkingsverantwoordelijke",
+     "{name}, {street}, {city}, {country}. E-mail: {email}"
+    ],
+    [
+     "Bezoek aan de website",
+     "Bij het openen van de pagina's verwerkt onze hoster Cloudflare technisch noodzakelijke gegevens (IP-adres, tijdstip, opgevraagde pagina, browsergegevens) om de website te tonen en tegen aanvallen te beschermen. Rechtsgrond: art. 6 lid 1 onder f AVG."
+    ],
+    [
+     "Statistieken",
+     "Met jouw toestemming gebruiken we Google Analytics met ingekort IP-adres om te zien welke cadeau-ideeën aanslaan. Zonder toestemming worden geen analysecookies geplaatst. Je kunt je toestemming altijd intrekken via \"Cookie-instellingen\". Rechtsgrond: art. 6 lid 1 onder a AVG."
+    ],
+    [
+     "Bestelling van gepersonaliseerde cadeaus",
+     "Als je een gepersonaliseerd cadeau bestelt, verwerken we de gegevens van je ontwerp (je tekst of de afbeelding die je uploadt en je wensen) en de gegevens die PayPal ons na de betaling doorgeeft: naam, e-mailadres, afleveradres, bedrag en transactienummer. We gebruiken deze gegevens alleen om de bestelling te maken, te verzenden en af te rekenen. Rechtsgrond: art. 6 lid 1 onder b AVG. De bestelgegevens en geüploade afbeeldingen worden bij Cloudflare opgeslagen."
+    ],
+    [
+     "Betaling met PayPal",
+     "De betaling wordt afgehandeld door PayPal (Europe) S.à r.l. et Cie, S.C.A., 22-24 Boulevard Royal, L-2449 Luxemburg. Betaalgegevens vul je rechtstreeks bij PayPal in; wij ontvangen ze niet. De privacyverklaring van PayPal is van toepassing."
+    ],
+    [
+     "Geüploade afbeeldingen",
+     "Upload alleen afbeeldingen waarvoor je de nodige rechten hebt en alleen foto's van personen die daarmee instemmen. Afbeeldingen waarvoor geen bestelling wordt betaald, worden na 60 dagen automatisch verwijderd."
+    ],
+    [
+     "Bewaartermijn",
+     "Bestelgegevens bewaren we zolang de wettelijke bewaartermijnen dat vereisen en verwijderen we daarna."
+    ],
+    [
+     "Jouw rechten",
+     "Je hebt recht op inzage, rectificatie, verwijdering, beperking van de verwerking, gegevensoverdraagbaarheid en bezwaar, en het recht om een klacht in te dienen bij een toezichthoudende autoriteit. Schrijf ons daarvoor via {email}."
+    ]
+   ]
+  },
+  "widerruf": {
+   "title": "Herroepingsrecht",
+   "body": [
+    [
+     "Geen herroepingsrecht bij gepersonaliseerde producten",
+     "De gepersonaliseerde cadeaus op giftdetect.com worden volgens jouw specificaties gemaakt (met jouw tekst, naam of afbeelding). Voor producten die volgens specificaties van de consument worden vervaardigd, geldt het wettelijke herroepingsrecht niet."
+    ],
+    [
+     "Als er iets niet klopt",
+     "Je wettelijke rechten bij gebreken blijven onverminderd gelden. Is je cadeau beschadigd aangekomen of wijkt het af van jouw opgave, schrijf ons dan met het bestelnummer en een foto via {email}. Wij zorgen voor vervanging of terugbetaling."
+    ],
+    [
+     "Annuleren vóór de productie",
+     "Zolang we nog niet met de productie zijn begonnen, annuleren we je bestelling op verzoek kosteloos. Schrijf ons daarvoor zo snel mogelijk."
+    ]
+   ]
+  },
+  "agb": {
+   "title": "Algemene voorwaarden",
+   "body": [
+    [
+     "1. Toepassing en aanbieder",
+     "Deze voorwaarden gelden voor bestellingen van gepersonaliseerde cadeaus via giftdetect.com. Contractpartij is {name}, {street}, {city}, {country}. Producten die naar partnerwinkels linken, koop je daar; daarvoor gelden hun voorwaarden."
+    ],
+    [
+     "2. Totstandkoming",
+     "De weergave van de producten is geen bindend aanbod. Door de betaling via de PayPal-knop af te ronden plaats je een bindende bestelling. De overeenkomst komt tot stand wanneer de betaling is bevestigd en we je het bestelnummer tonen."
+    ],
+    [
+     "3. Jouw ontwerp",
+     "Je geeft tekst, afbeelding en wensen zelf op. Controleer spelling en gegevens vóór de bestelling; wij maken het product volgens jouw opgave. Je staat ervoor in dat je de rechten hebt op geüploade afbeeldingen en teksten en dat ze geen rechten van derden schenden. Ontwerpen met onrechtmatige inhoud maken we niet; in dat geval betalen we de aankoopprijs terug."
+    ],
+    [
+     "4. Prijzen en verzending",
+     "De prijzen in euro op de productpagina op het moment van bestellen zijn van toepassing. {vat_line} Verzendkosten worden op de productpagina en vóór de betaling vermeld. We leveren in Duitsland, Nederland en België."
+    ],
+    [
+     "5. Betaling",
+     "De betaling verloopt via PayPal en is verschuldigd bij de bestelling."
+    ],
+    [
+     "6. Productie en levertijd",
+     "Elk stuk wordt afzonderlijk gemaakt. De levertijd bedraagt doorgaans {delivery_days} werkdagen na ontvangst van de betaling. Bij vragen over je ontwerp nemen we per e-mail contact op."
+    ],
+    [
+     "7. Herroepingsrecht",
+     "Voor op maat gemaakte producten geldt geen herroepingsrecht; details staan op de pagina over het herroepingsrecht."
+    ],
+    [
+     "8. Gebreken",
+     "De wettelijke garantierechten zijn van toepassing. Kleine afwijkingen in kleur en positie van de druk ten opzichte van de weergave op het scherm zijn technisch bepaald en geen gebrek."
+    ],
+    [
+     "9. Slotbepalingen",
+     "Duits recht is van toepassing; dwingende consumentenbescherming van het land waar je je gewone verblijfplaats hebt, blijft gelden."
+    ]
+   ]
+  }
+ },
+ "vat_small": "Op grond van § 19 UStG (Duitse kleineondernemersregeling) wordt geen btw berekend of vermeld.",
+ "vat_id": "Alle prijzen zijn inclusief de wettelijke btw. Btw-identificatienummer: {vat}",
+ "vat_none": "[Vermelding over btw]",
+ "missing": {
+  "name": "[Naam van het bedrijf]",
+  "owner": "[Eigenaar]",
+  "street": "[Straat en huisnummer]",
+  "city": "[Postcode en plaats]",
+  "country": "[Land]",
+  "email": "[E-mailadres]",
+  "phone": "[Telefoonnummer]",
+  "delivery_days": "[aantal]"
+ }
+}

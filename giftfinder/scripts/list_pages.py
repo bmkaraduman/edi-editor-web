@@ -22,6 +22,7 @@ import statistics
 import art
 import blog_pages
 import icons
+import legal
 import partners
 
 SITE = "https://giftdetect.com"
@@ -204,8 +205,12 @@ def showcase(cc, lang, pages, h1_of, intro_of, articles, pics, today, up, ui=Non
     if strip:
         parts.append(strip)
     made = partners.banner(cc, lang)             # personalised gifts of partner shops (DE, NL, BE: content/partners), to their page
-    if made:
-        parts.append(made)
+    if made:                                     # beside the occasion as a square tile; alone it lies flat
+        hero = next((i for i, x in enumerate(parts) if x.startswith('<a class="show-hero"')), None)
+        if hero is None:
+            parts.append(made.replace('class="pz-tile"', 'class="pz-tile solo"', 1))
+        else:
+            parts[hero] = f'<div class="show-duo">{parts[hero]}{made}</div>'
     week, group_of = today.isocalendar()[1], {i: g for g, ids in blog_pages.GROUPS for i in ids}
     ranked = sorted((a for a in articles if a["id"] not in used),           # newest first, news before guides of the same day; the rest take turns by week
                     key=lambda a: (a.get("date", ""), a.get("kind") == "news", (blog_pages.hue(a["id"]) + week * 37) % 360), reverse=True)
@@ -512,6 +517,20 @@ def build(dest, render, engine, links, shown, countries, format_price):
         head += f'\n<meta property="og:image" content="{pg["image"]}"><meta name="twitter:image" content="{pg["image"]}">'
         write(u, render(lang, head, pg["html"], {"lang": lang, "country": cc, "fixed": True, "root": f"/{cc.lower()}/"}))
         urls.append((SITE + u, alts, None))
+
+    for cc, lang, shop, prod in partners.product_pages(countries):       # each product's own page, with the design and the checkout
+        if cc not in shown:
+            continue
+        alts = {(l, c): SITE + partners.product_url(c, l, prod) for c, l, _, x in partners.product_pages(countries) if x is prod and c in shown}
+        pg = partners.product_page(cc, lang, shop, prod, alts)
+        head = blog_pages.head(lang, pg["title"], pg["description"], pg["url"], hreflang_tags(alts, None), "product", pg["ld"])
+        head += f'\n<meta property="og:image" content="{pg["image"]}"><meta name="twitter:image" content="{pg["image"]}">'
+        write(partners.product_url(cc, lang, prod), render(lang, head, pg["html"], {"lang": lang, "country": cc, "fixed": True, "root": f"/{cc.lower()}/"}))
+        urls.append((pg["url"], alts, None))
+    for cc, lang in made:                        # the legal pages of the countries we sell in ourselves (scripts/legal.py)
+        for u, title, desc, page, complete in legal.pages(cc, lang):
+            head = blog_pages.head(lang, title, desc, SITE + u, "", robots=None if complete else "noindex")
+            write(u, render(lang, head, page, {"lang": lang, "country": cc, "fixed": True, "root": f"/{cc.lower()}/"}))
 
     # 4) the detecting home page (x-default) -------------------------------------------------
     en = texts.get("en")

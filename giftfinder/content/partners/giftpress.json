@@ -2,53 +2,321 @@
  "name": "Gift Press",
  "handle": "giftpress.de",
  "profile": "https://www.instagram.com/giftpress.de/",
- "countries": ["DE", "NL", "BE"],
- "heading": {"de": "Personalisierte Geschenke", "nl": "Gepersonaliseerde cadeaus"},
- "sub": {"de": "Handgemacht von Gift Press: mit Namen, Foto oder Wunschmotiv bedruckt. Bestellung per Nachricht auf Instagram.",
-         "nl": "Handgemaakt door Gift Press: bedrukt met naam, foto of eigen ontwerp. Bestellen via een bericht op Instagram."},
- "all": {"de": "Alle auf Instagram", "nl": "Alles op Instagram"},
- "view": {"de": "Auf Instagram ansehen", "nl": "Bekijk op Instagram"},
- "price": {"de": "Preis auf Anfrage", "nl": "Prijs op aanvraag"},
+ "countries": [
+  "DE",
+  "NL",
+  "BE"
+ ],
+ "heading": {
+  "de": "Personalisierte Geschenke",
+  "nl": "Gepersonaliseerde cadeaus"
+ },
+ "sub": {
+  "de": "Handgemacht von Gift Press: mit Namen, Foto oder Wunschmotiv bedruckt. Bestellung per Nachricht auf Instagram.",
+  "nl": "Handgemaakt door Gift Press: bedrukt met naam, foto of eigen ontwerp. Bestellen via een bericht op Instagram."
+ },
+ "all": {
+  "de": "Alle auf Instagram",
+  "nl": "Alles op Instagram"
+ },
+ "view": {
+  "de": "Auf Instagram ansehen",
+  "nl": "Bekijk op Instagram"
+ },
+ "price": {
+  "de": "Preis auf Anfrage",
+  "nl": "Prijs op aanvraag"
+ },
  "products": [
-  {"code": "DTDSplYjHns", "category": ["home"], "labels": ["anniversary", "valentines", "wedding", "birthday", "christmas", "young_adult", "adult", "homebody"],
-   "title": {"de": "Individuelle Sternkarte im Rahmen", "nl": "Persoonlijke sterrenkaart in lijst"},
-   "desc": {"de": "Der Sternenhimmel eines besonderen Moments als gerahmter Druck: ein persönliches Geschenk zum Jahrestag, zur Hochzeit oder zum Valentinstag.",
-            "nl": "De sterrenhemel van een bijzonder moment als ingelijste print: een persoonlijk cadeau voor een jubileum, bruiloft of Valentijnsdag."},
-   "kw": "sternkarte sternenhimmel star map sterrenkaart poster bild rahmen personalisiert gepersonaliseerd"},
-  {"code": "DS3R8guDE0j", "category": ["home"], "labels": ["christmas", "birthday", "mothers_day", "fathers_day", "adult", "senior", "homebody"],
-   "title": {"de": "Familienfoto als Kunstwerk im Baustein-Figuren-Stil", "nl": "Familiefoto als kunstwerk in bouwsteenfiguren-stijl"},
-   "desc": {"de": "Aus dem Lieblingsfoto wird ein gerahmtes Bild, auf dem die ganze Familie als Baustein-Figuren zu sehen ist. Für Familien und besondere Momente.",
-            "nl": "Van je favoriete foto wordt een ingelijste prent gemaakt waarop het hele gezin als bouwsteenfiguurtjes te zien is. Voor gezinnen en bijzondere momenten."},
-   "kw": "familienbild familie foto portrait portret bild rahmen personalisiert gepersonaliseerd fotogeschenk"},
-  {"code": "DTDQZDljLy7", "category": ["home", "pets"], "labels": ["birthday", "christmas", "young_adult", "adult", "senior", "pet_lover"],
-   "title": {"de": "Haustier-Illustration nach deinem Foto", "nl": "Huisdierillustratie naar je eigen foto"},
-   "desc": {"de": "Vom Foto zur Illustration: Hund, Katze oder beide zusammen als individuelles Kunstwerk für die Wand.",
-            "nl": "Van foto naar illustratie: hond, kat of allebei samen als persoonlijk kunstwerk voor aan de muur."},
-   "kw": "haustier hund katze tierportrait huisdier hond kat portret illustration bild personalisiert gepersonaliseerd"},
-  {"code": "Ddzgq4ZDP15", "category": ["clothing", "home"], "labels": ["mothers_day", "fathers_day", "birthday", "christmas", "adult", "senior", "child"],
-   "title": {"de": "Kinderzeichnung auf T-Shirt, Tasche oder Kissen", "nl": "Kindertekening op T-shirt, tas of kussen"},
-   "desc": {"de": "Die Zeichnung des Kindes wird auf T-Shirt, Tasche, Kissenbezug oder als Fotodruck verewigt. Ein Geschenk für Eltern und Großeltern.",
-            "nl": "De tekening van je kind wordt gedrukt op een T-shirt, tas, kussensloop of als fotoprint. Een cadeau voor ouders en grootouders."},
-   "kw": "kinderzeichnung kinderbild zeichnung tshirt t-shirt tasche kissen kindertekening tekening tas kussen personalisiert gepersonaliseerd oma opa"},
-  {"code": "Ddzi8-ns-1w", "category": ["clothing", "sports"], "labels": ["birthday", "christmas", "child", "teen", "young_adult", "adult", "fitness"],
-   "title": {"de": "Trikot mit Wunschname und Wunschnummer", "nl": "Voetbalshirt met eigen naam en nummer"},
-   "desc": {"de": "Das eigene Trikot einschicken oder direkt mitbestellen: Name und Nummer werden per Sublimationsdruck aufgebracht.",
-            "nl": "Stuur je eigen shirt op of bestel het erbij: naam en nummer worden met sublimatiedruk aangebracht."},
-   "kw": "trikot fussball fußball fussballtrikot name nummer voetbal voetbalshirt shirt sport personalisiert gepersonaliseerd"},
-  {"code": "DUSsmsXDIr7", "category": ["home"], "labels": ["christmas", "birthday", "fathers_day", "mothers_day", "adult", "homebody"],
-   "title": {"de": "Familienporträt im Wikinger-Stil nach eurem Foto", "nl": "Familieportret in Vikingstijl naar jullie foto"},
-   "desc": {"de": "Aus dem Familienfoto wird ein gerahmtes Porträt, das die ganze Familie als Wikinger zeigt.",
-            "nl": "Van de familiefoto wordt een ingelijst portret gemaakt waarop het hele gezin als Vikingen te zien is."},
-   "kw": "familienportrait familie portrait wikinger viking familieportret foto bild rahmen personalisiert gepersonaliseerd"},
-  {"code": "DdYhtFDMqWU", "category": ["clothing"], "labels": ["baby", "child", "birthday"],
-   "title": {"de": "Halloween-Shirts und Stoffbeutel für Kinder mit Namen", "nl": "Halloweenshirts en stoffen tasjes voor kinderen met naam"},
-   "desc": {"de": "Baby- und Kindershirts sowie Stoffbeutel für kleine Süßes-oder-Saures-Fans, mit Namen und Wunschdesign.",
-            "nl": "Baby- en kindershirts en stoffen tasjes voor kleine trick-or-treaters, met naam en ontwerp naar keuze."},
-   "kw": "halloween kinder baby shirt body stoffbeutel beutel name kinderen tas tasje personalisiert gepersonaliseerd"},
-  {"code": "DdYhZsSsCGc", "category": ["clothing"], "labels": ["child", "birthday"],
-   "title": {"de": "Personalisierter Halloween-Stoffbeutel für Kinder", "nl": "Gepersonaliseerd Halloween-tasje voor kinderen"},
-   "desc": {"de": "Ein Stoffbeutel für die Süßigkeitenjagd, mit dem Namen des Kindes und einem Wunschdesign.",
-            "nl": "Een stoffen tasje voor de snoeptocht, met de naam van het kind en een ontwerp naar keuze."},
-   "kw": "halloween stoffbeutel beutel tasche suessigkeiten kinder name tas tasje snoep kinderen personalisiert gepersonaliseerd"}
- ]
+  {
+   "code": "DTDSplYjHns",
+   "category": [
+    "home"
+   ],
+   "labels": [
+    "anniversary",
+    "valentines",
+    "wedding",
+    "birthday",
+    "christmas",
+    "young_adult",
+    "adult",
+    "homebody"
+   ],
+   "title": {
+    "de": "Individuelle Sternkarte im Rahmen",
+    "nl": "Persoonlijke sterrenkaart in lijst"
+   },
+   "desc": {
+    "de": "Der Sternenhimmel eines besonderen Moments als gerahmter Druck: ein persönliches Geschenk zum Jahrestag, zur Hochzeit oder zum Valentinstag.",
+    "nl": "De sterrenhemel van een bijzonder moment als ingelijste print: een persoonlijk cadeau voor een jubileum, bruiloft of Valentijnsdag."
+   },
+   "kw": "sternkarte sternenhimmel star map sterrenkaart poster bild rahmen personalisiert gepersonaliseerd",
+   "slug": {
+    "de": "sternkarte",
+    "nl": "sterrenkaart"
+   },
+   "h1": {
+    "de": "Individuelle Sternkarte: der Himmel eures Moments",
+    "nl": "Persoonlijke sterrenkaart: de hemel van jullie moment"
+   },
+   "long": {
+    "de": "Diese Sternkarte zeigt den Nachthimmel eines Moments, der euch wichtig ist: der Tag des Kennenlernens, die Hochzeit, die Geburt eines Kindes. Die Sternbilder stehen in einem dunklen Kreis mit den Himmelsrichtungen am Rand, gedruckt auf hellem Papier und gerahmt. Schreib uns, welches Datum und welcher Ort gemeint sind und welcher Text darunter stehen soll, zum Beispiel eure Namen oder ein kurzer Satz. So entsteht ein Bild, das es nur einmal gibt und das an der Wand jeden Tag an diesen Moment erinnert.",
+    "nl": "Deze sterrenkaart toont de nachtelijke hemel van een moment dat voor jullie telt: de dag van de eerste ontmoeting, de bruiloft, de geboorte van een kind. De sterrenbeelden staan in een donkere cirkel met de windrichtingen langs de rand, gedrukt op licht papier en ingelijst. Laat ons weten om welke datum en plaats het gaat en welke tekst eronder moet komen, bijvoorbeeld jullie namen of een korte zin. Zo ontstaat een prent die maar één keer bestaat en aan de muur elke dag aan dat moment herinnert."
+   },
+   "design": "text"
+  },
+  {
+   "code": "DS3R8guDE0j",
+   "category": [
+    "home"
+   ],
+   "labels": [
+    "christmas",
+    "birthday",
+    "mothers_day",
+    "fathers_day",
+    "adult",
+    "senior",
+    "homebody"
+   ],
+   "title": {
+    "de": "Familienfoto als Kunstwerk im Baustein-Figuren-Stil",
+    "nl": "Familiefoto als kunstwerk in bouwsteenfiguren-stijl"
+   },
+   "desc": {
+    "de": "Aus dem Lieblingsfoto wird ein gerahmtes Bild, auf dem die ganze Familie als Baustein-Figuren zu sehen ist. Für Familien und besondere Momente.",
+    "nl": "Van je favoriete foto wordt een ingelijste prent gemaakt waarop het hele gezin als bouwsteenfiguurtjes te zien is. Voor gezinnen en bijzondere momenten."
+   },
+   "kw": "familienbild familie foto portrait portret bild rahmen personalisiert gepersonaliseerd fotogeschenk",
+   "slug": {
+    "de": "familienfoto-baustein-figuren",
+    "nl": "familiefoto-bouwsteenfiguren"
+   },
+   "h1": {
+    "de": "Euer Familienfoto als Kunstwerk im Baustein-Figuren-Stil",
+    "nl": "Jullie familiefoto als kunstwerk in bouwsteenfiguren-stijl"
+   },
+   "long": {
+    "de": "Aus eurem Lieblingsfoto wird ein Bild, auf dem die ganze Familie als kleine Baustein-Figuren zu sehen ist: gleiche Frisuren, gleiche Kleidung, gleiche Szene, nur eben in Spielzeugoptik. Das Motiv wird nach eurem Foto gestaltet, gedruckt und gerahmt. Am besten eignet sich ein Bild, auf dem alle gut zu erkennen sind. Ladet das Foto hier hoch und schreibt dazu, wenn etwas geändert werden soll. Ein Geschenk für Eltern, Großeltern oder die eigene Wohnzimmerwand, das bei jedem Besuch für ein Lächeln sorgt.",
+    "nl": "Van jullie favoriete foto wordt een prent gemaakt waarop het hele gezin als kleine bouwsteenfiguurtjes te zien is: dezelfde kapsels, dezelfde kleding, dezelfde scène, maar dan in speelgoedstijl. Het ontwerp wordt naar jullie foto gemaakt, gedrukt en ingelijst. Een foto waarop iedereen goed herkenbaar is, werkt het best. Upload de foto hier en schrijf erbij als er iets aangepast moet worden. Een cadeau voor ouders, grootouders of de eigen woonkamermuur dat bij elk bezoek een glimlach oplevert."
+   },
+   "design": "image"
+  },
+  {
+   "code": "DTDQZDljLy7",
+   "category": [
+    "home",
+    "pets"
+   ],
+   "labels": [
+    "birthday",
+    "christmas",
+    "young_adult",
+    "adult",
+    "senior",
+    "pet_lover"
+   ],
+   "title": {
+    "de": "Haustier-Illustration nach deinem Foto",
+    "nl": "Huisdierillustratie naar je eigen foto"
+   },
+   "desc": {
+    "de": "Vom Foto zur Illustration: Hund, Katze oder beide zusammen als individuelles Kunstwerk für die Wand.",
+    "nl": "Van foto naar illustratie: hond, kat of allebei samen als persoonlijk kunstwerk voor aan de muur."
+   },
+   "kw": "haustier hund katze tierportrait huisdier hond kat portret illustration bild personalisiert gepersonaliseerd",
+   "slug": {
+    "de": "haustier-illustration",
+    "nl": "huisdierillustratie"
+   },
+   "h1": {
+    "de": "Haustier-Illustration nach deinem Foto",
+    "nl": "Huisdierillustratie naar je eigen foto"
+   },
+   "long": {
+    "de": "Hund, Katze oder beide zusammen: Aus einem Foto deines Haustiers entsteht eine klare, moderne Illustration für die Wand. Die typischen Merkmale bleiben erhalten, von der Fellzeichnung bis zum Blick, der Hintergrund wird ruhig und hell. Lade ein Foto hoch, auf dem das Tier von vorne und bei gutem Licht zu sehen ist; bei mehreren Tieren gern ein Bild pro Tier. Wer mag, schreibt den Namen dazu, dann steht er unter der Zeichnung. Ein persönliches Geschenk für alle, bei denen das Haustier zur Familie gehört.",
+    "nl": "Hond, kat of allebei samen: van een foto van je huisdier wordt een strakke, moderne illustratie voor aan de muur gemaakt. De typische kenmerken blijven behouden, van de vachttekening tot de blik, de achtergrond wordt rustig en licht. Upload een foto waarop het dier van voren en bij goed licht te zien is; bij meerdere dieren graag één foto per dier. Wie wil, zet de naam erbij, dan komt die onder de tekening te staan. Een persoonlijk cadeau voor iedereen bij wie het huisdier bij het gezin hoort."
+   },
+   "design": "image"
+  },
+  {
+   "code": "Ddzgq4ZDP15",
+   "category": [
+    "clothing",
+    "home"
+   ],
+   "labels": [
+    "mothers_day",
+    "fathers_day",
+    "birthday",
+    "christmas",
+    "adult",
+    "senior",
+    "child"
+   ],
+   "title": {
+    "de": "Kinderzeichnung auf T-Shirt, Tasche oder Kissen",
+    "nl": "Kindertekening op T-shirt, tas of kussen"
+   },
+   "desc": {
+    "de": "Die Zeichnung des Kindes wird auf T-Shirt, Tasche, Kissenbezug oder als Fotodruck verewigt. Ein Geschenk für Eltern und Großeltern.",
+    "nl": "De tekening van je kind wordt gedrukt op een T-shirt, tas, kussensloop of als fotoprint. Een cadeau voor ouders en grootouders."
+   },
+   "kw": "kinderzeichnung kinderbild zeichnung tshirt t-shirt tasche kissen kindertekening tekening tas kussen personalisiert gepersonaliseerd oma opa",
+   "slug": {
+    "de": "kinderzeichnung-bedrucken",
+    "nl": "kindertekening-bedrukken"
+   },
+   "h1": {
+    "de": "Kinderzeichnung auf T-Shirt, Tasche oder Kissen",
+    "nl": "Kindertekening op T-shirt, tas of kussen"
+   },
+   "long": {
+    "de": "Die schönsten Bilder malen Kinder selbst. Wir drucken die Zeichnung eures Kindes auf ein T-Shirt, eine Tasche, einen Kissenbezug oder als Fotodruck, so wie sie gemalt wurde: mit allen Strichen, Farben und kleinen Eigenheiten. Fotografiert das Bild bei Tageslicht möglichst gerade von oben und ladet es hier hoch. Schreibt im Feld für Wünsche dazu, worauf gedruckt werden soll und welche Größe ihr braucht. Für Mama, Papa, Oma und Opa ist das ein Geschenk, das kein Laden führt.",
+    "nl": "De mooiste tekeningen maken kinderen zelf. Wij drukken de tekening van je kind op een T-shirt, een tas, een kussensloop of als fotoprint, precies zoals die getekend is: met alle lijnen, kleuren en kleine eigenaardigheden. Fotografeer de tekening bij daglicht zo recht mogelijk van boven en upload die hier. Schrijf bij de wensen waarop gedrukt moet worden en welke maat je nodig hebt. Voor mama, papa, oma en opa is dit een cadeau dat geen winkel verkoopt."
+   },
+   "design": "image"
+  },
+  {
+   "code": "Ddzi8-ns-1w",
+   "category": [
+    "clothing",
+    "sports"
+   ],
+   "labels": [
+    "birthday",
+    "christmas",
+    "child",
+    "teen",
+    "young_adult",
+    "adult",
+    "fitness"
+   ],
+   "title": {
+    "de": "Trikot mit Wunschname und Wunschnummer",
+    "nl": "Voetbalshirt met eigen naam en nummer"
+   },
+   "desc": {
+    "de": "Das eigene Trikot einschicken oder direkt mitbestellen: Name und Nummer werden per Sublimationsdruck aufgebracht.",
+    "nl": "Stuur je eigen shirt op of bestel het erbij: naam en nummer worden met sublimatiedruk aangebracht."
+   },
+   "kw": "trikot fussball fußball fussballtrikot name nummer voetbal voetbalshirt shirt sport personalisiert gepersonaliseerd",
+   "slug": {
+    "de": "trikot-name-nummer",
+    "nl": "voetbalshirt-naam-nummer"
+   },
+   "h1": {
+    "de": "Trikot mit Wunschname und Wunschnummer",
+    "nl": "Voetbalshirt met eigen naam en nummer"
+   },
+   "long": {
+    "de": "Ein Trikot wird erst mit dem eigenen Namen auf dem Rücken zum Lieblingsstück. Wir bringen Wunschname und Wunschnummer per Sublimationsdruck auf. Ihr könnt euer eigenes Trikot einschicken oder das Trikot direkt bei uns mitbestellen. Tragt hier Name und Nummer genau so ein, wie sie gedruckt werden sollen, und schreibt bei den Wünschen die Größe und ob ihr das Trikot einschickt. Ein Geschenk für kleine und große Fußballfans, zum Geburtstag, zu Weihnachten oder zum Saisonstart.",
+    "nl": "Een voetbalshirt wordt pas een lievelingsshirt met je eigen naam op de rug. Wij brengen naam en nummer naar keuze aan met sublimatiedruk. Je kunt je eigen shirt opsturen of het shirt meteen bij ons meebestellen. Vul hier naam en nummer precies in zoals ze gedrukt moeten worden en schrijf bij de wensen de maat en of je het shirt opstuurt. Een cadeau voor kleine en grote voetbalfans, voor een verjaardag, de feestdagen of de start van het seizoen."
+   },
+   "design": "text"
+  },
+  {
+   "code": "DUSsmsXDIr7",
+   "category": [
+    "home"
+   ],
+   "labels": [
+    "christmas",
+    "birthday",
+    "fathers_day",
+    "mothers_day",
+    "adult",
+    "homebody"
+   ],
+   "title": {
+    "de": "Familienporträt im Wikinger-Stil nach eurem Foto",
+    "nl": "Familieportret in Vikingstijl naar jullie foto"
+   },
+   "desc": {
+    "de": "Aus dem Familienfoto wird ein gerahmtes Porträt, das die ganze Familie als Wikinger zeigt.",
+    "nl": "Van de familiefoto wordt een ingelijst portret gemaakt waarop het hele gezin als Vikingen te zien is."
+   },
+   "kw": "familienportrait familie portrait wikinger viking familieportret foto bild rahmen personalisiert gepersonaliseerd",
+   "slug": {
+    "de": "familienportraet-wikinger",
+    "nl": "familieportret-viking"
+   },
+   "h1": {
+    "de": "Familienporträt im Wikinger-Stil nach eurem Foto",
+    "nl": "Familieportret in Vikingstijl naar jullie foto"
+   },
+   "long": {
+    "de": "Einmal als Wikingerfamilie an der Wand hängen: Aus eurem Familienfoto entsteht ein Porträt, das euch in Fell, Leder und Rüstung zeigt, mit Langschiff und rauem Himmel im Hintergrund. Die Gesichter bleiben erkennbar, der Rest wird zur Szene aus einer anderen Zeit. Das Bild wird gedruckt und gerahmt. Ladet ein Foto hoch, auf dem alle Gesichter gut zu sehen sind, und schreibt dazu, wer auf dem Bild sein soll. Ein Geschenk mit Augenzwinkern für Familien, die Geschichten und Serien aus dem Norden mögen.",
+    "nl": "Eén keer als Vikingfamilie aan de muur hangen: van jullie familiefoto wordt een portret gemaakt dat jullie in bont, leer en harnas toont, met een langschip en een ruige lucht op de achtergrond. De gezichten blijven herkenbaar, de rest wordt een scène uit een andere tijd. De prent wordt gedrukt en ingelijst. Upload een foto waarop alle gezichten goed te zien zijn en schrijf erbij wie er op het portret moet staan. Een cadeau met een knipoog voor gezinnen die van verhalen en series uit het noorden houden."
+   },
+   "design": "image"
+  },
+  {
+   "code": "DdYhtFDMqWU",
+   "category": [
+    "clothing"
+   ],
+   "labels": [
+    "baby",
+    "child",
+    "birthday"
+   ],
+   "title": {
+    "de": "Halloween-Shirts und Stoffbeutel für Kinder mit Namen",
+    "nl": "Halloweenshirts en stoffen tasjes voor kinderen met naam"
+   },
+   "desc": {
+    "de": "Baby- und Kindershirts sowie Stoffbeutel für kleine Süßes-oder-Saures-Fans, mit Namen und Wunschdesign.",
+    "nl": "Baby- en kindershirts en stoffen tasjes voor kleine trick-or-treaters, met naam en ontwerp naar keuze."
+   },
+   "kw": "halloween kinder baby shirt body stoffbeutel beutel name kinderen tas tasje personalisiert gepersonaliseerd",
+   "slug": {
+    "de": "halloween-kindershirt-mit-namen",
+    "nl": "halloween-kindershirt-met-naam"
+   },
+   "h1": {
+    "de": "Halloween-Shirt oder Stoffbeutel für Kinder mit Namen",
+    "nl": "Halloweenshirt of stoffen tasje voor kinderen met naam"
+   },
+   "long": {
+    "de": "Für die erste große Süßes-oder-Saures-Runde: Baby- und Kindershirts sowie Stoffbeutel mit Halloween-Motiv und dem Namen des Kindes. Kürbis, Gespenst oder ein eigenes Wunschdesign, dazu der Name in passender Schrift. Tragt hier den Namen ein und schreibt bei den Wünschen, ob es ein Shirt oder ein Beutel werden soll, welche Größe ihr braucht und welches Motiv euch gefällt. So hat das Kostüm ein Teil, das auch nach Halloween noch gern getragen wird.",
+    "nl": "Voor de eerste grote trick-or-treat-ronde: baby- en kindershirts en stoffen tasjes met een Halloweenmotief en de naam van het kind. Pompoen, spookje of een eigen ontwerp, met de naam in een passend lettertype. Vul hier de naam in en schrijf bij de wensen of het een shirt of een tasje moet worden, welke maat je nodig hebt en welk motief je mooi vindt. Zo krijgt het kostuum een onderdeel dat ook na Halloween nog graag gedragen wordt."
+   },
+   "design": "text"
+  },
+  {
+   "code": "DdYhZsSsCGc",
+   "category": [
+    "clothing"
+   ],
+   "labels": [
+    "child",
+    "birthday"
+   ],
+   "title": {
+    "de": "Personalisierter Halloween-Stoffbeutel für Kinder",
+    "nl": "Gepersonaliseerd Halloween-tasje voor kinderen"
+   },
+   "desc": {
+    "de": "Ein Stoffbeutel für die Süßigkeitenjagd, mit dem Namen des Kindes und einem Wunschdesign.",
+    "nl": "Een stoffen tasje voor de snoeptocht, met de naam van het kind en een ontwerp naar keuze."
+   },
+   "kw": "halloween stoffbeutel beutel tasche suessigkeiten kinder name tas tasje snoep kinderen personalisiert gepersonaliseerd",
+   "slug": {
+    "de": "halloween-stoffbeutel-mit-namen",
+    "nl": "halloween-tasje-met-naam"
+   },
+   "h1": {
+    "de": "Personalisierter Halloween-Stoffbeutel für Kinder",
+    "nl": "Gepersonaliseerd Halloween-tasje voor kinderen"
+   },
+   "long": {
+    "de": "Ein eigener Beutel für die Süßigkeitenjagd: aus Stoff, mit Halloween-Motiv und dem Namen des Kindes bedruckt. Er ist groß genug für die Beute eines langen Abends und lässt sich danach als Turnbeutel oder Büchertasche weiterverwenden. Tragt hier den Namen ein, so wie er auf dem Beutel stehen soll, und schreibt bei den Wünschen, welches Motiv ihr möchtet. Praktisch auch für Geschwister und Freunde: Mit Namen darauf weiß jeder, wem welche Tasche gehört.",
+    "nl": "Een eigen tasje voor de snoeptocht: van stof, bedrukt met een Halloweenmotief en de naam van het kind. Het is groot genoeg voor de buit van een lange avond en kan daarna als gymtas of boekentas verder gebruikt worden. Vul hier de naam in zoals die op het tasje moet staan en schrijf bij de wensen welk motief je wilt. Ook handig voor broertjes, zusjes en vriendjes: met de naam erop weet iedereen van wie welke tas is."
+   },
+   "design": "text"
+  }
+ ],
+ "dm": "https://ig.me/m/giftpress.de"
 }

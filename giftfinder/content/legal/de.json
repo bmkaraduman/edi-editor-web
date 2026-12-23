@@ -1,0 +1,142 @@
+{
+ "draft": "Entwurf: Diese Seite ist noch nicht vollständig. Angaben in eckigen Klammern werden ergänzt.",
+ "pages": {
+  "impressum": {
+   "title": "Impressum",
+   "body": [
+    [
+     "Angaben gemäß § 5 DDG",
+     "{name}\n{owner}\n{street}\n{city}\n{country}"
+    ],
+    [
+     "Kontakt",
+     "E-Mail: {email}\nTelefon: {phone}"
+    ],
+    [
+     "Umsatzsteuer",
+     "{vat_line}"
+    ],
+    [
+     "Verantwortlich für den Inhalt",
+     "{owner}, Anschrift wie oben."
+    ],
+    [
+     "Verbraucherstreitbeilegung",
+     "Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen."
+    ],
+    [
+     "Hinweis zu Partnerlinks",
+     "giftdetect.com ist eine Geschenksuche. Viele Produktlinks führen zu Partnershops; für Käufe dort erhalten wir gegebenenfalls eine Provision. Personalisierte Geschenke auf den Seiten \"Personalisierte Geschenke\" verkaufen wir selbst."
+    ]
+   ]
+  },
+  "datenschutz": {
+   "title": "Datenschutzerklärung",
+   "body": [
+    [
+     "Verantwortlicher",
+     "{name}, {street}, {city}, {country}. E-Mail: {email}"
+    ],
+    [
+     "Aufruf der Website",
+     "Beim Aufruf der Seiten verarbeitet unser Hoster Cloudflare technisch notwendige Daten (IP-Adresse, Zeitpunkt, aufgerufene Seite, Browserangaben), um die Website auszuliefern und vor Angriffen zu schützen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO."
+    ],
+    [
+     "Statistik",
+     "Mit deiner Einwilligung nutzen wir Google Analytics mit gekürzter IP-Adresse, um zu verstehen, welche Geschenkideen ankommen. Ohne Einwilligung werden keine Analyse-Cookies gesetzt. Die Einwilligung kannst du jederzeit über \"Cookie-Einstellungen\" widerrufen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. a DSGVO."
+    ],
+    [
+     "Bestellung personalisierter Geschenke",
+     "Wenn du ein personalisiertes Geschenk bestellst, verarbeiten wir die Angaben zu deinem Design (deinen Text oder das von dir hochgeladene Bild und deine Wünsche) sowie die Daten, die uns PayPal nach der Zahlung übermittelt: Name, E-Mail-Adresse, Lieferadresse, Betrag und Transaktionsnummer. Wir nutzen diese Daten ausschließlich, um die Bestellung herzustellen, zu versenden und abzurechnen. Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO. Die Bestelldaten und hochgeladenen Bilder werden bei Cloudflare gespeichert."
+    ],
+    [
+     "Zahlung mit PayPal",
+     "Die Zahlung wird von PayPal (Europe) S.à r.l. et Cie, S.C.A., 22-24 Boulevard Royal, L-2449 Luxemburg abgewickelt. Zahlungsdaten gibst du direkt bei PayPal ein; wir erhalten sie nicht. Es gilt die Datenschutzerklärung von PayPal."
+    ],
+    [
+     "Hochgeladene Bilder",
+     "Lade nur Bilder hoch, an denen du die nötigen Rechte hast, und nur Fotos von Personen, die damit einverstanden sind. Bilder, zu denen keine Bestellung bezahlt wird, werden nach 60 Tagen automatisch gelöscht."
+    ],
+    [
+     "Speicherdauer",
+     "Bestelldaten bewahren wir so lange auf, wie es die gesetzlichen Aufbewahrungsfristen des Handels- und Steuerrechts verlangen (in der Regel bis zu zehn Jahre), und löschen sie danach."
+    ],
+    [
+     "Deine Rechte",
+     "Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch sowie das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Schreib uns dazu an {email}."
+    ]
+   ]
+  },
+  "widerruf": {
+   "title": "Widerrufsbelehrung",
+   "body": [
+    [
+     "Kein Widerrufsrecht bei personalisierten Waren",
+     "Die auf giftdetect.com angebotenen personalisierten Geschenke werden nach deinen Vorgaben angefertigt (mit deinem Text, Namen oder Bild). Für Waren, die nicht vorgefertigt sind und für deren Herstellung eine individuelle Auswahl oder Bestimmung durch den Verbraucher maßgeblich ist, besteht nach § 312g Abs. 2 Nr. 1 BGB kein Widerrufsrecht."
+    ],
+    [
+     "Wenn etwas nicht stimmt",
+     "Deine gesetzlichen Rechte bei Mängeln bleiben davon unberührt. Ist dein Geschenk beschädigt angekommen oder weicht es von deinen Vorgaben ab, schreib uns bitte mit der Bestellnummer und einem Foto an {email}. Wir kümmern uns um Ersatz oder Erstattung."
+    ],
+    [
+     "Storno vor der Herstellung",
+     "Solange wir mit der Herstellung noch nicht begonnen haben, stornieren wir deine Bestellung auf Wunsch kostenlos. Schreib uns dafür so früh wie möglich."
+    ]
+   ]
+  },
+  "agb": {
+   "title": "Allgemeine Geschäftsbedingungen",
+   "body": [
+    [
+     "1. Geltungsbereich und Anbieter",
+     "Diese Bedingungen gelten für Bestellungen personalisierter Geschenke über giftdetect.com. Vertragspartner ist {name}, {street}, {city}, {country}. Produkte, die auf Partnershops verlinken, kaufst du dort; dafür gelten deren Bedingungen."
+    ],
+    [
+     "2. Vertragsschluss",
+     "Die Darstellung der Produkte ist kein bindendes Angebot. Mit dem Abschluss der Zahlung über die PayPal-Schaltfläche gibst du eine verbindliche Bestellung ab. Der Vertrag kommt zustande, wenn die Zahlung bestätigt ist und wir dir die Bestellnummer anzeigen."
+    ],
+    [
+     "3. Dein Design",
+     "Du gibst Text, Bild und Wünsche selbst vor. Bitte prüfe Schreibweise und Angaben vor der Bestellung; wir fertigen nach deinen Vorgaben. Du sicherst zu, dass du die Rechte an hochgeladenen Bildern und Texten hast und dass sie keine Rechte Dritter verletzen. Motive mit rechtswidrigen Inhalten fertigen wir nicht an; in diesem Fall erstatten wir den Kaufpreis."
+    ],
+    [
+     "4. Preise und Versand",
+     "Es gelten die zum Zeitpunkt der Bestellung auf der Produktseite genannten Preise in Euro. {vat_line} Versandkosten werden auf der Produktseite und vor der Zahlung ausgewiesen. Wir liefern nach Deutschland, in die Niederlande und nach Belgien."
+    ],
+    [
+     "5. Zahlung",
+     "Die Zahlung erfolgt über PayPal und ist mit der Bestellung fällig."
+    ],
+    [
+     "6. Herstellung und Lieferzeit",
+     "Jedes Stück wird einzeln angefertigt. Die Lieferzeit beträgt in der Regel {delivery_days} Werktage ab Zahlungseingang. Bei Rückfragen zu deinem Design melden wir uns per E-Mail."
+    ],
+    [
+     "7. Widerrufsrecht",
+     "Für individuell angefertigte Waren besteht kein Widerrufsrecht; Einzelheiten stehen in der Widerrufsbelehrung."
+    ],
+    [
+     "8. Mängel",
+     "Es gelten die gesetzlichen Gewährleistungsrechte. Geringe Abweichungen in Farbe und Position des Drucks gegenüber der Bildschirmdarstellung sind technisch bedingt und kein Mangel."
+    ],
+    [
+     "9. Schlussbestimmungen",
+     "Es gilt das Recht der Bundesrepublik Deutschland; zwingende Verbraucherschutzvorschriften des Staates, in dem du deinen gewöhnlichen Aufenthalt hast, bleiben anwendbar."
+    ]
+   ]
+  }
+ },
+ "vat_small": "Gemäß § 19 UStG wird keine Umsatzsteuer berechnet und ausgewiesen.",
+ "vat_id": "Alle Preise enthalten die gesetzliche Umsatzsteuer. Umsatzsteuer-Identifikationsnummer: {vat}",
+ "vat_none": "[Angabe zur Umsatzsteuer]",
+ "missing": {
+  "name": "[Name des Unternehmens]",
+  "owner": "[Inhaber]",
+  "street": "[Straße und Hausnummer]",
+  "city": "[PLZ und Ort]",
+  "country": "[Land]",
+  "email": "[E-Mail-Adresse]",
+  "phone": "[Telefonnummer]",
+  "delivery_days": "[Anzahl]"
+ }
+}

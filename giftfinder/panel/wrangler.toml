@@ -1,0 +1,18 @@
+# Cloudflare Pages project "giftdetect-panel" (panel.giftdetect.com): the orders of the personalised gifts.
+# Deploy from this folder: npx wrangler pages deploy public --project-name giftdetect-panel --branch main
+# The password is a secret: npx wrangler pages secret put PANEL_PASSWORD --project-name giftdetect-panel
+name = "giftdetect-panel"
+pages_build_output_dir = "public"
+compatibility_date = "2026-11-01"
+
+[vars]
+SITE = "https://giftdetect.com"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "giftdetect-shop"
+database_id = "7aeeb891-481b-4e70-a8af-ea4e0fe9037a"
+
+[[kv_namespaces]]
+binding = "UPLOADS"
+id = "32c5efecc1344881a9ce00e4d06f8317"

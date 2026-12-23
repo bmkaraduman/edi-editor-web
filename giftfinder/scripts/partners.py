@@ -31,8 +31,13 @@ def load():
 
 
 def copy_images(dest):
-    """dist/partners/<name>/<code>.jpg"""
+    """dist/partners/<name>/<code>.jpg, and for the checkout: dist/partners/products.json (what functions/api/shop
+    may sell: {code: {"title": {lang: ...}, "partner": name}}) and dist/partners/shop.js (web/shop.js)."""
     shutil.rmtree(os.path.join(dest, "partners"), ignore_errors=True)
+    os.makedirs(os.path.join(dest, "partners"))
+    json.dump({prod["code"]: {"title": prod["title"], "partner": p["key"], "image": f'/partners/{p["key"]}/{prod["code"]}.jpg'} for p in load() for prod in p["products"]},
+              open(os.path.join(dest, "partners", "products.json"), "w", encoding="utf-8"), ensure_ascii=False)
+    shutil.copy(os.path.join(HERE, "..", "web", "shop.js"), os.path.join(dest, "partners", "shop.js"))
     for p in load():
         src = os.path.join(CONTENT, p["key"], "img")
         os.makedirs(os.path.join(dest, "partners", p["key"]))
@@ -48,8 +53,8 @@ def cards(cc, lang):
             continue
         for prod in p["products"]:
             out.append({"id": f"{p['key']}-{prod['code']}", "title": prod["title"][lang], "description": prod["desc"][lang],
-                        "image": f"/partners/{p['key']}/{prod['code']}.jpg", "link": f"https://www.instagram.com/p/{prod['code']}/",
-                        "merchant": p["name"], "view": p["view"][lang], "price_text": p["price"][lang],
+                        "image": f"/partners/{p['key']}/{prod['code']}.jpg", "link": product_url(cc, lang, prod),
+                        "merchant": p["name"], "view": PAGE[lang]["shop"]["design"], "price_text": "",
                         "cat": prod["category"], "labels": prod["labels"], "kw": " ".join([prod["title"][lang], prod.get("kw", "")])})
     return out
 
@@ -60,19 +65,35 @@ PAGE = {   # the texts of the page and of the home page's banner
     "de": {"kicker": "Handgemacht & mit Namen", "h1": "Personalisierte Geschenke", "title": "Personalisierte Geschenke: handgemacht mit Namen, Foto oder Wunschmotiv",
            "intro": "Geschenke, die es nur einmal gibt: kleine Werkstätten bedrucken sie mit Namen, Foto oder eigenem Motiv. Such dir etwas aus und bestelle direkt beim Shop auf Instagram.",
            "banner": "Mit Namen, Foto oder Wunschmotiv: Unikate aus kleinen Werkstätten, direkt auf Instagram bestellbar.",
-           "cta": "Jetzt entdecken", "count": "{n} Ideen", "follow": "Profil auf Instagram", "how": "So funktioniert es",
+           "cta": "Jetzt entdecken", "snaps": ["mit Namen", "mit Foto", "dein Motiv"], "count": "{n} Ideen", "follow": "Profil auf Instagram", "how": "So funktioniert es",
            "steps": [("Idee aussuchen", "Stöbere durch die Motive und tippe auf das, was dir gefällt."),
                      ("Nachricht schreiben", "Der Shop nimmt die Bestellung per Nachricht auf Instagram an: Name, Foto oder Motiv einfach mitschicken."),
                      ("Unikat erhalten", "Der Shop bedruckt dein Geschenk und schickt es zu dir.")],
-           "note": "Die Shops auf dieser Seite verkaufen selbst: Preis, Lieferzeit und Bezahlung klärst du direkt mit ihnen.", "home": "Zur Geschenksuche"},
+           "note": "Hergestellt und verschickt werden die Geschenke von den Shops selbst. Fragen zu Motiv, Größe und Lieferzeit beantwortet der Shop auf Instagram.", "home": "Zur Geschenksuche",
+           "shop": {"by": "von {name}", "design": "Dein Design", "m_text": "Text", "m_image": "Bild", "text_label": "Dein Text (Name, Datum, Nummer …)", "text_ph": "z. B. Emma · 7",
+                    "image_label": "Dein Bild (JPG, PNG oder WebP, höchstens 6 MB)", "image_pick": "Bild auswählen", "image_change": "Anderes Bild wählen", "note_label": "Wünsche (Größe, Farbe, Motiv …)",
+                    "preview": "Vorschau deines Designs", "insta": "Per Instagram anfragen", "pay": "Mit PayPal kaufen", "or": "oder",
+                    "price_ship": "zzgl. {p} Versand", "price_free": "Versand inklusive", "ship_to": "Lieferung nach Deutschland, in die Niederlande und nach Belgien.",
+                    "legal": "Mit dem Kauf akzeptierst du die {agb} und die {widerruf}. Informationen zur Datenverarbeitung: {datenschutz}.", "soon": "Der Kauf mit PayPal ist bald verfügbar. Bis dahin nimmt der Shop Bestellungen per Instagram an.",
+                    "need_text": "Bitte gib zuerst deinen Text ein.", "need_image": "Bitte wähle zuerst ein Bild aus.", "uploading": "Bild wird hochgeladen …", "bad_image": "Dieses Bild konnte nicht hochgeladen werden (JPG, PNG oder WebP, höchstens 6 MB).",
+                    "bad_country": "Wir liefern nur nach Deutschland, in die Niederlande und nach Belgien.", "failed": "Die Zahlung konnte nicht abgeschlossen werden. Es wurde nichts abgebucht; bitte versuche es noch einmal.",
+                    "thanks": "Danke für deine Bestellung!", "thanks_sub": "Bestellnummer {id}. Der Shop meldet sich, falls es Fragen zu deinem Design gibt.", "back": "Alle personalisierten Geschenke", "more": "Weitere Ideen"}},
     "nl": {"kicker": "Handgemaakt & met naam", "h1": "Gepersonaliseerde cadeaus", "title": "Gepersonaliseerde cadeaus: handgemaakt met naam, foto of eigen ontwerp",
            "intro": "Cadeaus die maar één keer bestaan: kleine ateliers bedrukken ze met een naam, foto of eigen ontwerp. Kies iets uit en bestel rechtstreeks bij de shop op Instagram.",
            "banner": "Met naam, foto of eigen ontwerp: unieke stukken van kleine ateliers, rechtstreeks via Instagram te bestellen.",
-           "cta": "Nu ontdekken", "count": "{n} ideeën", "follow": "Profiel op Instagram", "how": "Zo werkt het",
+           "cta": "Nu ontdekken", "snaps": ["met naam", "met foto", "jouw ontwerp"], "count": "{n} ideeën", "follow": "Profiel op Instagram", "how": "Zo werkt het",
            "steps": [("Idee kiezen", "Blader door de ontwerpen en tik op wat je aanspreekt."),
                      ("Bericht sturen", "De shop neemt bestellingen aan via een bericht op Instagram: stuur de naam, foto of het ontwerp gewoon mee."),
                      ("Uniek cadeau ontvangen", "De shop bedrukt je cadeau en stuurt het naar je toe.")],
-           "note": "De shops op deze pagina verkopen zelf: prijs, levertijd en betaling spreek je rechtstreeks met hen af.", "home": "Naar de cadeauzoeker"},
+           "note": "De cadeaus worden door de shops zelf gemaakt en verstuurd. Vragen over ontwerp, maat en levertijd beantwoordt de shop op Instagram.", "home": "Naar de cadeauzoeker",
+           "shop": {"by": "van {name}", "design": "Jouw ontwerp", "m_text": "Tekst", "m_image": "Afbeelding", "text_label": "Jouw tekst (naam, datum, nummer …)", "text_ph": "bijv. Emma · 7",
+                    "image_label": "Jouw afbeelding (JPG, PNG of WebP, maximaal 6 MB)", "image_pick": "Afbeelding kiezen", "image_change": "Andere afbeelding kiezen", "note_label": "Wensen (maat, kleur, motief …)",
+                    "preview": "Voorbeeld van je ontwerp", "insta": "Vraag aan via Instagram", "pay": "Koop met PayPal", "or": "of",
+                    "price_ship": "excl. {p} verzending", "price_free": "Inclusief verzending", "ship_to": "Levering in Duitsland, Nederland en België.",
+                    "legal": "Met je aankoop ga je akkoord met de {agb} en het {widerruf}. Informatie over gegevensverwerking: {datenschutz}.", "soon": "Kopen met PayPal is binnenkort mogelijk. Tot dan neemt de shop bestellingen aan via Instagram.",
+                    "need_text": "Vul eerst je tekst in.", "need_image": "Kies eerst een afbeelding.", "uploading": "Afbeelding wordt geüpload …", "bad_image": "Deze afbeelding kon niet worden geüpload (JPG, PNG of WebP, maximaal 6 MB).",
+                    "bad_country": "We leveren alleen in Duitsland, Nederland en België.", "failed": "De betaling kon niet worden afgerond. Er is niets afgeschreven; probeer het opnieuw.",
+                    "thanks": "Bedankt voor je bestelling!", "thanks_sub": "Bestelnummer {id}. De shop neemt contact op als er vragen over je ontwerp zijn.", "back": "Alle gepersonaliseerde cadeaus", "more": "Meer ideeën"}},
 }
 # our own drawing for the banner and the page: a mug, a tote bag, a shirt and a framed star map, each with a name on it
 ART = """<svg class="pz-art" viewBox="0 0 420 260" role="img" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -98,21 +119,89 @@ def url(cc, lang):
     return f"/{cc.lower()}/{SLUG[lang]}/"
 
 
+def product_url(cc, lang, prod):
+    return f"{url(cc, lang)}{prod['slug'][lang]}/"
+
+
+LEGAL = {"de": {"agb": ("AGB", "agb"), "widerruf": ("Widerrufsbelehrung", "widerruf"), "datenschutz": ("Datenschutzerklärung", "datenschutz"), "impressum": ("Impressum", "impressum")},
+         "nl": {"agb": ("algemene voorwaarden", "agb"), "widerruf": ("herroepingsrecht", "widerruf"), "datenschutz": ("privacyverklaring", "datenschutz"), "impressum": ("colofon", "impressum")}}
+legal_url = lambda cc, name: f"/{cc.lower()}/{name}/"
+
+
+def product_page(cc, lang, p, prod, alternates):
+    """The page of one product: photo, our title and description, the design (a text or a picture of the
+    customer's own) and the two ways to order: a message on Instagram or PayPal (web/shop.js, functions/api/shop)."""
+    T, S = PAGE[lang], PAGE[lang]["shop"]
+    img, here = f'/partners/{p["key"]}/{prod["code"]}.jpg', SITE + product_url(cc, lang, prod)
+    links = {k: f'<a href="{legal_url(cc, slug)}">{esc(name)}</a>' for k, (name, slug) in LEGAL[lang].items()}
+    others = "".join(
+        f'<a class="pz-card" href="{product_url(cc, lang, o)}"><span class="pz-pic"><img src="/partners/{p["key"]}/{o["code"]}.jpg" alt="{esc(o["title"][lang])}" loading="lazy" width="640" height="640"></span>'
+        f'<span class="pz-body"><b>{esc(o["title"][lang])}</b><small>{esc(S["design"])} →</small></span></a>' for o in p["products"] if o["code"] != prod["code"])
+    cfg = {"code": prod["code"], "cc": cc, "lang": lang, "mode": prod.get("design", "text"), "locale": "nl_NL" if lang == "nl" else "de_DE",
+           "t": {k: S[k] for k in ("price_ship", "price_free", "need_text", "need_image", "uploading", "bad_image", "bad_country", "failed", "thanks", "thanks_sub", "image_pick", "image_change", "soon")}}
+    html_ = f"""<div class="blog gutter" id="blog-wrap"><div class="list-in pz-page">
+<nav class="crumbs" aria-label="breadcrumb"><a href="/{cc.lower()}/">giftdetect.com</a><span>›</span><a href="{url(cc, lang)}">{esc(T["h1"])}</a><span>›</span><span aria-current="page">{esc(prod["title"][lang])}</span></nav>
+<article class="pz-product" id="pz-product">
+<div class="pz-stage"><div class="pz-photo"><img src="{img}" alt="{esc(prod["title"][lang])}" width="640" height="640"><span class="pz-insta">Instagram</span></div>
+<div class="pz-preview" id="pz-preview" hidden><small>{esc(S["preview"])}</small><div class="pz-preview-box" id="pz-preview-box"></div></div></div>
+<div class="pz-info">
+<p class="pz-by"><span class="pz-avatar sm" aria-hidden="true">{esc(p["name"][:1])}</span>{esc(fill(S["by"], name=p["name"]))} · <a href="{esc(p["profile"])}" target="_blank" rel="noopener">@{esc(p["handle"])}</a></p>
+<h1>{esc(prod["h1"][lang])}</h1>
+<p class="pz-price" id="pz-price" hidden><b id="pz-amount"></b> <small id="pz-ship"></small></p>
+<p class="pz-long">{esc(prod["long"][lang])}</p>
+<form class="pz-design" id="pz-design" onsubmit="return false">
+<h2>{esc(S["design"])}</h2>
+<div class="pz-modes" role="tablist"><button type="button" role="tab" data-mode="text">{esc(S["m_text"])}</button><button type="button" role="tab" data-mode="image">{esc(S["m_image"])}</button></div>
+<label class="pz-field" data-for="text"><span>{esc(S["text_label"])}</span><textarea id="pz-text" rows="2" maxlength="300" placeholder="{esc(S["text_ph"])}"></textarea></label>
+<div class="pz-field" data-for="image"><span>{esc(S["image_label"])}</span><label class="pz-file"><input type="file" id="pz-file" accept="image/jpeg,image/png,image/webp"><b id="pz-file-name">{esc(S["image_pick"])}</b></label></div>
+<label class="pz-field"><span>{esc(S["note_label"])}</span><textarea id="pz-note" rows="2" maxlength="600"></textarea></label>
+</form>
+<p class="pz-msg" id="pz-msg" role="status" hidden></p>
+<div class="pz-buy">
+<a class="pz-btn insta" href="{esc(p.get("dm") or p["profile"])}" target="_blank" rel="noopener" id="pz-dm">{esc(S["insta"])}</a>
+<div class="pz-or" id="pz-or" hidden><span>{esc(S["or"])}</span></div>
+<div class="pz-paypal" id="pz-paypal" hidden><b>{esc(S["pay"])}</b><div id="pz-paypal-buttons"></div>
+<p class="pz-legal">{fill(esc(S["legal"]), **links)} {esc(S["ship_to"])}</p></div>
+<p class="pz-soon" id="pz-soon" hidden>{esc(S["soon"])}</p>
+</div>
+<p class="pz-post"><a href="https://www.instagram.com/p/{prod["code"]}/" target="_blank" rel="noopener">{esc(p["view"][lang])} →</a></p>
+</div></article>
+<section class="pz-shop"><header class="pz-shophead"><div><h2>{esc(S["more"])}</h2></div><a class="pz-follow" href="{url(cc, lang)}">{esc(S["back"])} →</a></header><div class="pz-grid">{others}</div></section>
+<p class="pz-note">{esc(T["note"])} · {links["impressum"]}</p>
+</div></div>
+<script>window.PZ={json.dumps(cfg, ensure_ascii=False)};</script><script src="/partners/shop.js" defer></script>"""
+    title = prod["h1"][lang]
+    return {"title": f'{title if len(title) <= 60 else prod["title"][lang]} | giftdetect.com', "description": prod["long"][lang][:155].rsplit(" ", 1)[0] + "…", "url": here,
+            "image": SITE + img, "alternates": alternates, "html": html_,
+            "ld": [{"@context": "https://schema.org", "@type": "Product", "name": title, "description": prod["long"][lang], "image": SITE + img, "url": here,
+                    "brand": {"@type": "Brand", "name": p["name"]}},
+                   {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+                       {"@type": "ListItem", "position": 1, "name": "giftdetect.com", "item": f"{SITE}/{cc.lower()}/"},
+                       {"@type": "ListItem", "position": 2, "name": T["h1"], "item": SITE + url(cc, lang)},
+                       {"@type": "ListItem", "position": 3, "name": prod["title"][lang], "item": here}]}]}
+
+
+def product_pages(countries):
+    """[(cc, lang, partner, product)] of every product page."""
+    return [(cc, c["lang"], p, prod) for cc, c in countries.items() if c["lang"] in SLUG for p in shown(cc, c["lang"]) for prod in p["products"]]
+
+
 def shown(cc, lang):
     return [p for p in load() if cc in p["countries"] and lang in p["heading"] and lang in PAGE]
 
 
 def banner(cc, lang):
-    """The banner on a country's home page: our drawing, three of the photos and the way to the page."""
+    """The tile on a country's home page, beside the occasion: three of the photos as a fan of instant
+    pictures with a handwritten line each, and the way to the page."""
     ps = shown(cc, lang)
     if not ps:
         return ""
     T, prods = PAGE[lang], [(p, prod) for p in ps for prod in p["products"]]
-    pics = "".join(f'<img src="/partners/{p["key"]}/{prod["code"]}.jpg" alt="" loading="lazy" width="640" height="640">' for p, prod in prods[:3])
-    return (f'<a class="pz-banner" href="{url(cc, lang)}" data-show="personalised">{ART}'
+    pics = "".join(f'<span class="pz-snap"><img src="/partners/{p["key"]}/{prod["code"]}.jpg" alt="" loading="lazy" width="640" height="640"><i>{esc(tag)}</i></span>'
+                   for (p, prod), tag in zip(prods[:3], T["snaps"]))
+    return (f'<a class="pz-tile" href="{url(cc, lang)}" data-show="personalised"><span class="pz-fan" aria-hidden="true">{pics}</span>'
             f'<span class="pz-text"><span class="pz-kicker">{esc(T["kicker"])}</span><strong class="pz-title">{esc(T["h1"])}</strong>'
-            f'<span class="pz-sub">{esc(T["banner"])}</span><span class="pz-foot"><span class="pz-cta">{esc(T["cta"])} →</span>'
-            f'<span class="pz-pics" aria-hidden="true">{pics}</span><small>{esc(fill(T["count"], n=len(prods)))}</small></span></span></a>')
+            f'<span class="pz-foot"><span class="pz-cta">{esc(T["cta"])} →</span><small>{esc(fill(T["count"], n=len(prods)))}</small></span></span></a>')
 
 
 def page(cc, lang, alternates):
@@ -125,10 +214,10 @@ def page(cc, lang, alternates):
     sections = []
     for p in ps:
         cards = "".join(
-            f'<a class="pz-card" href="https://www.instagram.com/p/{prod["code"]}/" target="_blank" rel="noopener" data-partner="{esc(prod["code"])}">'
+            f'<a class="pz-card" href="{product_url(cc, lang, prod)}" data-partner="{esc(prod["code"])}">'
             f'<span class="pz-pic"><img src="/partners/{p["key"]}/{prod["code"]}.jpg" alt="{esc(prod["title"][lang])}" loading="{"eager" if i < 4 else "lazy"}" width="640" height="640">'
             f'<span class="pz-insta">Instagram</span></span>'
-            f'<span class="pz-body"><b>{esc(prod["title"][lang])}</b><span>{esc(prod["desc"][lang])}</span><small>{esc(p["view"][lang])} →</small></span></a>'
+            f'<span class="pz-body"><b>{esc(prod["title"][lang])}</b><span>{esc(prod["desc"][lang])}</span><small>{esc(T["shop"]["design"])} →</small></span></a>'
             for i, prod in enumerate(p["products"]))
         sections.append(f'<section class="pz-shop" id="{p["key"]}"><header class="pz-shophead"><span class="pz-avatar" aria-hidden="true">{esc(p["name"][:1])}</span>'
                         f'<div><h2>{esc(p["name"])}</h2><p><b>@{esc(p["handle"])}</b> · {esc(p["sub"][lang])}</p></div>'

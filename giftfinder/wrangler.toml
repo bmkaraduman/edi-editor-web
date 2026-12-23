@@ -1,0 +1,18 @@
+# Cloudflare Pages project "giftdetect" (giftdetect.com): the static site in dist/ and functions/.
+# Secrets are not here: PAYPAL_SECRET is set with `npx wrangler pages secret put PAYPAL_SECRET --project-name giftdetect`.
+name = "giftdetect"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-11-01"
+
+[vars]
+PAYPAL_CLIENT_ID = "BAA3DjUbG1oDutpNuXl4vinctXP8v6LyXTkytEsBQhA8ndKumdwLU_6Q1oeMGpnVjLLfein40XzXtfjew4"                       # the PayPal REST app's client id (public: the browser loads PayPal's script with it)
+PAYPAL_API = "https://api-m.paypal.com"
+
+[[d1_databases]]                            # orders and prices of the personalised gifts (shop/schema.sql)
+binding = "DB"
+database_name = "giftdetect-shop"
+database_id = "7aeeb891-481b-4e70-a8af-ea4e0fe9037a"
+
+[[kv_namespaces]]                           # the pictures customers upload for their design
+binding = "UPLOADS"
+id = "32c5efecc1344881a9ce00e4d06f8317"
