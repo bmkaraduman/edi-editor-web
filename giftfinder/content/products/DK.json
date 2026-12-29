@@ -11,6 +11,12 @@
 "t": "Nivea Men Set To Go Wash Kit Gavesæt – 5 stk",
 "n": "Nivea Men Set To Go plejesæt til rejsen, 5 dele"
 },
+"0079bacbf2194459": {
+"d": "Tre hvide LED-bloklys med lodrette riller, der fanger lyset og giver overfladen mere liv end et glat lys. De er lavet af ægte voks med blank top i resin, har alle en diameter på 7,5 cm og måler 10, 12,5 og 15 cm i højden. Hvert lys bruger to AA-batterier, som ikke følger med, og har indbygget timer. En fjernbetjening kan købes separat, hvis man vil styre alle tre på én gang.",
+"w": "En rolig gave til mor eller en hjemmekær person, der holder af levende stemning uden åben flamme. Lysene passer også godt som opmuntring til en, der skal ligge hjemme og komme sig.",
+"t": "LED Stripe Pakke 3 stk, Ø 7,5 x 10/12,5/15 cm Hvid",
+"n": "Delight Candles 3 hvide LED-bloklys med riller"
+},
 "009341edb2d9a46f": {
 "d": "Denne legetøjsbil fra Hot Wheels viser Mario bag rattet i sin røde kart, inspireret af The Super Mario Bros. Movie. Modellen er en detaljeret die-cast bil i metal i skala 1:64 med rullende hjul. Den kan bruges på kompatible Hot Wheels-baner og er velegnet til både racerløb og fantasifuld leg. Bilen er beregnet til børn fra 3 år og er samtidig et sjovt samlerobjekt for fans af Mario og Hot Wheels.",
 "w": "En lille bil er en billig og sikker gave til et barn, der elsker Mario, eller til en samler af Hot Wheels. Den passer i en gavepose, som en lille overraskelse til fødselsdagen eller som tilføjelse til et større legetøjssæt.",
@@ -198,12 +204,6 @@
 "t": "Playmobil Action Go-Kart Racer Kuffert - 9322",
 "n": "Playmobil Action Go-Kart Racer i kuffert, 9322"
 },
-"046057ac1193054b": {
-"d": "Nivea Cool Kick For Men er en deodorant til mænd i roll-on-udgave med 50 ml i flasken. En roll-on påføres direkte på huden under armene med kuglen i toppen, så man doserer uden spray og uden at det støver i badeværelset. Den lille flaske fylder ikke meget og kan ligge i toilettasken, sportstasken eller skuffen på arbejdet. Det er et helt almindeligt plejeprodukt til den daglige rutine fra et mærke, de fleste kender i forvejen, og navnet Cool Kick lægger op til en frisk og kølig fornemmelse.",
-"w": "Som gave i sig selv er en deodorant beskeden, men den fungerer fint som en lille ekstra ting i en plejekurv, en julesok eller en pakkekalender til ham. Vælg den til en mand, der i forvejen bruger Nivea eller foretrækker roll-on frem for spray, så bliver den også brugt.",
-"t": "Nivea Cool Kick For Men Roll-On 50 ml",
-"n": "Nivea Cool Kick For Men roll-on, 50 ml"
-},
 "048c1aaee9e06672": {
 "d": "Boss Bottled Sport fra Hugo Boss er en eau de toilette i en lille flakon på 30 ml. Den hører til Boss Bottled-serien og er her i en sportslig variant, som passer til en aktiv hverdag. Den lille størrelse er let at have med i træningstasken eller på rejse og er et godt sted at starte for den, der vil prøve duften. Flasken er kompakt og pæn nok til at stå fremme på badeværelset eller kommoden.",
 "w": "En duft fra et kendt mærke som Hugo Boss er en sikker gave til en, der går op i sit udseende og holder sig i gang med træning. Den lille flaske passer til fødselsdagen, valentinsdag eller som en ekstra pakke under juletræet.",
@@ -343,12 +343,14 @@
 "0b96648230e5d710": {
 "d": "Reebok Cool Your Body er et gavesæt til kvinder med to dele: en eau de toilette og en shower gel. Duften er let og kølig og kombinerer friskhed og femininitet med en sporty og livlig stil. Sættet er beskrevet som velegnet til daglig brug og kan bruges, når man vil have en energisk start på dagen eller en frisk følelse efter træning.",
 "w": "Passer til en kvinde, der er aktiv og kan lide sporty og kølige dufte. Sættet kan gives til en fødselsdag, jul eller Valentinsdag, og to produkter i samme æske gør, at det er nemt at give en gave, der kan bruges med det samme.",
-"t": "Reebok Cool Your Body Gift Set for Women – 2 stk"
+"t": "Reebok Cool Your Body Gift Set for Women – 2 stk",
+"n": "Reebok Cool Your Body gavesæt til kvinder med 2 dele"
 },
 "0d7deafe17cf015d": {
 "d": "Lucky 1 er en eau de parfum fra La Sera i en 100 ml flaske. Duften beskrives som moderne og elegant med friske og varme noter, og den skal holde sig længe på huden. Flaskens design er stilfuldt, og parfumen kan bruges i hverdagen, men den er også tænkt til de lidt finere anledninger. Den hører til de arabisk inspirerede dufte.",
 "w": "Til en kvinde, der gerne vil have en duft, der skiller sig lidt ud, og som sætter pris på en velproportioneret flaske. Den fungerer som julegave, Valentinsgave eller fødselsdagsgave til kæresten, konen eller en veninde.",
-"t": "La Sera Lucky 1 Eau De Parfum – 100 ml"
+"t": "La Sera Lucky 1 Eau De Parfum – 100 ml",
+"n": "La Sera Lucky 1 Eau de Parfum i 100 ml flaske"
 },
 "0d814ea9619ed670": {
 "d": "En eau de parfum fra Armaf i serien Club De Nuit Intense, udgaven til kvinder, i en flaske på 105 ml. Det er en arabisk inspireret duft, og den store flaske rækker længe til daglig brug. Parfumen sprøjtes på huden og kan bruges både om dagen og til aftenen. Flasken er stor nok til at holde et godt stykke tid.",
@@ -383,7 +385,8 @@
 "1140bd891100eee6": {
 "d": "Dette rillelys i salviegrøn er en del af UNIQUE-serien, som beskrives som håndlavet, og lyset er 10 cm højt. Det er lavet af stearin og resin med en struktureret overflade, og toppen i resin giver en wetlook-effekt, der ligner smeltet stearin. En 3D-flamme gør det mere naturtro. Lyset kan styres med en fjernbetjening, som ikke følger med, og timeren kan sættes til 2, 4, 6 eller 8 timer. To AA-batterier, der heller ikke følger med, rækker op til omkring 400 timer.",
 "w": "Et enkelt, men pænt valg til en bedsteforælder, en mor eller en ven, der holder af hjemlig stemning. Fordi lyset er håndlavet og i en rolig grøn farve, fungerer det fint som lille ekstra til mors dag eller fødselsdagen. Husk batterierne.",
-"t": "Unique LED Rillelys D 8 x 10 cm Salvie grøn"
+"t": "Unique LED Rillelys D 8 x 10 cm Salvie grøn",
+"n": "Unique LED-rillelys i salviegrøn, 8 x 10 cm"
 },
 "11b7cdc15aca3241": {
 "d": "Tre krukker modellervoks fra Dough Tastic i selvlysende farver, som lyser i mørke omgivelser. Barnet kan forme figurer og dyr og se dem lyse op, når lyset slukkes. Modellervoksen er beregnet til børn fra cirka tre år og lægger op til kreativ og sanselig leg, både om dagen og om aftenen. Tre farver giver mulighed for at blande og lave flere ting.",
@@ -394,7 +397,8 @@
 "11bd8beef06db79a": {
 "d": "En lille Jurassic World-dinosaur i varianten Stretch Blue, beregnet til børn fra 5 år. Den hører til dinosaurfigurerne i legetøjsserien og kan være en del af en samling af figurer fra filmuniverset. Figuren er lille nok til at tage med i lommen eller ned i tasken og kan indgå i legen sammen med andre dinosaurer og figurer, både derhjemme og på farten, når der skal være noget at lege med.",
 "w": "En lille gave til et barn på 5 år eller derover, der er vild med dinosaurer og Jurassic World. Den passer som en gave til børnefødselsdagen, som en trøstepræmie eller som et lille tillæg til en større pakke, og den kan blive en del af en samling.",
-"t": "Jurassic World Mini Stretch Dinosaur"
+"t": "Jurassic World Mini Stretch Dinosaur",
+"n": "Jurassic World Stretch Blue lille dinosaurfigur"
 },
 "1209136d0a955812": {
 "d": "Sæt med tre cremefarvede LED bloklys fra Delight Candles i højderne 10, 12,5 og 15 cm, alle med en diameter på 7,5 cm. Lysene er lavet af ægte voks og har en blank top i resin, der minder om smeltet stearin. Hvert lys har indbygget timer og bruger to AA-batterier, som ikke følger med. En fjernbetjening kan købes separat, hvis man vil styre alle tre på én gang.",
@@ -482,6 +486,12 @@
 "t": "Tom Smith Julegavepapir Julekrans - 4m",
 "n": "Tom Smith julegavepapir med julekrans, 4 m"
 },
+"18ae9183612f53ab": {
+"d": "Deluxe Homeart står bag dette lille juletræ med LED-lys i en dyb, mørkegrøn farve. Med en højde på 11 cm fylder det næsten ingenting og kan stå steder, hvor der ikke er plads til et rigtigt træ, såsom på en reol, ved sengen eller på kontorbordet. Den grønne tone holder sig tæt på det klassiske juleudtryk og klæder både hvide, røde og gyldne dekorationer.",
+"w": "Fin til en kollega, studerende eller bedsteforælder, der gerne vil have lidt julestemning uden at pynte hele stuen. Som fødselsdagsgave passer den bedst til en, der har fødselsdag sidst på året.",
+"t": "LED Juletræ 11 cm mørkegrøn",
+"n": "Deluxe Homeart mørkegrønt LED-juletræ på 11 cm"
+},
 "18bfa1eb5b4d6182": {
 "d": "Amber D'Or fra French Avenue er en eau de parfum i 100 ml, beregnet til både mænd og kvinder. Eau de parfum har en mere intens duftprofil end en let body mist, så den kan bruges til hverdag såvel som til festlige lejligheder. Flasken har et stilfuldt udtryk og tager sig godt ud på hylden på badeværelset. Duften er karakterfuld og hører til de arabisk inspirerede parfumer.",
 "w": "En parfume, som både hun og han kan bruge, hvilket gør valget lettere, når du ikke kender duftpræferencerne helt. Den egner sig til fødselsdag, jul eller Valentinsdag, og flasken ser pæn nok ud til at blive pakket ind uden ekstra pynt.",
@@ -499,6 +509,12 @@
 "w": "En lille gave til en, der kan lide frugtige dufte i badet. Den kan indgå i en gavepose til kæresten, en bedsteforælder eller en ven, og passer fint som tilføjelse til en Valentinsgave.",
 "t": "Radox Sunshine Showers Peach & Pineapple Duftende Shower Gel - 450 ml",
 "n": "Radox Sunshine Showers shower gel, fersken og ananas, 450 ml"
+},
+"1a2c98ed730c766b": {
+"d": "I Grizzly Gears drejer spilleren runde træpaneler på brættet, så skovens figurer får en vej frem til de rigtige pladser. Kun den lille bjørn må ende foran sin mor, og det gør opgaverne drilske. Æsken indeholder spillebræt, 9 roterende skiver, 6 figurer og et hæfte med 80 udfordringer, der gradvist bliver sværere. Spillet er til én person og træner koncentration, logik og rumlig sans.",
+"w": "Et godt bud til børn og unge, der kan lide at tænke sig frem til løsningen. Det kan spilles helt alene og passer til fødselsdag eller juleaften, hvor der er tid til at fordybe sig.",
+"t": "SmartGames Grizzly Gears Puzzle Game",
+"n": "SmartGames Grizzly Gears logikspil med 80 opgaver"
 },
 "1a689603da9f6cee": {
 "d": "Elysium Spa Relax samler et duftlys, en badebombe og badesalt i en duft af jasmin og eukalyptus. De tre dele er tænkt til at blive brugt sammen, så et aftenbad får lys, duft og en tilsætning til badevandet på én gang. Sættet er bygget op som en lille spa-stund derhjemme, og man behøver ikke andet end et badekar og lidt tid. Duften går igen i alle tre dele, så det hænger sammen.",
@@ -550,7 +566,8 @@
 "1ff15a6692a0f2fb": {
 "d": "Bomb Cosmetics Purrfect Toy er en håndlavet sæbebar i et legende design. Den renser huden blidt og efterlader den blød, frisk og velduftende. Den dekorative udformning gør, at sæben også kan stå fremme som pynt på badeværelset. Den er lavet i hånden og derfor lidt forskellig fra stk. til stk., og motivet er tænkt som et legende design.",
 "w": "Til et barn eller en teenager, der kan lide fine sæber i sjove former. Den er noget andet end en almindelig sæbe, og passer til fødselsdag, jul eller en strømpegave.",
-"t": "Bomb Cosmetics Purrfect Toy Sæbebar"
+"t": "Bomb Cosmetics Purrfect Toy Sæbebar",
+"n": "Bomb Cosmetics Purrfect Toy håndlavet sæbebar"
 },
 "2038814762227cec": {
 "d": "Et julepyntet gavesæt fra Bomb Cosmetics med en badebombe i en dekorativ julecracker formet efter en pingvin. Når badebomben kommer i vandet, giver den en behagelig duft og gør badet til en lille afslapningsstund. Pakningen er festlig og er allerede pyntet, så den ikke behøver ekstra indpakning. Sættet indeholder én badebombe, så det er en lille gave i størrelse, men med meget julestemning i udtrykket. Det kan også bruges som en lille forkælelse til en selv i vinterens mørke måneder.",
@@ -638,7 +655,8 @@
 "2b956fda21f72922": {
 "d": "Denne lanterne fra Delight Candles er lavet af metal i grå farve og leveres med et LED-bloklys. Den måler 20 cm i diameter og 22 cm i højden, og den grå nuance er neutral, så den passer til mange stilarter og årstider. Lanternen egner sig til ved hoveddøren, på trappen eller på terrassen, og med LED-lys slipper man for åben ild.",
 "w": "En fin gave til en, der bruger tid på at hygge hjemme og har en have eller terrasse at pynte. Den kan fx give glæde som en lille opmuntring eller til mors dag. Gaven er mere hyggelig end spændende.",
-"t": "LED Lanterne Ø 20 x 22 cm Grå"
+"t": "LED Lanterne Ø 20 x 22 cm Grå",
+"n": "Delight Candles grå metallanterne med LED-bloklys, Ø 20 x 22 cm"
 },
 "2ca38856588ad900": {
 "d": "Et gavesæt fra Old Spice i serien Gentleman Captain med to plejeprodukter til mænd. Begge har den kendte Captain-duft med friske og træagtige noter. Sættet er pakket til at give væk og kan bruges i den daglige rutine, når dagen skal starte frisk. Duften kombinerer friske og træagtige noter, og sættet kan bruges som en fast del af morgenen. Der er tale om et sæt med to essentielle plejeprodukter, så man får mere end et enkelt produkt i pakken.",
@@ -674,12 +692,6 @@
 "w": "En lille ting til et skolebarn eller en teenager, for eksempel som del af en gavepose, en belønning eller i julekalenderen. Det er sjovt, men kun et mindre ekstra og ikke en hovedgave.",
 "t": "Fun Stationery Puzzle Eraser Cube 2.7cm",
 "n": "Fun Stationery Puzzle Eraser Cube viskelæder, 2,7 cm"
-},
-"31e5e7247c365572": {
-"d": "En kraftig, sort reparationstape, som er vandtæt og måler 10 cm i bredden og 100 cm i længden. Den er lavet til at dække og beskytte beskadigede steder, hvor der er brug for en tæt lapning, for eksempel mindre revner, huller og utætheder på overflader, der egner sig til tape. Bredden gør, at man kan dække et pænt stykke ad gangen. Den hører hjemme i værktøjskassen, i skuret eller i skuffen med alt det, der er rart at have, den dag noget begynder at dryppe, og er nyttig i mange små gør det selv-projekter.",
-"w": "Det her er en praktisk gave og ikke meget andet. Den passer til gør det selv-typen, der lige er flyttet i hus, eller til en, der bruger meget tid i haven eller på campingpladsen, hvor noget altid skal lappes. Læg den i en indflytterkurv sammen med andre nyttige småting.",
-"t": "Sort Kraftig Vandtæt Reparationstape - 10 cm x 100 cm",
-"n": "Sort kraftig vandtæt reparationstape, 10 cm x 100 cm"
 },
 "3274df15537600e7": {
 "d": "Dukkesættet viser Marinette Dupain-Cheng fra tegnefilmsserien Miraculous: Tales of Ladybug & Cat Noir. Hun er klædt i sit velkendte hverdagsoutfit, og sættet følger ofte med ekstra tøj, sko og tasker. Det lægger op til både rolleleg og leg med mode, hvor barnet selv kan klæde figuren om og finde på historier fra serien. Dukken er til børn, der kender Marinette og gerne vil lege videre med hendes univers derhjemme.",
@@ -755,7 +767,8 @@
 "3bd41f22b6b74e26": {
 "d": "Fire julekort i brunt, kraftigt papir på 16 x 9 cm, hver med en kuvert. Motiverne er rensdyr, juletræer, snefnug og teksten Merry Christmas. Kortene er lavet til at skrive en hilsen i og give eller sende med julegaver og julehilsner. Det er en enkel pakke, der er nem at have liggende i december, så man altid har et kort ved hånden til familie, venner og naboer, når der skal skrives en hilsen.",
 "w": "En lille julegave eller et tillæg til en pakke, som kan bruges til at skrive en personlig hilsen. Passer til en voksen, der selv sender julekort, eller som tilføjelse til en anden gave i december.",
-"t": "North Pole Julekort - 4 stk"
+"t": "North Pole Julekort - 4 stk",
+"n": "North Pole julekort i kraftigt papir med kuverter, 4 stk."
 },
 "3c15976dec6f8775": {
 "d": "Dette belønningsskema fra My Little Pony kommer med glitrende klistermærker og er tænkt som en sjov måde at motivere børn på. Børn kan få et klistermærke for gode vaner, små opgaver og læring og se, hvordan skemaet langsomt fyldes ud. Designet er farverigt og børnevenligt, og de glitrende klistermærker gør det til noget særligt at nå sit mål. Skemaet kan hænge på børneværelset eller køleskabet derhjemme og hjælpe med at gøre dagligdagen mere overskuelig og lidt magisk for barnet.",
@@ -915,7 +928,8 @@
 "5716cf1f9444aafc": {
 "d": "Keeleco Elephant fra Keel Toys er en plysbamse formet som en elefant, 16 cm høj. Den har en blød pels og en detaljeret snabel, og den kompakte størrelse gør den let at have med. Den kan bruges til leg og krammerier eller som pynt i børneværelset. Elefanten har fine detaljer i snabel og pels, og størrelsen på 16 cm gør den passende for små hænder at holde om i en seng eller en barnevogn.",
 "w": "Til en baby eller et lille barn, der har brug for en lille ven at putte med. Den er lille nok til at tage med i barnevognen, og passer godt som gave ved en ny babys ankomst.",
-"t": "Keel Toys Keeleco Elephant Soft Plush Toy – 16 cm"
+"t": "Keel Toys Keeleco Elephant Soft Plush Toy – 16 cm",
+"n": "Keel Toys Keeleco elefantbamse i plys, 16 cm"
 },
 "574d858cb5e52b89": {
 "d": "Et træktog i træ fra Janod i serien Zigolos med flere farver, 52 cm langt og 8,5 cm bredt og 18 cm højt. Det er beregnet til børn mellem et og tre år, som kan lide at trække legetøj efter sig, mens de lærer at gå og udforsker stuen. Toget er et klassisk stykke legetøj med enkle former og kan bruges til både bevægelse og rolig leg ved siden af.",
@@ -937,7 +951,8 @@
 "58447dd2cbf6308e": {
 "d": "Elizabeth Arden Eight Hour Miracle er et luksuriøst hudplejesæt med ikoniske produkter fra Eight Hour-serien. Sættet er designet til at fugte, beskytte og pleje huden intensivt og hjælper med at berolige tør og irriteret hud. De multifunktionelle produkter giver en sund, blød og velplejet hud og kan bruges til både daglig pleje og ekstra pleje, når huden trænger til det.",
 "w": "En gave til en, der går op i hudpleje og gerne vil forkæle sig selv. Sættet kan gives til en voksen eller senior, som elsker wellness, og det passer til jul, fødselsdag eller en indflytningsgave, hvor man vil give noget, der føles luksuriøst.",
-"t": "Elizabeth Arden Eight Hour Miracle Hudpleje Gavesæt"
+"t": "Elizabeth Arden Eight Hour Miracle Hudpleje Gavesæt",
+"n": "Elizabeth Arden Eight Hour Miracle hudplejesæt"
 },
 "58d5b768b0a47061": {
 "d": "Fire badebomber fra Manna Kadar i serien Sea Minerals med duft af aloe og agurk. De indeholder havmineraler, aloe vera og agurk og er beregnet til at berolige og pleje huden, så den føles blød og glat bagefter. Sættet giver en afslappende badeoplevelse, som minder om et spa. Havmineraler og aloe vera er ment til at berolige huden, og agurken giver en frisk duft. Sættet har fire badebomber, så man kan bruge dem over flere aftener eller dele dem op i flere små gaver.",
@@ -966,7 +981,8 @@
 "5b30067cc79974ea": {
 "d": "I dette bilvasksæt fra Teamsterz i serien Colour Change Piranha Power kan børn sende deres biler gennem ramper, vand og en frygtindgydende piranha-port. Bilerne skifter farve, når de kommer i varmt eller koldt vand, så der er noget at kigge på undervejs. Legen kombinerer vandleg med fantasifuld billeg, og sættet består af en bilvaskestation og en eller flere biler til at komme i gang med.",
 "w": "Til et barn, der elsker biler og gerne vil have lov til at pjatte med vand. Farveskiftet gør, at det er sjovt at gentage legen, og sættet passer til en fødselsdag eller en gave til en kreativ dreng eller pige, der kan finde på egne bilhistorier.",
-"t": "Teamsterz Colour Change Piranha Power Bilvask Lege­sæt"
+"t": "Teamsterz Colour Change Piranha Power Bilvask Lege­sæt",
+"n": "Teamsterz Colour Change Piranha Power bilvask med farveskift"
 },
 "5b3659e7ebc718f7": {
 "d": "Dette gavesæt fra Lynx indeholder en Africa body spray med en varm og karakteristisk duft, en Sunset Fresh body wash med duft af mango og mandarin samt et par Lynx Africa-strømper. Alt ligger samlet i en gaveæske. Sættet dækker både duft og pleje i dagligdagen, og strømperne gør det lidt sjovere end et almindeligt plejesæt.",
@@ -1012,7 +1028,8 @@
 "5e720472ea313467": {
 "d": "Fem miniaturebiler i Hot Wheels-format, hver inspireret af en kendt Ferrari: F40 Competizione, SF90 Stradale, Dino 206 GT, 12Cilindri og 365 GTB4 Competizione. Bilerne er holdt i røde nuancer, har realistiske detaljer og fritrullende hjul, og de er delvist lavet af metal. Derfor kan de både køre rundt på gulvet i en vild racerleg og stå pænt opstillet på en hylde som en lille samling. Sættet giver variation fra start, fordi hver bil har sin egen form og historie.",
 "w": "Til en bilglad dreng eller pige, der gerne leger med racerbiler, og til den voksne samler med en svaghed for Ferrari. Fem forskellige modeller gør det til en gave, der både kan bruges i legen og vises frem, for eksempel til fødselsdag eller under juletræet.",
-"t": "Hot Wheels Ferrari Bilpakke - 5 stk"
+"t": "Hot Wheels Ferrari Bilpakke - 5 stk",
+"n": "Hot Wheels miniaturebiler med Ferrari-modeller, 5 stk."
 },
 "5eaab160e657682e": {
 "d": "Coin Drop er et mekanisk spil fra Toy Hub, hvor man slipper mønter ned gennem en bane og ser dem zigzagge sig vej til bunden. Spillet er enkelt, og det giver øvelse i hånd-øje-koordination og koncentration. Farverne gør det underholdende at se på, og det er et spil, man kan tage frem i få minutter eller spille flere runder i træk. Det kan også bruges som lille belønning.",
@@ -1041,7 +1058,8 @@
 "6287fc90511b23ab": {
 "d": "Tre små beholdere med sæbebobler fra L.O.L. Surprise! er samlet i denne pakke. Hver beholder har et labyrintlåg, hvor barnet kan løse en lille opgave med hænderne, mens det leger med boblerne. Det gør legen lidt mere end blot at puste bobler. Sættet er kompakt og børnevenligt og kan tages med udenfor i haven eller på legepladsen. Pakken indeholder tre stk., så der er både bobler og labyrinter at tage fat på.",
 "w": "En lille og sjov gave til et barn, der samler på L.O.L. Surprise! eller bare elsker at puste sæbebobler. Den kan bruges som en gave til børnefødselsdagen, som en gave til en kammerat eller som en lille præmie, og den fylder næsten ingenting i en gavepose.",
-"t": "L.O.L. Surprise! Maze Bubbles – 3 stk."
+"t": "L.O.L. Surprise! Maze Bubbles – 3 stk.",
+"n": "L.O.L. Surprise! sæbebobler med labyrintlåg, 3 stk."
 },
 "62f1ea7e93cd21de": {
 "d": "Plejesættet kommer i en dekorativ Treat Cart-æske og rummer tre produkter: en body mist på 70 ml, en skummende body wash på 100 ml og et farveskiftende boblebad på 100 ml. Det farveskiftende boblebad gør badetiden til lidt af en leg. Sættet er lavet til en forkælende badeaften og kan også bare stå som et pænt lille sæt i badeværelset. Alle tre dele passer i hånden og er nemme at bruge.",
@@ -1100,7 +1118,8 @@
 "6839f668deaa84dc": {
 "d": "Seks LED-juletræslys, belagt med ægte stearin og med en pulserende 3D Real Flame-flamme og en wetlook-top, så de ligner nyantændte stearinlys. Lysene kan fastgøres på træet med de medfølgende holdere, så man kan placere dem præcis, hvor man vil. Den varme, levende flamme giver en autentisk julestemning uden risikoen fra rigtige lys, og stabiliteten gør, at de står sikkert i træet.",
 "w": "Til en, der elsker at pynte juletræet og vil have stemningen fra rigtige lys uden at have åben ild. Sættet er en julegave til en voksen, der gør meget ud af julen derhjemme, og det passer også som værtindegave, når man skal give noget til hjemmet.",
-"t": "Juletræslys belagt med stearin 6 stk"
+"t": "Juletræslys belagt med stearin 6 stk",
+"n": "Deluxe Homeart LED-juletræslys med ægte stearin, sæt med 6"
 },
 "6867dd038bdb3bb4": {
 "d": "To hvide LED-grankogler på 10 cm i ægte stearin. De er lavet til julebordet, vindueskarmen eller adventsdekorationen og giver et blødt, festligt lys. Hver kogle bruger ét CR2450-batteri, som ikke medfølger, og de holder mere end 200 timer. Lysene er til indendørs brug. Da kunstkoglerne er LED, er der ingen åben ild, og de kan stå tændt i adventstiden uden opsyn, fx i et vindue eller på et julebord med anden pynt.",
@@ -1242,7 +1261,8 @@
 "7e3b35194c7ddad6": {
 "d": "Crayola Gigantic Malebog er en stor malebog med hele 128 sider til børn fra 3 år. Der er rigeligt med motiver at farvelægge, så bogen kan bruges igen og igen og holde et barn beskæftiget i lang tid. Den passer til kreativ leg derhjemme, på rejsen eller på en regnvejrsdag, og den kan bruges sammen med farveblyanter eller tuscher efter barnets egne vaner.",
 "w": "En malebog med mange sider er en god gave til et barn, der elsker at tegne og farvelægge. Den passer til en fødselsdag, til rejsen eller som en lille julegave, og den giver timers beskæftigelse til en lille kunstner.",
-"t": "Crayola Gigantic Malebog"
+"t": "Crayola Gigantic Malebog",
+"n": "Crayola kæmpemalebog med 128 sider"
 },
 "7e613e0a6c3526ea": {
 "d": "Et LED-bloklys i mørkegrå, der måler 7,5 cm på tværs og 12,5 cm i højden. Lyset er lavet af ægte voks med en blank resintop, som ligner smeltet stearin. Det drives af to AA-batterier, som ikke følger med, og lyser i op til cirka 500 timer. Der er indbygget timer, og med en fjernbetjening, som sælges separat, kan man tænde, slukke og vælge automatisk slukning. Den mørkegrå farve virker rolig og står godt på lyse overflader.",
@@ -1311,7 +1331,8 @@
 "88bb792e77b4e205": {
 "d": "Et squishy-legetøj formet som en majskolbe, cirka 10 cm langt og 65 g tungt. Det bløde materiale giver en behagelig klemmeoplevelse, og legetøjet vender langsomt tilbage til sin oprindelige form efter hvert klem. Det bruges som fidget-legetøj, til afslapning eller bare for sjov, og det egner sig både til børn og voksne. Formen er skæv og genkendelig, og den lille størrelse gør, at den kan ligge i en lomme, i tasken eller på skrivebordet.",
 "w": "Til en, der har brug for noget at have i hænderne, fx et barn med uro i kroppen eller en voksen ved skrivebordet. Det er en lille, skæv gave til fødselsdag, i gaveposen eller som lille ekstra, og den er nem at give til både børn og voksne.",
-"t": "Squishy Corn Cob Stress-Relief Squeeze Toy 10 cm - 65 g"
+"t": "Squishy Corn Cob Stress-Relief Squeeze Toy 10 cm - 65 g",
+"n": "Dino Toys squishy majskolbe til at klemme på, 10 cm"
 },
 "8988ba80feb4d190": {
 "d": "Smooth er en trådløs lampe fra Ikon Copenhagen i blåbærblå, 24 cm høj, 15 cm bred og 1,8 cm dyb. Den kan stå som pynt i stuen, bruges som læselampe i soveværelset eller give lys på terrassen. Den har en timerfunktion med 2, 4, 6 og 8 timer og IP44-certificering, så den kan bruges udendørs. Den kan flyttes rundt i hjemmet.",
@@ -1375,7 +1396,8 @@
 "90c1cc3f5eecffdb": {
 "d": "Technic New Orlean Palette & Brush er et makeupsæt med en farverig øjenskyggepalette og tilhørende pensler. Det kan bruges til naturlige hverdagslooks og mere dramatiske aftenlooks. Det er let at bruge og kan bruges til flere forskellige stilarter. Det er et lille sæt, hvor paletten har flere farver at vælge mellem, og penslerne gør, at man kan arbejde med kanter og blending uden at købe mere.",
 "w": "Til en teenager eller voksen, der kan lide at prøve forskellige øjenlooks. Penslerne følger med, så hun kan gå i gang med det samme, og det passer til fødselsdag eller jul.",
-"t": "Technic New Orlean Palette & Brush Makeup Gavesæt"
+"t": "Technic New Orlean Palette & Brush Makeup Gavesæt",
+"n": "Technic New Orlean makeupsæt med øjenskyggepalette og pensler"
 },
 "9136a48ef7aa8eab": {
 "d": "Et klemmelegetøj formet som en osteskive på 4 x 8 cm. Det bløde slow rise-skum vender langsomt tilbage til sin form efter hvert klem, hvilket er rart at mærke. Det kan bruges til at slappe af og mindske uro, til sansning eller som en lille hyggelig gave. Størrelsen gør, at det let ligger i skoletasken eller på skrivebordet, og det kan tages frem, når hænderne trænger til noget at have fat i.",
@@ -1430,6 +1452,12 @@
 "t": "SUNkissed Hidden Paradise Gaveæske",
 "n": "SUNkissed Hidden Paradise makeup gaveæske, 7 dele"
 },
+"954356180a616c79": {
+"d": "Med dette sæt fra My Little Pony bliver seriens 40-års jubilæum markeret med tre klassiske ponyfigurer i glade farver. Figurerne er tænkt som samlerobjekter med et nostalgisk præg, men de kan også bruges til leg af børn, der holder af ponyuniverset. Alle tre kommer samlet som en jubilæumsudgave, så man får en lille samling på én gang, uanset om man begynder forfra eller bygger videre på en gammel.",
+"w": "Et oplagt valg til et barn, der elsker ponyer, eller til en voksen, som selv legede med dem og nu gerne vil have et stykke barndom stående. Jubilæumstemaet passer også godt til at markere en årsdag.",
+"t": "My Little Pony 40th Anniversary Collector Pack – 3 stk.",
+"n": "My Little Pony jubilæumssæt med 3 samlerfigurer, 40 år"
+},
 "9574949f7868f5c5": {
 "d": "To flydende LED-lys i farven cream med en diameter på 6,1 centimeter. De er vandtætte og lavet af holdbart plast, og de har en Real Flame-effekt, som ligner en ægte flamme. Man kan lade dem flyde i en skål med vand, i en vase eller i en dekorativ bowle. Lysene giver et blødt skær uden åben ild. De egner sig til en skål eller en vase, hvor lyset kan flyde frit på vandet, og de er nemme at stille på et festbord.",
 "w": "En smuk gave til en, der pynter bordet til fest, jul eller fødselsdag, og som kan lide at lave en roligt stemt dekoration. De er også gode til en, der holder af wellness og aftenbade. Fordi lyset er elektrisk, er de nemme at bruge i hjem med børn.",
@@ -1482,6 +1510,12 @@
 "d": "To LED-fyrfadslys i magenta med Real Flame-effekt, 4,5 cm høje og 4 cm i diameter. De er lavet af stearin med en 3D-flamme og et lag resin i toppen, som skaber et vådt udseende som smeltet stearin. Lysene kræver ingen åben ild. Den magenta farve gør dem til et pyntestykke, der passer til både moderne og mere farverige indretninger. Lysene har en unik finish og efterligner et rigtigt stearinlys uden at brænde.",
 "w": "Til en, der elsker at pynte med farver og skabe stemning i hjemmet. Et lille og lyst valg til fødselsdag eller jul, og det er også en sikker gave, når der er børn i huset.",
 "t": "LED Fyrfadslys 2 stk. Magenta"
+},
+"9cddd542c3b4f3d7": {
+"d": "Sættet samler tre plejeprodukter til mænd, alle med Old Spices Captain-duft, hvor friske og træagtige noter går hånd i hånd. Det kommer i en metaldåse, som både pynter ved overrækkelsen og kan genbruges bagefter til småting på badeværelset eller i værkstedet. En enkel måde at få flere dele af den daglige rutine til at dufte ens, uden selv at skulle sammensætte produkterne enkeltvis.",
+"w": "Godt til kæresten, manden eller faren, der gerne vil dufte friskt i hverdagen. Dåsen gør sættet klar til at give videre til fødselsdag, jul eller valentinsdag, og indholdet bliver faktisk brugt op.",
+"t": "Old Spice Captain Gavesæt i Metaldåse – 3 stk",
+"n": "Old Spice Captain plejesæt med 3 dele i metaldåse"
 },
 "9ef06265e8582460": {
 "d": "Khair Peach Delulu er en eau de parfum fra Paris Corner i en flaske med 100 ml. Koncentrationen giver en mere intens duft end en let body mist, og den kan bruges både på en almindelig hverdag og når der skal festes. Navnet peger i retning af fersken. Flasken har et dekorativt udtryk og kan godt stå fremme på badeværelseshylden eller kommoden.",
@@ -1550,7 +1584,8 @@
 "a2a0c9760693c50c": {
 "d": "Nerf N Series Flex er en dartblaster fra Hasbro, som er lavet til fleksibel og actionfyldt Nerf-leg. Den giver en god balance mellem kontrol og bevægelsesfrihed og er nem at håndtere, så den passer til både hurtige kampe og mere taktisk leg. Blasteren er kompatibel med Nerf N Series darts og er et solidt valg til Nerf-fans, der vil have en ny blaster.",
 "w": "Et solidt valg til et barn, der elsker Nerf og aktiv leg ude og inde. Blasteren passer til en fødselsdag eller jul, og barnet kan bruge den sammen med kammeraterne i haven, så der er plads til både legen og de bevægelige kampe.",
-"t": "Hasbro Nerf N Series Flex Dartblaster"
+"t": "Hasbro Nerf N Series Flex Dartblaster",
+"n": "Hasbro Nerf N Series Flex blaster til pile"
 },
 "a2d447ba0befb810": {
 "d": "Tre LED-bloklys af ægte voks med en rustik, guldfarvet overflade og en naturtro Real Flame-flamme. De tre lys har forskellige højder på 10, 12,5 og 15 centimeter og en diameter på 7,5 centimeter, og de leveres i en æske. Batterier og fjernbetjening følger ikke med. De giver et varmt og festligt udtryk på bordet og er til indendørs brug. Lysene er lavet af ægte voks, og den guldfarvede overflade giver dem et rustikt, men festligt præg.",
@@ -1609,7 +1644,8 @@
 "a57c70b445e9ad6f": {
 "d": "Et skrivesæt med fem dele og bondegårdstema fra Fun Stationery. Sættet indeholder typisk en notesbog, en blyant, et viskelæder, en lineal og en blyantspidser, alle pyntet med glade bondegårdsdyr som køer, får, grise og høns. Det er lavet til børn fra omkring 5 år og beskrives som kreativt, farverigt og lærerigt, så det kan bruges i skolen, til leg eller som belønning.",
 "w": "Et barn, der elsker dyr og begynder at skrive og tegne, vil blive glad for et sæt med bondegårdsdyr. Det kan bruges som en lille gave til skolestart, som præmie eller som gavepose-fylder til børnefødselsdagen.",
-"t": "Fun Stationery Farm Animals Stationery Set – 5 stk"
+"t": "Fun Stationery Farm Animals Stationery Set – 5 stk",
+"n": "Fun Stationery skrivesæt med bondegårdsdyr, 5 dele"
 },
 "a652c12c321cb7da": {
 "d": "Et rødt LED-bloklys med en højde på 15 cm og en diameter på 5 cm, lavet af stearin og resin. Toppen har en resin-belægning, som giver wetlook, og en 3D-flamme skal give indtryk af et rigtigt stearinlys. Lyset har timerfunktion og er beregnet til fjernbetjening. Det er fra Deluxe Homeart og giver stemning uden åben ild, så det kan stå i vinduet eller på bordet i juletiden.",
@@ -1648,12 +1684,20 @@
 "a9ba26015211b004": {
 "d": "Et squishy-legetøj i form af en klassisk smørblok, cirka 14 x 4 x 4 cm og 113 g. Det langsomt tilbagevendende materiale giver en tilfredsstillende klemmeoplevelse og er velegnet til afslapning, sansestimulering og underholdning. Det kan bruges som skrivebordslegetøj eller som fidget toy, og det egner sig til både børn og voksne. Produktet kommer enkeltvis. Den skæve form får mange til at smile, og den er rar at holde i under lange møder eller lektier.",
 "w": "Til en, der har brug for noget at have i hænderne, fx en studerende, en kollega eller et barn med sansebehov. Det er en sjov og lille gave, som passer til fødselsdag, i gaveposen eller som tilføjelse til en større pakke.",
-"t": "Squeeze Butter Squishy Fidgetlegetøj 14 × 4 × 4 cm – 113 g"
+"t": "Squeeze Butter Squishy Fidgetlegetøj 14 × 4 × 4 cm – 113 g",
+"n": "Dino Toys squishy smørblok som fidgetlegetøj, 113 g"
 },
 "a9d53b67b5265a84": {
 "d": "Cocomelon Activity Pack Colour Book er en farverig aktivitetsbog fyldt med farvelægningssider og aktivitetsark. Siderne skal inspirere børn til kreativitet, leg og læring, og bogen er lavet med Cocomelons figurer, som mange små børn kender. Den er børnevenlig og passer til dem, der elsker at farvelægge, udforske og fordybe sig i sjove opgaver, og den kan tages med på rejse eller bruges derhjemme.",
 "w": "Til et lille barn, der kender Cocomelon og gerne vil tegne og farvelægge. Bogen passer til en gave i gavepose til børnefødselsdagen, til rejsen eller til en regnvejrsdag, og den kan give de kreative børn noget at bruge tiden på.",
-"t": "Cocomelon Activity Pack Colour Book"
+"t": "Cocomelon Activity Pack Colour Book",
+"n": "Cocomelon aktivitetsbog med farvelægning"
+},
+"aa42b2bc5cc7b154": {
+"d": "Et lille LED-juletræ i hvid fra Deluxe Homeart, kun 11 cm højt. Størrelsen gør det nemt at finde plads til det, for eksempel i vindueskarmen, på en hylde, på skrivebordet eller midt i en borddækning. Den hvide farve går godt i spænd med næsten al anden julepynt og giver et lyst, enkelt udtryk. Flere træer kan stilles sammen, hvis man vil lave et lille vinterlandskab.",
+"w": "En lille og let gave til en, der holder af julepynt, men bor småt. Den egner sig som værtindegave i december eller som ekstra hilsen ved en vinterfødselsdag. Den kræver ingen pasning.",
+"t": "LED Juletræ 11 cm hvid",
+"n": "Deluxe Homeart lille hvidt LED-juletræ, 11 cm"
 },
 "aa85915951e9c404": {
 "d": "Flowerbomb er en eau de parfum fra Viktor & Rolf på 50 ml til kvinder. Duften har noter af buskrose, sambac jasmin, orkidé og indisk osmanthus. Flasken er formet som en diamantgranat og er et iøjnefaldende stykke på kommoden. Duften er blomstret og opbygget af flere noter, og den skal fremstå sofistikeret og glamourøs. Det er en parfume med sit eget udtryk og en flaske, der kan stå frit som pynt.",
@@ -1687,7 +1731,8 @@
 "ac725e4d6c7e9812": {
 "d": "En Eau de Parfum fra Lattafa, Yara Moi, i en flaske på 100 ml. Duften beskrives som elegant, blød og forførende, og den hører til de arabiske parfumer, som er kendt for deres varme og dybe udtryk. Flaskens størrelse gør den velegnet til både hverdag og en aften ude. Yara Moi er skabt til dem, der gerne vil have en duft med karakter, men som stadig er rar at have på i længere tid.",
 "w": "Til en kvinde eller ung pige, der holder af søde, bløde dufte og gerne vil have en parfume, der skiller sig lidt ud. Den passer som gave til fødselsdagen, valentinsdag eller jul og er et godt valg til en, der allerede bruger Lattafa.",
-"t": "Lattafa Yara Moi Eau De Parfum - 100ml"
+"t": "Lattafa Yara Moi Eau De Parfum - 100ml",
+"n": "Lattafa Yara Moi parfume, Eau de Parfum 100 ml"
 },
 "adc15ddbbdfafcdd": {
 "d": "Et farverigt gavesæt fra Baylis & Harding i form af et penalhus, fyldt med velduftende beautyprodukter fra Beauticology-serien. Dufte og design tager udgangspunkt i slik og søde sager, og motivet er både legende og dekorativt. Penalhuset kan bruges igen, når produkterne er brugt op, til blyanter, tuscher eller små skønhedsting. Sættet er tænkt som en lille forkælelse, og den muntre emballage gør, at det næsten er en gave i sig selv.",
@@ -1739,7 +1784,8 @@
 "afd49cc449f05834": {
 "d": "MIGA PRO er en bærbar mundskyller fra WAU med ni vandstråleindstillinger, UV-sterilisering og en vandtank på 180 ml, den største i serien. Den renser svært tilgængelige steder, fjerner plak og madrester og masserer tandkødet, og den kan også bruges til bøjler, implantater og kroner. Designet er sammenklappeligt, og der er et rum til mundstykkerne, så den fylder lidt i rejsetasken.",
 "w": "En praktisk gave til en voksen, der rejser meget eller bærer tandbøjle, fx til fødselsdag eller jul. Den er en lidt anden gave end de sædvanlige, men en, man faktisk bruger hver dag og husker giveren for.",
-"t": "MIGA PRO — Bærbar mundskyllemaskine"
+"t": "MIGA PRO — Bærbar mundskyllemaskine",
+"n": "WAU MIGA PRO bærbar mundskyller med UV-sterilisering"
 },
 "b20aee96d966de8c": {
 "d": "Et cover til iPhone 8 i sølvfarvet plastik. Det er et enkelt cover, der beskytter telefonens bagside og kanter mod hverdagens ridser og stød, og som passer til modellen iPhone 8. Der er ingen ekstra funktioner, kun et almindeligt, slidstærkt udtryk i en neutral farve. Det er ikke et cover med særlige tricks, men et almindeligt plastikcover, som sidder tæt om en iPhone 8 og giver telefonen et nyt udseende i sølv. Det er let at tage på og af, når man vil skifte.",
@@ -1832,7 +1878,8 @@
 "b83c48dff749cc94": {
 "d": "Et yogabælte fra Fittastic i modellen Pink Crystal. Bæltet er pink, lavet af 100 % bomuld og måler 185 cm i længden og 4 cm i bredden. Det vejer omkring 100 gram, så det fylder næsten ingenting i tasken sammen med yogamåtten. Et yogabælte bruges typisk som en forlængelse af armene i stræk og stillinger, hvor man ikke helt kan nå, og er derfor et hjælpemiddel for både nybegyndere og øvede. Farven gør det nemt at kende sit eget bælte fra de andres på holdet.",
 "w": "Til hende, der dyrker yoga derhjemme eller på hold og gerne vil længere ned i sine stræk. Det er en lille, praktisk gave, som passer godt til mors dag eller som opmuntring til en, der er ved at komme i gang igen efter en skade eller sygdom. Kombinér det eventuelt med en yogamåtte.",
-"t": "Fittastic Yogabælte"
+"t": "Fittastic Yogabælte",
+"n": "Fittastic Pink Crystal yogabælte i bomuld, pink"
 },
 "b990fa15cf80976a": {
 "d": "Lattafa Asad 3-Piece Eau de Parfum Gift Set er et gavesæt til mænd med tre dele. Asad har en varm, krydret og træagtig duft, som skal virke maskulin og selvsikker. Sættet kombinerer parfumen med tilhørende produkter og er pakket som en gave. Det er et sæt, så der er mere at pakke ud end bare en flaske, og de ekstra dele passer til duften, så det hele hænger sammen.",
@@ -1849,7 +1896,8 @@
 "bac2cbc85d1248bc": {
 "d": "Slime Tastic Super Stretchy er et sæt med fem dele slim, som er blødt, formbart og ekstra strækbart. Børn kan trække, klemme og forme det, og konsistensen gør legen sjov og sansestimulerende. Sættet kan bruges til kreativ leg og til at eksperimentere med former og bevægelser, alene eller sammen med andre, og de fem dele giver mulighed for at dele med en kammerat eller prøve flere stykker på en gang.",
 "w": "Børn, der elsker at pille og kreere, vil få timer af glæde ud af fem pakker slim. Det passer som gave til en fødselsdag eller en kammeratfest, hvor der skal være noget at gøre med hænderne, og det kan deles mellem flere børn.",
-"t": "Slime Tastic Super Stretchy Strækbart Slim - 5 Pcs"
+"t": "Slime Tastic Super Stretchy Strækbart Slim - 5 Pcs",
+"n": "Slime Tastic strækbart slim i sæt med 5 dele"
 },
 "bb3c2611cf7f597a": {
 "d": "En actionfigur fra DC Universe, der forestiller Aquaman. Figuren er 30 cm høj, hvilket giver den en god størrelse til både leg og udstilling. Den er lavet til børn og samlere, der holder af superhelte, og den kan bruges i historier med andre figurer fra DC-universet. Med sin længde på 30 cm er den en af de større figurer, så den er let at holde fast i for små hænder og nem at få øje på på hylden.",
@@ -1860,6 +1908,12 @@
 "d": "Dette LED-bloklys i mørkegrå er 10 cm højt og 7,5 cm i diameter og er det laveste lys i serien. Det er lavet i ægte voks med en blank resintop, der efterligner smeltet stearin, så det ligner et levende lys uden åben flamme. Lyset bruger to AA-batterier, som skal købes ved siden af, og kan lyse i op til cirka 500 timer. Der er indbygget timer, og med en fjernbetjening, der sælges separat, kan det slukke selv efter 2, 4, 6 eller 8 timer. Den mørke farve står godt mod lyse flader og sammen med grå, hvid og sand.",
 "w": "En lille, hyggelig gave til en, der skal komme sig derhjemme eller ligger et sted, hvor levende lys ikke er en mulighed. Lyset giver stemning uden flamme, os eller opsyn, og det passer også til mor eller bedstemor, der holder af at have lys tændt hver aften. Læg gerne batterier ved.",
 "t": "LED Bloklys Ø 7,5 x 10 cm Mørkegrå"
+},
+"bc3e5a9bb724abee": {
+"d": "Shuhrah Pour Femme Opulence fra Rasasi er en Eau de Parfum til kvinder med et feminint og elegant udtryk. Duften hører til i den mere markante ende og er tænkt til både almindelige dage og de særlige anledninger, hvor man gerne vil gøre lidt mere ud af sig selv. Flakonen rummer 90 ml, så der er rigeligt til at bruge den jævnligt, og den tager sig pænt ud på toiletbordet.",
+"w": "Velegnet til konen eller kæresten, der gerne prøver dufte fra de arabiske parfumehuse. Giv den til fødselsdag, jul eller valentinsdag, helst til en, hvis smag går mod det luksuriøse. Flakonen holder længe.",
+"t": "Rasasi Shuhrah Pour Femme Opulence Eau de Parfum - 90 ml",
+"n": "Rasasi Shuhrah Opulence parfume til kvinder, 90 ml"
 },
 "bf3807b153e4ab33": {
 "d": "ELAX 2.0 er en elektrisk øjenmaske med tre funktioner: varme i tre niveauer fra cirka 40 til 55 grader, vibration og et koldt kompres. Den er tænkt til trætte øjne efter en lang dag foran skærmen og skal kunne hjælpe mod øjentræthed, hævelser og hovedpine. Masken kan også bruges som en pause for at falde til ro.",
@@ -2140,7 +2194,8 @@
 "d23e2dc901fa0c1b": {
 "d": "Beauty Bear Gaveæske indeholder en ansigtsrulle og en gua sha i hvid jadesten. De bruges til at massere ansigtet som en del af hudplejen og kommer i en gaveæske, så de er klar til at give væk. Rullen og gua sha-stenen supplerer en eksisterende rutine og kræver ikke anden udrustning. Jadesten føles kølig mod huden, og mange bruger den til at massere ansigtet om morgenen eller aftenen sammen med deres creme eller serum.",
 "w": "Til en voksen, der interesserer sig for hudpleje og velvære og gerne vil prøve ansigtsmassage. Æsken er klar til at give, og den kan fx bruges som en fødselsdags- eller julegave til en bedstemor eller en veninde.",
-"t": "Beauty Bear Gaveæske Hvid Roller & Gua Sha"
+"t": "Beauty Bear Gaveæske Hvid Roller & Gua Sha",
+"n": "Beauty Bear ansigtsrulle og gua sha i hvid jade, gaveæske"
 },
 "d26cf372f343c28a": {
 "d": "Gurli Gris Skolehus er et legehus i FSC-certificeret træ til børn fra 2 år. Huset måler cirka 19 x 24,5 x 8 cm og indeholder en skole, tre figurer, en bogreol, en tavle, et skrivebord og en bænk. Barnet kan lege skole med Gurli Gris og vennerne, stille figurerne op ved tavlen og finde på egne historier om skoledagen. Alt tilbehøret hører med i sættet.",
@@ -2163,7 +2218,8 @@
 "d46033bfead087a5": {
 "d": "Disney Lilo & Stitch Character Slime er et farverigt slimlegetøj inspireret af den populære Disney-film Lilo & Stitch. Slimet har et legende karaktertema og er inspireret af Stitch. Det har en blød og formbar konsistens, og børn kan strække, klemme og forme det under legen. Det er lavet til kreativ og sansestimulerende leg og til børn, der elsker Stitch og Disney-universet.",
 "w": "Til et barn, der elsker Stitch, er dette en lille og sjov gave med sin favoritfigur. Den passer til en fødselsdag eller en kammeratfest, og børn, der kan lide at pille og kreere, vil få mange minutter ud af det.",
-"t": "Disney Lilo & Stitch Karakter Slim"
+"t": "Disney Lilo & Stitch Karakter Slim",
+"n": "Disney Lilo & Stitch farverigt slim med karaktertema"
 },
 "d48ec4742ce49c99": {
 "d": "ATAMA fra WAU er en hovedbundsmassager til brug derhjemme, beregnet til pleje af hovedbunden og til at stimulere hårvæksten. Apparatet har tre tilstande, EMS, LED og vibration, og man kan selv vælge det styrkeniveau, der føles behageligt. To fototerapi-lys i rødt og blåt hører med, og børsterne er af blød silikone, så massagen er skånsom. Vibrationsmassagen er også tænkt som en måde at stresse af på og sætte gang i blodcirkulationen. Den er nem at betjene, så den kan blive en fast del af aftenrutinen på sofaen.",
@@ -2215,7 +2271,8 @@
 "d74449e3ae6d33e8": {
 "d": "Lattafa Hayaati Gold Elixir er et perfumed water, en duftspray, på 100 ml. Duften beskrives som elegant, intens og orientalsk og hører til Hayaati-serien fra Lattafa. Flasken på 100 ml gør den nem at have stående på kommoden eller tage med, og den intense karakter betyder, at den er til dem, der kan lide, at en duft kan mærkes, og som holder af varme og dybde.",
 "w": "En gave til en, der kan lide orientalske og intense dufte og gerne vil have noget, der skiller sig ud. Den passer til en modeinteresseret ung voksen eller voksen og kan gives til en fødselsdag, Valentinsdag eller jul.",
-"t": "Lattafa Hayaati Gold Elixir Perfumed Water - 100ml"
+"t": "Lattafa Hayaati Gold Elixir Perfumed Water - 100ml",
+"n": "Lattafa Hayaati Gold Elixir duftspray, 100 ml"
 },
 "d78180b98a2f2a78": {
 "d": "Zimpli Kids Baff Bombz Unicorn Surprise er en badebombe på 100 g med enhjørningstema til børn. Designet er farverigt og skal gøre badetid sjovere. Den er en lille gave eller en hyggelig overraskelse og kan bruges af børn, der kan lide badebomber. Den er en del af samme serie som Santa Surprise, men med et enhjørningsmotiv, så den passer til hele året og ikke kun til julen.",
@@ -2245,12 +2302,6 @@
 "w": "En fin gave til en teenager eller et barn, der kan lide at spille spil med vennerne, og som rejser en del. Det er et lille spil, der ikke fylder, så det er let at give med til en fødselsdag, og det kan hurtigt blive en fast del af ferien.",
 "t": "Hasbro Monopoly Grab & Go Rejsespil",
 "n": "Monopoly Grab & Go, kompakt rejsespil fra Hasbro"
-},
-"d9cad57d386d82d0": {
-"d": "Inverso fra Cafetto er et rensemiddel til mælkekander, altså de kander, man skummer mælk i til cappuccino og latte. Pakken indeholder tre poser a 50 gram. Doseringen er én pose til 10 liter varmt vand, så en pakke rækker til flere grundige rengøringer. Midlet er angivet som 100 % organisk. Mælkerester sætter sig hurtigt i en kande, og et rensemiddel lavet til formålet gør det nemmere at holde udstyret pænt mellem kopperne. Et stykke vedligehold til dem, der tager kaffen derhjemme alvorligt.",
-"w": "Det er vedligehold, ikke en pakke, der giver jubel i sig selv. Men til hjemmebaristaen med espressomaskine og mælkekande er det noget, der faktisk bliver brugt. Giv den som en lille tilføjelse til en pose gode kaffebønner i fødselsdags- eller julegave.",
-"t": "Cafetto Inverso Rens til Mælkekander 3 stk.",
-"n": "Cafetto Inverso rens til mælkekander, 3 stk."
 },
 "db16cbd6e12b7900": {
 "d": "En aktivitetsbog med Barbie-illustrationer, som børn kan farvelægge, og klistermærker, som både fungerer som farveguide og som en del af opgaverne. Bogen indeholder kreative opgaver, og aktiviteterne træner finmotorikken. Den er lille nok til at tage med på farten og skal give mange timers underholdning derhjemme eller i bilen. Titlen Pinta y Pega er spansk, men opgaverne bygger på billeder og klistermærker. Bogen er lille og let, så den kan ligge i en taske sammen med et par farveblyanter.",
@@ -2296,12 +2347,14 @@
 "df555c3e96a129cc": {
 "d": "Et hudplejesæt fra Nivea i serien Expert Filler Cellular, bestående af ét serum og én anti-aging dagcreme. Begge produkter er til ansigtet og hører sammen i en rutine, så de kan bruges i forlængelse af hinanden. Sættet kommer i en gaveæske og er lavet til hud, der har brug for ekstra pleje med alderen. Serum og dagcreme dækker morgenrutinen i to enkle trin.",
 "w": "Til en mor, mormor eller veninde, der gerne vil passe på sin hud, og som sætter pris på et kendt mærke. Det er en nyttig fødselsdagsgave eller julegave, fordi to produkter passer sammen og er nemme at tage i brug.",
-"t": "Nivea Expert Filler Cellular Sæt - 2 dele"
+"t": "Nivea Expert Filler Cellular Sæt - 2 dele",
+"n": "Nivea Expert Filler Cellular serum og dagcreme, 2 dele"
 },
 "dfc648dd8a817862": {
 "d": "Et gavesæt fra Nivea med seks produkter til krop og ansigt: shower gel, body lotion, fugtighedscreme, læbepomade, roll-on deodorant og cream wash. Sættet dækker en hel plejerutine fra top til tå og er pakket som gave. Sættet hedder Pamper Me With Care, og det er tænkt som forkælelse, enten til en anden eller til sig selv. Ud over cremer og shower gel er læbepomaden og roll-on deodoranten ting, de fleste bruger dagligt.",
 "w": "Passer til en, der kan lide klassisk pleje, og som får mange små ting at bruge hver dag. Et godt valg til fødselsdag eller jul til hende, når du vil give en pakke med noget i, uden at det bliver for personligt.",
-"t": "Nivea Pamper Me With Care Gavesæt - 6 Pcs"
+"t": "Nivea Pamper Me With Care Gavesæt - 6 Pcs",
+"n": "Nivea Pamper Me With Care plejesæt med 6 dele"
 },
 "e0022624a578cee3": {
 "d": "En malebog til jul med 32 farvelægningssider fyldt med festlige motiver. Bogen leveres i forskellige designs, så motivet kan variere fra eksemplar til eksemplar. Den kan bruges derhjemme i juletiden, med på rejsen eller som en lille julegave, og den giver barnet mulighed for at udfolde sin kreativitet og fantasi. Børn kan farvelægge siderne og få noget at lave på de lange vintereftermiddage, uden at der skal bruges meget plads.",

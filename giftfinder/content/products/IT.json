@@ -189,12 +189,6 @@
 "t": "Porta carte Heart nero - Taglia unica",
 "n": "Portacarte Heart nero Vivienne Westwood, taglia unica"
 },
-"01db475dc9e40e5c": {
-"d": "Zeflavon di Zentiva è una crema rigenerante dedicata alle gambe pesanti, in confezione da 100 g. È un trattamento specifico per chi a fine giornata avverte stanchezza e pesantezza alle gambe, per esempio dopo molte ore in piedi o seduti. La formula è studiata per dare una sensazione di comfort e di freschezza e si presta all'uso quotidiano, come gesto di cura da inserire nella routine della sera o ogni volta che le gambe ne hanno bisogno.",
-"w": "È un pensiero premuroso per chi lavora molte ore in piedi o si sta rimettendo in forze e ha bisogno di un po' di sollievo. Non è un regalo scenografico, ma una persona cara che soffre di gambe stanche lo userà davvero, magari insieme a un biglietto di auguri.",
-"t": "Zentiva Zeflavon Crema Rigenerante per Gambe Pesanti 100g",
-"n": "Zentiva Zeflavon, crema rigenerante per gambe pesanti 100 g"
-},
 "01dedd9405922dfa": {
 "d": "Un carrello giocattolo Vevor per fare la spesa per finta, con alimenti giocattolo, funzione per scansionare e smistare, luci e suoni. Ha due ripiani, è in plastica PP nei colori rosso e bianco e l'altezza si regola tra circa 45,5 e 49 cm, per seguire la crescita. È indicato per bambini dai 2 anni. Funziona con due batterie AAA, che non sono incluse.",
 "w": "Ai bambini piace imitare gli adulti al supermercato: questo gioco li fa muovere, scegliere e ordinare i prodotti. Un bel regalo per un piccolo vivace dai tre anni in su, da usare in salotto con fratelli e amici.",
@@ -260,6 +254,12 @@
 "w": "Un dono tenero per una nascita o per un bambino che preferisce non dormire al buio completo: il pinguino fa compagnia, le stelle rendono piacevole il momento di andare a letto.",
 "t": "InnoGIO GIOPenguin Zacht Licht Nachtlampje met Sterrenprojector",
 "n": "Lampada notturna pinguino InnoGIO con proiettore di stelle"
+},
+"02799dd9784fd334": {
+"d": "Una confezione SOKO con 120 adesivi per decorare le unghie, un modo rapido per aggiungere un tocco di nail art senza saper disegnare con il pennello. Si possono usare per cambiare look alla manicure di ogni giorno o per prepararsi a una serata speciale, combinandoli a piacere con il proprio smalto. La quantità permette di provare più abbinamenti e di condividere qualche adesivo con le amiche.",
+"w": "Un piccolo pensiero di Natale per una donna che ama curare le mani e sperimentare con colori e decorazioni: adatto anche come aggiunta a un pacco regalo più grande. Si usa con facilità.",
+"t": "Adesivi per unghie SOKO - 120 pezzi",
+"n": "SOKO adesivi per unghie, confezione da 120 pezzi"
 },
 "0298f12d6925d8e3": {
 "d": "Il Fashion Sketch Book di LOL Surprise! è un album da disegno in formato 21 x 28 cm con tema moda. Serve per disegnare, colorare e inventare look alla moda ispirati al mondo dei personaggi LOL Surprise!. La confezione contiene un album ed è pensata per l'attività creativa, quindi si può usare da soli nel tempo libero o insieme a un'amica. Rientra nei giocattoli creativi per colorare, dipingere e fare fumetti.",
@@ -346,7 +346,8 @@
 "032f33a3478782fa": {
 "d": "Il set di trucco Customise Your Palette di Body Collection riunisce tanti colori per labbra, sopracciglia e viso. Comprende 23 tonalità di ombretto, neutre e vivaci, adatte a look per ogni occasione, e due tipi di cipria per il viso. Si presenta come confezione regalo e permette di provare tante combinazioni senza dover comprare ogni prodotto separatamente.",
 "w": "Un regalo adatto a lei, per un compleanno, per un anniversario o per San Valentino. Piace a chi si diverte con il make-up e a una giovane donna che vuole una tavolozza ricca per provare nuovi look.",
-"t": "Body Collection: personalizza la tua confezione regalo con la palette"
+"t": "Body Collection: personalizza la tua confezione regalo con la palette",
+"n": "Palette trucco Body Collection Customise Your Palette"
 },
 "0348dcb7762f5b9c": {
 "d": "Customise Your Palette di Body Collection è un set di trucco con colori per labbra, sopracciglia e viso. Contiene 23 tonalità di ombretto, sia neutre sia vivaci, per look adatti a diverse occasioni, e due tipi di cipria per il viso. Tutto si presenta come confezione regalo, quindi chi lo riceve trova una tavolozza completa con cui provare trucchi diversi.",
@@ -515,6 +516,18 @@
 "t": "Forhans Travel Kit con Dentifricio Doppio, 2 pezzi da 12,5ml",
 "n": "Forhans Travel Kit con due dentifrici da 12,5 ml"
 },
+"049423d4d067c421": {
+"d": "Dieci lame Stanley da 9 mm di ricambio per cutter. Sono in acciaio robusto, affilate e adatte a tagli precisi su cartone, tessuto e altri materiali. La sostituzione è semplice, così quando il filo si consuma se ne monta una nuova e si continua a lavorare con pulizia. La scorta da dieci è comoda da tenere nella cassetta degli attrezzi o nel cassetto dei lavori manuali.",
+"w": "Da solo è un regalo molto pratico: funziona come completamento di un kit per chi fa lavoretti in casa o in giardino, o per chi ha appena traslocato e ha tanti scatoloni da aprire.",
+"t": "Coltelli Stanley da 9 mm, 10 pezzi",
+"n": "Lame di ricambio Stanley da 9 mm, confezione da 10"
+},
+"049c80ada32b8943": {
+"d": "Un nastro decorativo Decoris rosso con motivo a quadri, lungo 270 cm e alto 6,3 cm. La larghezza generosa permette di annodare fiocchi ben visibili per i pacchetti, decorare l'albero di Natale, abbellire una ghirlanda o dare colore alla tavola delle feste. La fantasia scozzese richiama l'atmosfera tradizionale di dicembre e si abbina facilmente a rami verdi, carta semplice e addobbi.",
+"w": "Un piccolo extra per chi ama preparare la casa e i pacchi di Natale con le proprie mani: utile da aggiungere a un regalo, a un cesto o alla scatola delle decorazioni di chi ha appena traslocato.",
+"t": "Nastro decorativo Decoris - A quadri",
+"n": "Nastro natalizio Decoris rosso a quadri, 270 cm"
+},
 "04a500ca56fc5c29": {
 "d": "Un tappetino antiscivolo per il cruscotto dell'auto, per tenere telefono, occhiali, chiavi, penne e altri piccoli oggetti. Aderisce a quasi ogni superficie e si può mettere su auto, camion e SUV. È in gel siliconico, resistente al calore, quindi non si scioglie sotto il sole. È facile da pulire e riutilizzabile: basta lavarlo e torna aderente. Si appoggia in auto senza colla, e ogni oggetto resta al suo posto durante la guida.",
 "w": "Un piccolo regalo utile per un giovane adulto che guida o per chi ha appena preso la patente. Per Natale o per un compleanno è un pensiero pratico che si abbina a un altro regalo. Un ragazzo che non guida lo userebbe poco.",
@@ -524,7 +537,8 @@
 "04d6b80c3562e382": {
 "d": "Armaf Le Parfait Femme è un Eau de Parfum da donna in formato da 200 ml. La fragranza combina note fruttate fresche, note floreali raffinate e accenti orientali più caldi, per un profumo elegante che si adatta a diverse occasioni. Il flacone grande dura a lungo ed è comodo per chi usa il profumo ogni giorno. Si può indossare dal mattino alla sera, nelle stagioni più fresche come nelle serate estive.",
 "w": "Un regalo gradito a chi ama i profumi eleganti e ne usa uno ogni giorno: il flacone grande dura a lungo. Si adatta a un compleanno, a San Valentino o a Natale, e per la sua eleganza può piacere anche a una nonna o a una madre.",
-"t": "Armaf Le Parfait Femme Eau de Parfum per donna - 200 ml"
+"t": "Armaf Le Parfait Femme Eau de Parfum per donna - 200 ml",
+"n": "Profumo donna Armaf Le Parfait Femme, eau de parfum da 200 ml"
 },
 "04d8e3d60788ff0e": {
 "d": "Un set regalo da uomo di Old Spice, nella linea Epic Legend, composto da due pezzi per la cura personale. Si presenta già in confezione e pronto da donare, con la fragranza tipica del marchio, apprezzata da chi cerca un classico senza complicazioni. È una proposta semplice per la routine quotidiana in bagno.",
@@ -625,12 +639,6 @@
 "t": "Balsamo Rinfrescante Gehwol da 75ml per Piedi",
 "n": "Gehwol balsamo rinfrescante per i piedi 75 ml"
 },
-"05acc3f853ea59ee": {
-"d": "MD33 Senior Fitodal è un prodotto in bustine pensato per il benessere delle persone in età avanzata. La confezione contiene 6 bustine da 10 ml ciascuna, un formato monodose comodo da dosare e da portare con sé. Ogni bustina è formulata per offrire un apporto nutrizionale specifico e sostenere la salute degli anziani nella vita di tutti i giorni. Prima di sceglierlo conviene leggere con attenzione le indicazioni riportate sulla confezione e, in caso di dubbi, chiedere consiglio al proprio medico o farmacista.",
-"w": "Non è un regalo nel senso classico, ma può essere un gesto di attenzione verso un nonno o un genitore anziano che già usa questo prodotto. Meglio accompagnarlo con qualcosa di più personale, perché da solo resta un acquisto utile più che una sorpresa.",
-"t": "MD33 Senior Fitodal - Pacco da 6 Bustine da 10ml",
-"n": "MD33 Senior Fitodal, 6 bustine da 10 ml"
-},
 "05d6f935c872affc": {
 "d": "Glockenspiel diatonico di VEVOR con 27 tasti in metallo in acciaio a basso tenore di carbonio, con estensione da G2 ad A5. Il kit comprende quattro bacchette di due tipi, per ottenere sonorità diverse, e una borsa per il trasporto. È pensato per lo studio e l'insegnamento della musica, a casa o a scuola, con un'età consigliata dai 4 anni in su.",
 "w": "Per chi ama la musica o vuole cominciare a capire le note: è intuitivo, non richiede fiato né corde e si porta facilmente a lezione. Una bella idea di Natale anche per suonare in famiglia.",
@@ -675,13 +683,20 @@
 "0630d50accd7831c": {
 "d": "La pochette Redken in colore nero è un beauty case da portare con sé per custodire prodotti di bellezza, accessori per capelli, trucco o piccoli formati da viaggio. Il design è moderno e professionale, ed è facile da inserire in una borsa o in una valigia. Il colore nero è sobrio e si addice a molti gusti. Resta utile anche in casa, per tenere in ordine il bagno o il kit di cura personale.",
 "w": "Un regalo pratico per chi viaggia spesso e ama avere in ordine i propri prodotti, per Natale o per un compleanno. Può piacere a un parrucchiere o a una persona attenta alla cura personale, uomo o donna.",
-"t": "Redken Bag Pochette Borsa Beauty Case Nera"
+"t": "Redken Bag Pochette Borsa Beauty Case Nera",
+"n": "Pochette beauty case Redken di colore nero"
 },
 "064e1b0821fa1d50": {
 "d": "Piccola pochette Angelina di Avenue 67 in pelle Sauvage, nella variante militare. Misura 25 x 16 x 5 cm, si chiude con un bottone e ha un doppio vano interno, una tasca portaoggetti e taschini per le carte. La tracolla, fino a 115 cm, è regolabile e si può togliere, così si porta a mano o a spalla. Contiene il necessario per uscire: telefono, documenti e chiavi.",
 "w": "Adatta a chi ama viaggiare leggero e tiene allo stile: per un compleanno può diventare la borsa per le uscite, con i vani giusti per separare carte, documenti e piccoli oggetti.",
 "t": "Pochette Angelina militare - UNI",
 "n": "Pochette Avenue 67 Angelina militare con tracolla"
+},
+"0664addd9c13c961": {
+"d": "L'Arizona è uno dei modelli più noti di Birkenstock, qui in pelle nubuck ingrassata color cuoio. È un sandalo unisex a due fasce, ciascuna regolabile con fibbia in metallo, in calzata stretta. Il plantare anatomico in sughero e lattice è rivestito in pelle scamosciata, mentre la suola è in EVA. L'aspetto è casual e artigianale, e la produzione è tedesca.",
+"w": "Un'idea per Natale o un compleanno pensata per chi ama la comodità, come un nonno o un genitore che cammina molto in casa e fuori. Conviene conoscere il numero e sapere che la calzata è stretta.",
+"t": "BIRKENSTOCK ARIZONA OILED LEATHER COGNAC - Ciabatta Cuoio",
+"n": "Sandali Birkenstock Arizona in nubuck ingrassato color cuoio"
 },
 "069ab40defe79f07": {
 "d": "T-shirt tecnica da uomo in tessuto mesh con tecnologia quick-dry, che asciuga rapidamente. Ha il logo sul davanti e sulla manica, scollo rotondo, maniche corte e orlo dritto. La vestibilità è aderente, quindi segue la linea del corpo. È un capo adatto all'allenamento e alle attività sportive, ma anche al tempo libero per chi preferisce un look sportivo.",
@@ -747,6 +762,12 @@
 "t": "Epitact cuscinetto plant m 1pa",
 "n": "Epitact cuscinetto plantare, taglia M, 1 paio"
 },
+"07843a8ec1ac4548": {
+"d": "La Tristar CM-1245 è una macchina da caffè con capacità di 1,25 litri, pensata per preparare in una volta sola più tazze. È comoda al mattino in famiglia, quando ci sono ospiti a colazione o dopo un pranzo in compagnia, senza dover ripetere la preparazione per ogni persona. Un elettrodomestico semplice per chi beve caffè con calma e in quantità.",
+"w": "Un'idea utile per una casa nuova o per chi ama il caffè e invita spesso gli amici: con 1,25 litri si serve tutta la tavola in una sola volta. Comoda anche per la domenica mattina.",
+"t": "Macchina da caffè Tristar CM-1245 – 1,25 L",
+"n": "Tristar CM-1245, macchina da caffè con caraffa da 1,25 litri"
+},
 "079144b32dcde31b": {
 "d": "Questo caricabatterie da auto di Creative è di colore nero e si collega alla presa dell'accendisigari. Ha una porta mini-USB e carica i dispositivi con questo tipo di connettore durante il viaggio, quindi è adatto ai lettori Creative Zen e agli altri apparecchi compatibili. L'uscita massima è di 3,1 A. È un piccolo accessorio per l'auto, comodo da tenere nel vano portaoggetti o nella borsa da viaggio.",
 "w": "Un regalo pratico per chi viaggia molto in auto e ha ancora un dispositivo con porta mini-USB. È un pensiero poco appariscente, ma utile in caso di viaggi lunghi, per esempio per un pensionato che guida.",
@@ -764,12 +785,6 @@
 "w": "Un pensiero utile per chi ha un cane di taglia media o grande e ama stare all'aperto con lui. Va bene a Natale o quando si cambia casa o si va in pensione e le passeggiate diventano più lunghe.",
 "t": "Nobby Hondentuig - M/L",
 "n": "Pettorina per cani Nobby Soft Grip blu, taglia M/L"
-},
-"083aa5b3d1d00ac5": {
-"d": "Il separatore per dita di Master Aid appartiene alla linea dedicata al benessere del piede e viene venduto in farmacia online nella categoria igiene. Serve a tenere separate le dita dei piedi, un accorgimento semplice per chi cerca più comfort nella cura quotidiana. È un prodotto pratico e discreto, che si può usare a casa o portare con sé, e fa parte di una gamma di accessori per chi passa molte ore in piedi o vuole prendersi cura dei propri piedi.",
-"w": "Non è un regalo scontato, ma può essere un pensiero utile per chi cammina molto o ha i piedi stanchi. Va bene come aggiunta a un piccolo cofanetto benessere, per una persona vicina che apprezza le attenzioni concrete.",
-"t": "M-aid separatore dita 1s piu 2m 3p",
-"n": "Master Aid separatore per dita dei piedi, linea benessere piede"
 },
 "083fa835c9a63f4f": {
 "d": "Jeans modello Yaren di Don The Fuller in denim sabbiato, taglia 36. Il trattamento di sabbiatura crea sfumature degradé naturali su cosce e ginocchia per un effetto tridimensionale. La tela premium stretch segue i movimenti mantenendo la vestibilità pulita del fit Yaren, e le finiture Made in Italy, dalla salpa in cuoio ai dettagli metallici con logo, ne confermano l'impronta luxury.",
@@ -794,11 +809,23 @@
 "t": "Bra Caffettiera per espresso - Ø9 cm",
 "n": "Bra caffettiera per espresso, Ø 9 cm"
 },
+"08b297445cb0f4ba": {
+"d": "Exotic Ego è un'eau de parfum femminile di Armaf, proposta in flacone da 100 ml. La fragranza punta su accenti tropicali e su un'impronta glamour, elegante e accattivante, pensata per donne adulte che cercano un profumo da fare proprio. La si può indossare di giorno per darsi un tocco di vivacità oppure la sera prima di uscire. La confezione contiene un solo flacone.",
+"w": "Può essere un bel regalo di Natale o di compleanno per lei, se ama le profumazioni esotiche e le piace scoprire qualcosa di nuovo. I 100 ml offrono un dono abbondante, adatto anche a San Valentino.",
+"t": "Armaf Women Exotic Ego Eau de Parfum – 100 ml",
+"n": "Eau de parfum donna Armaf Exotic Ego, flacone da 100 ml"
+},
 "094a126f6778b5f6": {
 "d": "Un cofanetto che unisce lo smartwatch A69 MAX a un orologio analogico con quadrante rosa, cinturini di ricambio, gioielli e accessori beauty. Lo smartwatch permette chiamate Bluetooth, notifiche, monitoraggio dell'attività quotidiana e modalità sportive direttamente dal polso. Il cinturino intercambiabile consente di cambiare aspetto secondo l'abbigliamento, passando da uno stile sportivo a uno più elegante. Tutto è raccolto in un unico cofanetto pensato per essere regalato.",
 "w": "Per una donna che ama tecnologia e accessori, è un regalo ricco da scartare per un compleanno, San Valentino o un anniversario. Offre in un colpo solo un orologio intelligente, uno classico e qualche gioiello coordinato.",
 "t": "A69 MAX Smartwatch Donna Set Regalo Completo con Orologio Analogico, Gioielli, Cinturini e Accessori Beauty – Chiamate Bluetooth e Monitoraggio Attività",
 "n": "A69 MAX smartwatch donna, set regalo con orologio e gioielli"
+},
+"09ae62ecc44d2920": {
+"d": "Un giocattolo educativo VTech in cui un orsetto gioca a nascondino con il bambino. Premendo i pulsanti sul vasetto di miele si attivano le sorprese, insieme a musiche, canzoncine e frasi in inglese che avvicinano alla lingua. C'è anche un'ape da premere per far girare una rotella, un piccolo esercizio per l'attenzione e la motricità fine. È indicato dai 6 ai 36 mesi.",
+"w": "Un bel regalo di nascita da usare tra qualche mese, o per un bimbo ai primi anni: il cucù fa ridere, i pulsanti invitano a provare e le canzoncine accompagnano il gioco condiviso.",
+"t": "VTech Orsetto \"Cucù\"",
+"n": "VTech Orsetto Cucù, gioco musicale per 6-36 mesi"
 },
 "09bbb72225aa73a9": {
 "d": "Eau de parfum unisex Rasasi Qasamat Rasana da 65 ml. Il marchio Rasasi è conosciuto per le fragranze di ispirazione orientale, e questa confezione è adatta sia a lui sia a lei. Il flacone da 65 ml dura a lungo con un uso quotidiano ed è un profumo da tenere sul comodino o nella borsa da viaggio. Il nome del profumo richiama la tradizione delle essenze arabe.",
@@ -901,6 +928,12 @@
 "t": "Schleich Arancione - 70707",
 "n": "Figura Schleich Bayala Arancione 70707, alta 8,1 cm"
 },
+"0b5623c4f9c80d4a": {
+"d": "Un giocattolo antistress di HTI della serie Dino World: un uovo di dinosauro morbido ed elastico da stringere, schiacciare e osservare mentre riprende la sua forma. Il modello si chiama Squeezy Saurus ed è venduto in versione assortita, quindi non è possibile sapere in anticipo quale variante arriverà. Ha dimensioni da sorpresa tascabile ed è pensato per intrattenere i piccoli appassionati di creature preistoriche.",
+"w": "Una sorpresa spiritosa per un bambino che adora i dinosauri: sta bene dentro un pacco più grande, tra i premi di una festa o come piccolo pensiero accanto al regalo principale.",
+"t": "Dino World Squeezy Saurus Squishy Dinosaur Egg Toy - Assortito",
+"n": "Uovo di dinosauro squishy HTI Dino World Squeezy Saurus"
+},
 "0b6de2897c9016ac": {
 "d": "Schiaccianoci da colorare di Home Styling, una decorazione natalizia che si personalizza con colori a scelta. Rientra tra gli articoli di Natale per la casa e permette di trasformare una decorazione semplice in un'attività creativa, da fare da soli o in famiglia prima delle feste. Una volta colorato, si appoggia in casa come ornamento dell'atmosfera natalizia. Il disegno del personaggio è quello classico del Natale, e un po' di colore lo trasforma in un pezzo unico.",
 "w": "Un pensiero economico e allegro per chi ama il Natale e i lavoretti, anche da fare con i bambini. Può far piacere a chi ha appena cambiato casa e vuole decorarla con qualcosa di personale, o semplicemente a chi ama stare a casa.",
@@ -916,7 +949,8 @@
 "0ba66f31d41bfdb2": {
 "d": "Fondotinta NYX Total Control Pro Drop, nella tonalità oro, da 13 ml. La formula fluida e leggera si dosa a gocce: con poche gocce la copertura resta leggera, con più gocce diventa totale, in base all'effetto desiderato. Il risultato è un finish naturale e sano che si adatta alla pelle, con una texture facile da modulare e una copertura che si costruisce a piacere.",
 "w": "Un regalo di trucco per chi ama sperimentare e dosare la copertura a seconda del giorno, per compleanno o San Valentino. Per scegliere bene serve conoscere la tonalità giusta della persona, quindi funziona meglio per un'amica o una compagna di cui si conosce il colore della pelle.",
-"t": "Fondotinta NYX Total Control Pro Drop - Oro"
+"t": "Fondotinta NYX Total Control Pro Drop - Oro",
+"n": "Fondotinta a gocce NYX Total Control Pro Drop oro, 13 ml"
 },
 "0ba6fd0acee9d264": {
 "d": "Il BWATCH-100 di BRIGMTON è uno smartwatch blu con touchscreen IPS HD da 1,3 pollici e cassa in lega di zinco. Integra cardiofrequenzimetro, contapassi e cronometro e rileva temperatura e pressione atmosferica. Collegato al telefono mostra le notifiche, permette di rispondere alle chiamate, consultare l'agenda, impostare sveglie e gestire la musica. È impermeabile e il produttore indica circa dieci giorni di utilizzo con una ricarica.",
@@ -955,7 +989,8 @@
 "0c081c579d7f22dc": {
 "d": "Collutorio Hering Plantagoplus in flacone da 180 ml, pensato per l'igiene orale quotidiana. Aiuta a mantenere la bocca fresca e pulita come ultimo passaggio dopo lo spazzolino. È un prodotto pratico e utile per tutti i giorni, che può affiancare la pulizia dei denti nella routine mattutina o serale.",
 "w": "Più una scorta di casa che un vero regalo: ha senso per chi si è appena trasferito o per chi tiene alla cura quotidiana. Meglio unirlo a qualcosa di più speciale se lo si vuole regalare per un'occasione.",
-"t": "Collutorio Hering Plantagoplus da 180ml"
+"t": "Collutorio Hering Plantagoplus da 180ml",
+"n": "Collutorio Hering Plantagoplus, flacone da 180 ml"
 },
 "0c440c7e75a7b47c": {
 "d": "Set di nastro e fiocchi dorati di Giftmaker per confezionare i regali. Contiene un nastro dorato da 10 metri, largo 5 mm, e due fiocchi di dimensioni diverse, uno da 10 cm e uno da 5 cm. Dà ai pacchetti un aspetto curato e festivo, utile a Natale e in altre occasioni in cui si vuole sistemare il regalo con cura.",
@@ -970,7 +1005,8 @@
 "0c99a67a785e9cfc": {
 "d": "Spray alla catnip Hunter Pure Wellness da 200 ml, un prodotto per chi ha un gatto. Attira il gatto e stimola il suo naturale desiderio di giocare, ed è utile anche per l'addestramento. Basta spruzzarlo sulla lettiera, sul tiragraffi o nell'area giochi per suscitare interesse in quello che si vuole fargli usare.",
 "w": "Un regalo per chi vive con un gatto e ama coccolarlo, ad esempio una mamma o un'amica appassionata di animali. È un pensiero semplice per un compleanno o un Natale, e il gatto di sicuro gradirà più di chi lo riceve.",
-"t": "Hunter Pure Wellness Spray alla Catnip - 200 ml"
+"t": "Hunter Pure Wellness Spray alla Catnip - 200 ml",
+"n": "Spray alla catnip per gatti Hunter Pure Wellness 200 ml"
 },
 "0cb62e1868f10176": {
 "d": "Un umidificatore in legno con alimentazione USB, sette luci LED e diffusore di olio essenziale da 130 ml. Funziona con ultrasuoni, con 1,7 milioni di vibrazioni al secondo, ed è pensato per l'aromaterapia in casa o in ufficio. Il design è decorativo e può restare in vista su un tavolo. Le luci cambiano colore e creano un'atmosfera tranquilla, e il vapore leggero accompagna la diffusione dell'olio essenziale scelto.",
@@ -1019,6 +1055,12 @@
 "w": "Un regalo utile per neogenitori e per chi viaggia o esce spesso con un bambino. Si abbina bene a un altro regalo per una nascita e fa capire che chi lo regala ha pensato alle uscite con il bebè.",
 "t": "Ch portabiberon termico",
 "n": "Chicco portabiberon termico"
+},
+"0ddd57c2e713b58d": {
+"d": "Un kit iniziale firmato Gardena per chi vuole provare a coltivare il basilico, l'aromatica più usata in tante cucine italiane. È un modo semplice per avvicinarsi al giardinaggio: si può iniziare anche con poco spazio, seguire la crescita delle piantine giorno dopo giorno e, quando le foglie sono pronte, raccoglierle per preparare un pesto, condire la pasta o profumare un'insalata di pomodori.",
+"w": "Un pensiero verde per chi ha appena cambiato casa o è andato in pensione e ha voglia di un nuovo passatempo: piace a chi ama il fai da te, le piante e la buona cucina.",
+"t": "Kit iniziale per basilico Gardena",
+"n": "Gardena, kit di partenza per coltivare il basilico"
 },
 "0df9a2bd486a5784": {
 "d": "Un set di 30 palline di Natale rosa della linea Decoris Season. Le palline servono ad addobbare l'albero o a decorare la casa durante le feste, per esempio in una ciotola, su una ghirlanda o su un centrotavola. Avere 30 pezzi permette di coprire un albero di media grandezza o di creare un tema di colore uniforme. Il rosa dà un tocco originale e delicato rispetto ai classici rosso e oro.",
@@ -1080,17 +1122,17 @@
 "t": "DISTRETTO12 - Giubbino Uomo Blu",
 "n": "Giubbino uomo Distretto12 Mondrian trapuntato blu"
 },
-"0ee94697f04dec96": {
-"d": "Adidas Cool & Control è un deodorante spray da donna in formato da 35 ml. Aiuta a proteggere dal sudore e dai cattivi odori nell'arco della giornata e lascia sulla pelle un effetto rinfrescante, accompagnato da una fragranza vivace pensata per chi ha uno stile di vita attivo. Le dimensioni ridotte lo rendono comodo da tenere nella borsa della palestra, nello zaino o nel beauty da viaggio, per rinfrescarsi dopo l'allenamento o durante una giornata piena di impegni.",
-"w": "Da solo è un pensierino molto semplice, più adatto a completare un regalo che a farlo. Sta bene in un cesto di prodotti per la cura del corpo o in una calza di Natale per un'amica o una fidanzata sportiva, che lo terrà nella borsa da palestra.",
-"t": "Deodorante spray Adidas Cool & Control da donna - 35 ml",
-"n": "Deodorante spray Adidas Cool & Control da donna, 35 ml"
-},
 "0f105ce869352341": {
 "d": "Corda per saltare VirosPro lunga 2,75 m in versione digitale. Il salto con la corda è un esercizio semplice che allena resistenza, coordinazione e gambe, e si può praticare in salotto, in cortile o al parco. Occupa pochissimo spazio e si porta facilmente nella borsa da palestra, per un riscaldamento veloce prima dell'allenamento o una breve sessione quando il tempo è poco.",
 "w": "Un piccolo regalo di Natale per lui se ama tenersi in forma o ha promesso di ricominciare a muoversi con l'anno nuovo. Si usa quasi ovunque, senza abbonamenti né attrezzi ingombranti.",
 "t": "Corda per saltare digitale VirosPro - 2,75 m",
 "n": "Corda per saltare digitale VirosPro da 2,75 m"
+},
+"0f1e082be329378d": {
+"d": "Orecchini per bambini a marchio SANICO, della linea Kids, con un motivo a coroncina e codice modello K032C. Il soggetto richiama il mondo di principesse e re delle fiabe e si presta a chi ama gli accessori un po' speciali. Materiali e dimensioni non sono indicati: per un bambino è bene controllarli prima dell'uso, in particolare in caso di pelle sensibile, e affidare la scelta a un adulto.",
+"w": "Può far sorridere una bambina che porta già gli orecchini e ha bisogno di tirarsi su, magari durante una convalescenza: la coroncina è un motivo allegro, piccolo da portare anche in viaggio.",
+"t": "In orecc coroncina kids k032c",
+"n": "Orecchini SANICO Kids con coroncina, modello K032C"
 },
 "0f23063ef836c6cb": {
 "d": "Utensile manuale Ferrestock in acciaio cromato, di dimensioni 7,5 x 20 cm, da tenere in officina, in garage o nella cassetta degli attrezzi. Si adatta a diversi dadi e bulloni, ha un'impugnatura studiata per una presa comoda e un sistema di cambio rapido tra le misure. Il formato compatto aiuta a riporlo e a portarlo dove serve. La finitura cromata si pulisce con un panno.",
@@ -1134,10 +1176,17 @@
 "t": "Foot care cerotti callif 71x22mm",
 "n": "Master Aid Foot Care cerotti per calli, 71 x 22 mm"
 },
+"100fe655915a2671": {
+"d": "Il set Mandala Maker di Spirograph aiuta i bambini a creare motivi grafici e mandala usando la cornice e gli appositi componenti. Il gioco unisce disegno e un pizzico di matematica: ruotando gli elementi nascono forme geometriche sempre diverse, con risultati soddisfacenti anche per chi non si sente bravo a disegnare. È facile da usare e adatto ad attività creative in casa.",
+"w": "Un'idea per un bambino creativo che ama colorare e sperimentare: ottiene piccole opere da appendere o regalare e allena la precisione. Adatta a un compleanno o a un pomeriggio di pioggia da riempire senza schermi.",
+"t": "Set Spirograph Mandala Maker",
+"n": "Set Spirograph Mandala Maker per disegnare mandala"
+},
 "1014b3e09e31a330": {
 "d": "Un kit Creative Sprouts per coltivare e decorare un giardino della pizza. Unisce la parte creativa, con la decorazione, e quella di giardinaggio, con la coltivazione. Un'attività da fare insieme per scoprire come crescono le piante. Si decora il giardino a forma di pizza, poi si coltiva: un'attività che unisce disegno e cura delle piante, con un risultato da osservare giorno dopo giorno.",
 "w": "Per un bambino curioso e creativo che ama giardinaggio e cucina, per un compleanno o un'occasione speciale. Un regalo che permette di vedere crescere qualcosa e di sporcarsi un po' le mani.",
-"t": "Creative Sprouts: Giardino della pizza da coltivare e decorare"
+"t": "Creative Sprouts: Giardino della pizza da coltivare e decorare",
+"n": "Kit Creative Sprouts per coltivare un giardino della pizza"
 },
 "10415cd2b9018083": {
 "d": "Cuscino Tippy di Digicom, un dispositivo bluetooth da appoggiare sul seggiolino auto del bambino. Rileva la presenza del piccolo e, con l'app dedicata, memorizza i numeri di emergenza e invia una notifica sullo smartphone se il genitore si allontana lasciando il bambino in auto. È un accessorio pensato per aiutare a non dimenticarlo nel veicolo.",
@@ -1303,10 +1352,17 @@
 "t": "Set di flaconi da viaggio Beaut Co – 6 pezzi",
 "n": "Set di flaconi da viaggio Beaut Co, 6 pezzi"
 },
+"14900ba82fd2da73": {
+"d": "Un mouse da gioco leggero, circa 80 grammi, con scocca nera traforata a nido d'ape e illuminazione RGB. Monta il sensore ottico PixArt 3389 con risoluzione fino a 16.000 dpi e offre 7 pulsanti. Si collega via USB con un cavo lungo 2 metri e misura 6,7 x 12,6 x 3,9 cm. Il peso contenuto aiuta a muoverlo con rapidità durante le partite, mantenendo una buona presa.",
+"w": "Adatto a ragazzi e giovani adulti che giocano al computer: un mouse leggero con tasti in più e luci colorate è un regalo di Natale che finisce subito sulla scrivania.",
+"t": "Mouse da gioco Nordic Gaming Airmaster Ultra Light",
+"n": "Mouse gaming Nordic Gaming Airmaster Ultra Light RGB"
+},
 "14baadf6899a5736": {
 "d": "Separatore per dita di Master Aid, della linea M-aid, in taglia L, pensato per l'alluce. Si inserisce tra l'alluce e il secondo dito per tenerli distanziati e limitare lo sfregamento quando si cammina o si indossano le scarpe. Rientra nei prodotti per il benessere del piede ed è un piccolo ausilio di uso quotidiano, discreto e facile da portare con sé. Prima di sceglierlo conviene verificare la misura, perché questa confezione corrisponde alla taglia L.",
 "w": "È un prodotto per la cura personale, più utile che da regalare. Può avere senso per una persona di famiglia che soffre di fastidi all'alluce e ve ne ha parlato, magari insieme a una crema per i piedi, come gesto di attenzione durante un periodo di recupero.",
-"t": "M-aid separatore dita alluce l"
+"t": "M-aid separatore dita alluce l",
+"n": "Separatore per alluce Master Aid M-aid, taglia L"
 },
 "14d796c4a1508e2c": {
 "d": "Libro di puzzle dedicato a CoComelon, la serie animata amata dai più piccoli. Unisce il piacere di sfogliare un libro a quello di ricomporre le figure, un esercizio che invita a osservare forme e colori e a muovere le dita con attenzione. Sta in una borsa e può accompagnare attese e viaggi. È un'attività da condividere con un adulto, nominando insieme i personaggi e quello che si vede.",
@@ -1325,6 +1381,12 @@
 "w": "Non è il classico regalo da scartare, ma può avere senso per una mamma che lo assume già abitualmente e gradisce un aiuto nella scorta. In caso di dubbi è meglio che chieda al medico o al farmacista.",
 "t": "Magnesio clorur 230 compresse stv",
 "n": "Santiveri cloruro di magnesio, 230 compresse"
+},
+"150ecd0700c3e1ff": {
+"d": "Un assortimento Ferrestock da 38 pezzi per avvitare e fissare durante i lavori di casa e le riparazioni. Comprende punte di vario tipo: a croce nelle serie PH e PZ, piatte, esagonali, quadre e Torx dalla T10 alla T30, con diametri da 4 a 12 mm. Il colore è nero e le dimensioni indicate sono di 3 x 28,5 x 19,5 cm. Avere tanti formati insieme aiuta a trovare subito la misura giusta per ogni vite.",
+"w": "Adatto a chi ama il fai da te o cura il giardino, e a chi sta mettendo su casa nuova: tra mobili da montare e piccole riparazioni, avere molte punte diverse a portata di mano torna utile spesso.",
+"t": "Set di cacciaviti Ferrestock Bit da 38 pezzi",
+"n": "Set cacciaviti e punte Ferrestock, 38 pezzi, nero"
 },
 "154008050ccb734c": {
 "d": "Collare per gatti Hunter KHB Glossy Dots nel colore rosa. Il decoro a pois lucidi lo rende un accessorio elegante oltre che funzionale, quasi come un capo del guardaroba del gatto. Si indossa ogni giorno e si abbina al carattere di chi ama vestire il proprio animale con stile, scegliendo colori che lo facciano risaltare.",
@@ -1367,6 +1429,18 @@
 "t": "Braccialetto Naturale Zcare per Bambini, 1 Pezzo",
 "n": "Braccialetto naturale Z-Care per bambini"
 },
+"15eeb2cc737e9f65": {
+"d": "Un bracciale identificato come Arturo GP, con il codice modello Bjb151. È un accessorio da indossare al polso, da solo oppure insieme ad altri, per completare un abbigliamento quotidiano o un look più curato. La scheda non riporta materiale, lunghezza né colore, quindi è consigliabile osservare con attenzione le immagini e verificare che lo stile sia in linea con i gusti e il polso di chi lo riceverà.",
+"w": "Un accessorio discreto da regalare a chi ama curare i dettagli, per un compleanno o un anniversario: occupa pochissimo spazio in valigia e può accompagnare anche chi viaggia spesso. Meglio conoscerne i gusti.",
+"t": "Bjb151 bracciale arturo gp",
+"n": "Bracciale Arturo GP, modello Bjb151"
+},
+"163c55c58b6959ad": {
+"d": "Un orecchino a marchio SANICO, identificato come modello Queen Jeze GP della serie Bjt399. È un accessorio di bigiotteria o gioielleria da abbinare al proprio stile di tutti i giorni o a un'occasione particolare. Le informazioni disponibili sono essenziali e non specificano materiali, misure o colore: prima di sceglierlo conviene guardare bene le immagini del prodotto, per capire se forma e finitura corrispondono ai gusti di chi lo indosserà.",
+"w": "Può andare bene per un compleanno, un anniversario o San Valentino se chi lo riceve ama gli accessori: un orecchino è un pensiero piccolo, facile da portare anche in viaggio.",
+"t": "Bjt399 orecchino queen jeze gp",
+"n": "Orecchino SANICO Queen Jeze GP, codice modello Bjt399"
+},
 "166a6c34d712d1bd": {
 "d": "Il Klister di SAFETY è un enteroclisma in versione da viaggio, un articolo sanitario da tenere nell'armadietto di casa o da mettere in valigia. Il formato pensato per gli spostamenti lo rende più pratico da riporre rispetto a soluzioni ingombranti. Si tratta di un oggetto di uso personale: per modalità e frequenza di utilizzo è bene seguire le istruzioni del prodotto e il parere del medico o del farmacista.",
 "w": "È un acquisto pratico più che un regalo: può avere senso solo se una persona lo ha chiesto espressamente, per esempio per completare il proprio kit sanitario prima di un viaggio. Per una sorpresa è meglio orientarsi su altro.",
@@ -1383,6 +1457,12 @@
 "w": "Un pensiero adatto a una neomamma, in un momento in cui si cercano comfort e praticità. Più utile che romantico, va scelto con attenzione perché la misura conta, e spesso una persona vicina sa cosa serve davvero.",
 "t": "Ch guaina post parto reg 4",
 "n": "Chicco guaina post parto, versione reg 4"
+},
+"16ac4bc8db8b1507": {
+"d": "Una confezione regalo Dove della collezione Relax con due bagnoschiuma fruttati. I prodotti uniscono la detersione a un'azione nutriente ed emolliente, per lasciare la pelle curata dopo la doccia o il bagno. È un set essenziale e facile da apprezzare, perché entra subito nella routine di ogni giorno e offre un momento di calma al rientro da una giornata piena.",
+"w": "Un regalo sicuro per la mamma o per chi ha appena traslocato: due prodotti per il bagno si usano sicuramente e invitano a prendersi qualche minuto di tranquillità, anche durante una convalescenza.",
+"t": "Set regalo Collezione Bagnoschiuma Dove Relax – 2 pezzi",
+"n": "Cofanetto Dove Relax, due bagnoschiuma per il relax"
 },
 "16bbcccdd5bf7f98": {
 "d": "Guaina per gestanti di colore bianco, in misura 5, appartenente alla categoria dei prodotti sanitari per il comfort. Si tratta di un indumento di sostegno pensato per accompagnare il corpo durante la gravidanza, quando la pancia cresce e il peso può farsi sentire sulla schiena e sul bacino. La scelta del bianco la rende discreta sotto i vestiti chiari. La taglia è indicata dal numero 5, quindi conviene confrontarla con la tabella delle misure prima di scegliere. Si trova tra gli articoli per il comfort e i viaggi.",
@@ -1485,6 +1565,12 @@
 "t": "Medavita Luxviva Post Color Conditioner 150ml - Balsamo Post Colore",
 "n": "Medavita Luxviva balsamo post colore 150 ml"
 },
+"19715685a12858e3": {
+"d": "Un supporto da muro VEVOR in legno di pino massello, di tonalità rosso chiaro, con quattro posti per esporre in ordine fucili da caccia. Le sedi hanno un'imbottitura morbida per limitare i graffi e la portata indicata arriva a 60 kg. Misura 84 x 61 x 14 cm, pesa circa 3,7 kg e si installa in tre passaggi. È un espositore aperto, senza serratura, da collocare secondo le norme di custodia.",
+"w": "Ha senso solo per un cacciatore o un collezionista che detiene regolarmente le armi e desidera esporle in modo ordinato; può piacere anche a chi usa il supporto per repliche.",
+"t": "VEVOR Porta Armi, Supporto a Parete per Armi in Legno, Espositore per Armi Contiene 4 Fucili, Fucili da Caccia, Porta Armi da Parete per Carichi Pesanti da 59.9 kg con Imbottitura Morbida",
+"n": "VEVOR rastrelliera da parete in legno per 4 fucili"
+},
 "19764c06eebfd70a": {
 "d": "Un kit dai toni rosa che riunisce un orologio, due auricolari wireless con la loro custodia decorata e un portachiavi con un simpatico personaggio tridimensionale dalla forma rotonda. Il portachiavi ha un anello metallico da agganciare a chiavi, borse o zaini. L'insieme ha uno stile giocoso, pensato per chi ama gli accessori kawaii, i personaggi di fantasia e gli oggetti da collezionare.",
 "w": "Più adatto a un giovane che ai nonni, a meno che non amino il colore e l'ironia: per compleanno o laurea offre tre accessori coordinati in un colpo solo a chi ascolta musica e adora lo stile kawaii.",
@@ -1535,7 +1621,14 @@
 "1ad500ffb44d4155": {
 "d": "Una valigia Alexluca nera, alta 68 cm: la taglia media, quella che va in stiva e che di solito basta per una settimana di vacanza o per un viaggio di lavoro un po' più lungo. Il nero è la scelta più semplice in fatto di bagagli, perché sta bene con tutto e non passa di moda. Della valigia conosciamo marchio, colore e misura; per materiali e dettagli interni conviene guardare la scheda completa del negozio.",
 "w": "Per chi va in pensione e ha finalmente tempo per i viaggi rimandati, una valigia è un regalo che dice: adesso parti. Va bene anche per un viaggiatore abituale che ha il trolley ormai consumato, magari come regalo di gruppo tra colleghi o familiari.",
-"t": "Valigia Alexluca nera 68 cm"
+"t": "Valigia Alexluca nera 68 cm",
+"n": "Valigia media Alexluca nera da 68 cm"
+},
+"1ad6126fd5df0ae6": {
+"d": "Il modello Nelson di OBEY è un jeans da uomo in cotone al 100%, con gamba dritta e vestibilità comoda. Il denim ha un colore blu sfumato con lavaggio indaco, chiusura a bottoni, taglio classico a cinque tasche ed etichetta in cuoio con il logo sul retro in vita. L'apertura della gamba è di 19,5 pollici. Come riferimento, il modello fotografato è alto 1,83 m e porta la taglia 33.",
+"w": "Per un uomo che ama lo street style e le linee rilassate è un capo da mettere spesso, adatto a compleanno o Natale. Conviene conoscere la sua taglia prima di sceglierlo.",
+"t": "OBEY - Pantalone Uomo Blu",
+"n": "Jeans uomo OBEY Nelson a gamba dritta, lavaggio indaco"
 },
 "1ad743d88b34ff52": {
 "d": "Queste cuffie Bluetooth portano il nome Bontempi, marchio legato alla musica e agli strumenti per i più piccoli. Il collegamento senza fili permette di ascoltare canzoni e storie da un dispositivo compatibile senza cavi che si impigliano tra mani, giochi e cinture. Sono un accessorio utile in camera per i momenti tranquilli e anche in viaggio, quando il tragitto in auto o in treno sembra non finire mai e serve qualcosa da ascoltare.",
@@ -1684,7 +1777,14 @@
 "1e598ab2056c7bd0": {
 "d": "La Mystery Box è una scatola a sorpresa che contiene un assortimento di prodotti vari: oggetti di design, articoli per la casa, gadget per la cucina e per lo smartphone, orologi. Il contenuto non è noto in anticipo, ed è proprio questo il gioco. Viene presentata come una simpatica idea regalo, preparata in Italia, e si adatta a chi ama aprire un pacco senza sapere cosa troverà.",
 "w": "Adatta a chi ama le sorprese e non ha esigenze precise, per esempio come regalo per una casa nuova. Poiché il contenuto è casuale, funziona meglio con persone curiose e di buon umore che con chi desidera un oggetto specifico. Un regalo giocoso per giovani adulti e adulti.",
-"t": "Mystery Box – Scatola a Sorpresa con Prodotti di vario tipo"
+"t": "Mystery Box – Scatola a Sorpresa con Prodotti di vario tipo",
+"n": "Mystery Box, scatola a sorpresa con oggetti assortiti"
+},
+"1e8ac822185ff23d": {
+"d": "Una struttura geometrica VEVOR che unisce arrampicata e scivolo, per bambini dai 3 ai 9 anni. Il telaio è in acciaio zincato con verniciatura a polvere colorata, lo scivolo è in PP e tessuto Oxford, e il carico massimo dichiarato è di 272 kg, con posto per due o tre bambini insieme. Misura 183 x 244 x 91,5 cm, pesa circa 21 kg e si può montare in giardino oppure in un ambiente interno spazioso.",
+"w": "Un regalo importante per bambini pieni di energia: arrampicarsi e scivolare li tiene in movimento, anche in compagnia di fratelli o amici. Serve però avere lo spazio giusto in casa o in giardino.",
+"t": "VEVOR Cupola da Arrampicata Geometrica per Bambini da 3 a 9 Anni, Arrampicatoio a Cupola 244 cm con Scivolo, Supporta 272 kg, con Maniglia da Arrampicata, Parco Giochi per Interni ed Esterni,",
+"n": "Cupola da arrampicata VEVOR 244 cm con scivolo per bambini"
 },
 "1e9e42a177ca95c2": {
 "d": "Una cornice per foto 4x6 della collezione Disney Magical Beginnings, con Winnie the Pooh e Pimpi. Serve a conservare un ricordo importante con uno stile Disney tenero e classico, in una forma decorativa per la cameretta o per un mobile. Contiene una sola foto nel formato 4x6 pollici, quindi va scelta con cura. Può stare su una mensola o sul comodino e dà un tocco dolce a qualsiasi stanza.",
@@ -1711,7 +1811,8 @@
 "1f1a2e9ac3e907db": {
 "d": "Kaloo Choo Nino Fox è un orsacchiotto con look da volpe, alto 14 cm. È un peluche morbido e coccoloso, pensato come primo compagno per i più piccoli che iniziano a scoprire il mondo. Le dimensioni contenute lo rendono facile da tenere in mano, da portare nel passeggino o da appoggiare nella culla. Può diventare il peluche di fiducia per le ore di gioco e di coccole.",
 "w": "Un regalo da neonato dolce e semplice, perfetto per una nascita o un baby shower. Piace ai genitori per la scelta di una marca nota e ai bambini per la morbidezza, e le dimensioni sono giuste per le manine più piccole.",
-"t": "Kaloo Choo Nino Orsacchiotto volpe - 14 cm"
+"t": "Kaloo Choo Nino Orsacchiotto volpe - 14 cm",
+"n": "Peluche volpe Kaloo Choo Nino per i più piccoli, 14 cm"
 },
 "1f1aa0266bb49869": {
 "d": "Il cuscino DreamGenii è un accessorio pensato per la gravidanza e per l'allattamento, nel colore beige melange. Fa parte della categoria salute e benessere e serve a stare comode durante il riposo e nei momenti in cui si allatta. Il tessuto melange e la tinta neutra si abbinano bene con l'arredamento della camera. È un oggetto utile per le future mamme e per le neomamme, che lo possono tenere sul letto o sul divano.",
@@ -1729,6 +1830,18 @@
 "d": "Una piccola fresa ricaricabile via USB per la cura delle unghie a casa. Serve a modellare, limare, levigare, lucidare e pulire, con risultati simili a quelli di un salone. Viene fornita con diversi accessori per le varie fasi della manicure e della pedicure. La dimensione ridotta la rende facile da riporre o da portare con sé.",
 "w": "Per chi ama curarsi le mani da sola senza andare in istituto, o per chi apprezza i gadget di bellezza. Un regalo di compleanno o di Natale utile per un'amica, una sorella o la mamma che ama le unghie curate.",
 "t": "Flawless Salon Nail Mini Fresa Ricaricabile Usb per Unghie Manicure Tocco Finale"
+},
+"1f43771c27176403": {
+"d": "Il modello Seoul di Don The Fuller è un jeans in denim blu medio elasticizzato, che mantiene la forma e ha un taglio moderno e proporzionato. Le baffature frontali e le carteggiature eseguite a mano lungo la gamba creano profondità e un effetto vissuto naturale. Lo completano la salpa in pelle e la metalleria con logo. Taglia 31. Si abbina facilmente a camicie, maglie e sneakers.",
+"w": "Per una laurea, la pensione o per ringraziare qualcuno di vicino, è un capo da indossare spesso, adatto a chi apprezza il denim lavorato artigianalmente. Serve conoscere bene la taglia e i gusti di chi lo riceve.",
+"t": "Jeans Seoul Denim Blu Carteggiato - 31",
+"n": "Jeans Don The Fuller Seoul in denim blu carteggiato, taglia 31"
+},
+"1fd4042e80640318": {
+"d": "Sanex Active Control è un deodorante spray antitraspirante in formato da 200 ml, pensato per la routine quotidiana. Aiuta a controllare il sudore e a mantenere una sensazione di freschezza durante la giornata, al lavoro, nel tempo libero o dopo la doccia in palestra. La bomboletta si applica in pochi secondi. Il formato da 200 ml si tiene comodamente sia in bagno sia nel borsone sportivo.",
+"w": "Da solo è un pensiero molto quotidiano, più adatto a completare un cestino per lui che a fare da regalo principale. Insieme ad altri prodotti per la cura personale può far comodo al fidanzato sportivo o sempre di corsa.",
+"t": "Deodorante spray antitraspirante Sanex Active Control – 200 ml",
+"n": "Deodorante antitraspirante spray Sanex Active Control 200 ml"
 },
 "1fed8afd57b4dd21": {
 "d": "Cuscino per la gravidanza e l'allattamento DreamGenii nel colore beige melange. Appartiene ai prodotti di sostegno per il benessere della donna e serve a trovare una posizione più comoda per dormire e riposare durante l'attesa, e poi per sostenere il bambino durante l'allattamento. Si può appoggiare sul letto o sul divano e usare a casa nei momenti di relax. Il colore beige melange si abbina facilmente all'arredamento della camera da letto e non stanca nel tempo.",
@@ -1751,7 +1864,8 @@
 "20dcc21cee5fb80c": {
 "d": "Puzzle Ravensburger da 100 pezzi in formato XXL dedicato a Batman, con pezzi più grandi pensati per le mani dei più piccoli. Si assembla con calma, tassello dopo tassello, fino a far comparire l'immagine del supereroe. È un passatempo tranquillo che allena la pazienza e può diventare un piccolo pezzo da collezione per chi segue le avventure di Batman.",
 "w": "Adatto a un bambino fan dei supereroi, per un compleanno o sotto l'albero di Natale. Il numero contenuto di pezzi lo rende alla portata dei più piccoli, e si può comporre anche insieme a un genitore.",
-"t": "Puzzle Ravensburger Batman XXL - 100 pezzi"
+"t": "Puzzle Ravensburger Batman XXL - 100 pezzi",
+"n": "Puzzle Ravensburger Batman con 100 pezzi XXL"
 },
 "20fd8d5f0b7375f7": {
 "d": "Brow Grip di W7 è un gel fissante per sopracciglia in formato da 13,5 g. Serve a tenere in posizione i peli dopo averli pettinati, così la forma scelta resta ordinata più a lungo. Si può usare da solo per un aspetto naturale oppure come ultimo passaggio dopo matita o polvere. È un prodotto piccolo e leggero, facile da tenere nel beauty case o in borsa per i ritocchi.",
@@ -1796,7 +1910,8 @@
 "22562526d82caca4": {
 "d": "Il set regalo Old Spice Epic Legend da uomo comprende 2 pezzi con la fragranza Epic Legend, marchio storico di cura maschile. È proposto come idea regalo di profumeria, con una confezione pensata per essere donata senza altro. Rientra tra i prodotti di cura personale maschile, con una linea classica e riconoscibile.",
 "w": "Un regalo semplice per un uomo che ama i prodotti di cura personale classici, per un compleanno o a Natale. Va bene per un fidanzato, un padre o un collega, quando si vuole un pensiero sicuro e senza troppi rischi.",
-"t": "Set Regalo Old Spice Epic Legend da Uomo – 2 Pezzi"
+"t": "Set Regalo Old Spice Epic Legend da Uomo – 2 Pezzi",
+"n": "Confezione uomo Old Spice Epic Legend da 2 pezzi"
 },
 "22aef2f30b9158ed": {
 "d": "Zainetto azzurro per l'asilo e il tempo libero, con un peluche a forma di gatto inserito sulla parte frontale. Il peluche è molto morbido e fa da compagno di avventure per il bambino. Le dimensioni ridotte lo rendono adatto ai più piccoli, che possono portare con sé merenda, fazzoletti e un giocattolo preferito.",
@@ -1815,6 +1930,12 @@
 "w": "Un regalo per chi tiene all'auto e ama sistemarla da sé, come un appassionato di motori o di fai da te. Da regalare a un compleanno, ma solo se si sa che il modello H11 corrisponde alla sua macchina.",
 "t": "Lampadine Xenon5000 H11 12V",
 "n": "Ring Xenon5000 H11, coppia di lampadine 12 V 55 W"
+},
+"234c8c40e3f00a0c": {
+"d": "Una confezione regalo di Bomb Cosmetics a tema natalizio, a forma di cracker festivo decorato con un pinguino, che contiene una bomba da bagno. È un piccolo prodotto per la cura del corpo, con un'azione detergente ed esfoliante, da sciogliere nella vasca quando si ha voglia di staccare. L'aspetto allegro la rende adatta al periodo delle feste, anche come pensiero da mettere sotto l'albero.",
+"w": "Perfetto per una donna che apprezza un bagno rilassante: è un regalino già festoso, adatto alla mamma, a chi ha appena traslocato o a chi ha bisogno di coccole durante una convalescenza.",
+"t": "Bomb Cosmetics Festive Penguin Christmas Cracker Set regalo con bomba da bagno",
+"n": "Cracker natalizio Bomb Cosmetics Pinguino con bomba da bagno"
 },
 "23bd4c699cdd701c": {
 "d": "Set creativo di Creative Sprouts che unisce giardinaggio e decorazione sul tema della pizza: l'idea è coltivare piantine legate alla pizza e personalizzare il proprio piccolo orto con il colore. È un'attività che richiede un po' di pazienza, perché dopo la parte artistica si segue la crescita giorno per giorno. Con l'aiuto di un adulto diventa un modo concreto per avvicinare i bambini a semi, acqua e luce.",
@@ -1940,10 +2061,22 @@
 "w": "Un regalo estivo per bambini che amano l'acqua e giocare all'aperto. Non è un classico regalo di Natale, ma può farsi apprezzare in anticipo in vista dell'estate. Serve un po' di spazio fuori casa e un adulto che sorvegli.",
 "t": "Piscina gonfiabile Swim Essentials in stile mimetico 100 cm"
 },
+"27bf88290737261d": {
+"d": "Un set Medavita della linea Puroxine, pensato per affrontare la forfora, sia secca sia grassa, con una routine in quattro passaggi. Tra i prodotti inclusi c'è lo shampoo antiforfora nel formato da 1000 ml, che deterge il cuoio capelluto e aiuta a rimuovere le squame visibili. L'obiettivo del trattamento è purificare, idratare, proteggere e riequilibrare la cute, seguendo un protocollo di impostazione professionale da continuare a casa.",
+"w": "È un regalo molto personale, quindi va scelto solo per chi ha chiesto apertamente un rimedio per la forfora: in quel caso riceve una routine completa con un formato grande di shampoo.",
+"t": "Medavita Puroxine Trattamento Completo Antiforfora - Routine per eliminare Forfora secca e grassa",
+"n": "Medavita Puroxine, trattamento antiforfora completo in 4 fasi"
+},
 "28385b5390bd2d65": {
 "d": "Lo zaino Xiaomi Mi in verde menta unisce stile e praticità e può servire sia per la scuola sia per brevi viaggi. La capienza è di 10 litri, una misura contenuta pensata per portare lo stretto necessario, come quaderni, un pranzo leggero o una giacchetta. Il colore chiaro e fresco lo rende facile da riconoscere. Per via delle dimensioni è adatto a un uso quotidiano leggero, più che a una gita lunga.",
 "w": "Adatto a un bambino o a un ragazzo che va a scuola, o a chi cerca uno zainetto leggero per gite e passeggiate all'aperto. Un regalo pratico per l'inizio dell'anno scolastico o per un compleanno, con un colore che piace a chi ama uno stile moderno.",
 "t": "Zaino Xiaomi Mi verde menta"
+},
+"286c0777fbc1d0c0": {
+"d": "Stivaletti dalla linea robusta e alla moda della collezione Cool Kids di Perletti. Sono realizzati in EVA priva di sostanze tossiche, con una suola molto leggera e antiscivolo che aiuta a muoversi su terreni bagnati e fangosi. Il bordo riflettente rende i bambini più visibili anche con poca luce. Per pulirli bastano spugna e sapone. La gamma prevede quattro colori e quattro taglie.",
+"w": "Un regalo pratico per un bambino che vuole sentirsi alla moda e non rinuncia alle pozzanghere: tengono bene sul bagnato, si lavano in un attimo e il dettaglio riflettente tranquillizza i genitori.",
+"t": "Stivaletti Chunky con Bordo Catarifrangente",
+"n": "Stivaletti da bambino Perletti Cool Kids con catarifrangente"
 },
 "2883aecd2c9e8f47": {
 "d": "Un lettore multimediale da collegare al televisore, con sistema Android TV, immagini in 4K Ultra HD e supporto a HDR, HDR10+ e Dolby Vision. Il telecomando incluso ha tasti dedicati anche per TV e soundbar compatibili. Dà accesso a servizi come YouTube, Netflix, Prime Video, RaiPlay e Disney+, alcuni dei quali richiedono un abbonamento separato. La memoria indicata è di 16 GB più 256 GB.",
@@ -2002,7 +2135,8 @@
 "2acfe0aa9117b322": {
 "d": "Un piccolo flauto lungo 14 cm della linea Fun Toys, venduto singolarmente e in modelli assortiti, quindi il colore o la grafica possono variare. Rientra tra i giocattoli musicali e creativi pensati per i più piccoli, che possono provare a soffiare, scoprire i suoni e accompagnare i primi giochi con la musica. È un oggetto leggero da portare in tasca o nello zaino.",
 "w": "Un pensiero semplice per un bambino curioso di musica, utile come regalino per una festa o per completare un altro dono. Può anche accendere la passione per uno strumento vero, e l'artista in erba lo apprezzerà.",
-"t": "Fun Toys: flauto assortito da 14 cm – 1 pz"
+"t": "Fun Toys: flauto assortito da 14 cm – 1 pz",
+"n": "Flauto giocattolo Fun Toys da 14 cm, modelli assortiti"
 },
 "2ad3b3c5da3a5f04": {
 "d": "Questo ombrello lungo Perletti ha una struttura in fibra di vetro, leggera e flessibile: sotto le raffiche si piega e torna in forma senza spezzarsi. Il manico curvo offre una presa sicura e permette di appenderlo al braccio o allo schienale di una sedia. Un profilo sottile a contrasto sul bordo dà carattere a un disegno in tinta unita, e il tessuto ad asciugatura rapida limita le gocce in ingresso. È proposto in grigio, blu e nero.",
@@ -2019,7 +2153,8 @@
 "2b37c40b48518614": {
 "d": "Borsello a tracolla con uno speaker Bluetooth integrato nella parte frontale, circondato da un anello luminoso RGB multicolore. Collegando lo smartphone via Bluetooth si ascolta la musica senza portare una cassa a parte, mentre la struttura compatta contiene gli oggetti essenziali al posto di uno zaino. La tracolla è regolabile, per passeggiate, viaggi e giornate al mare.",
 "w": "Adatto a un ragazzo o a un uomo che ama musica e tecnologia e si muove spesso, per compleanno o Natale. Mette insieme accessorio e cassa in un solo oggetto, utile in viaggio o per chi cambia casa.",
-"t": "Borsello a Tracolla con Speaker Bluetooth Integrato e Luci RGB – Zaino Monospalla Regolabile con Altoparlante, Borsa Crossbody Uomo per Viaggio, Mare e Tempo Libero"
+"t": "Borsello a Tracolla con Speaker Bluetooth Integrato e Luci RGB – Zaino Monospalla Regolabile con Altoparlante, Borsa Crossbody Uomo per Viaggio, Mare e Tempo Libero",
+"n": "Borsello a tracolla con speaker Bluetooth e luci RGB"
 },
 "2b4ae649defd2137": {
 "d": "Un apparecchio Tristar modello WK-1335 con capacità di 1,5 litri, proposto nella categoria caffè e tè per la cucina. Il marchio è conosciuto per gli elettrodomestici di casa, e la capacità media lo rende adatto a una persona o a una coppia. Un accessorio semplice, senza troppe pretese, che trova posto in ogni cucina. Il modello è identificato dal codice WK-1335, utile da controllare se si vuole essere sicuri della scelta prima di acquistare.",
@@ -2128,7 +2263,8 @@
 "2f06278e71342205": {
 "d": "Set regalo di Calvin Klein CK One, composto da un profumo Eau de Parfum da 200 ml e da una lozione per il corpo da 200 ml. CK One è una fragranza famosa, e questo cofanetto permette di avere insieme profumo e crema in formati abbondanti. È presentato come confezione regalo, quindi pronto da consegnare. Una scelta classica per chi vuole un profumo senza troppe sorprese, di facile gestione.",
 "w": "Un regalo sicuro per un uomo che usa profumi freschi e semplici. Adatto a un compleanno, a Natale o a San Valentino, e il cofanetto fa subito bella figura senza bisogno di altra carta, quindi è comodo se si è di fretta.",
-"t": "Calvin Klein CK One Set regalo - Profumo EDP 200 ml e lozione per il corpo 200 ml"
+"t": "Calvin Klein CK One Set regalo - Profumo EDP 200 ml e lozione per il corpo 200 ml",
+"n": "Cofanetto Calvin Klein CK One: EDP e lozione da 200 ml"
 },
 "2f1da9f4ccd04f84": {
 "d": "Un orsetto alto 25 cm composto a mano con oltre 250 rose artificiali, nella tonalità pesca. Le roselline, ravvicinate una all'altra, disegnano la sagoma del peluche e creano un effetto morbido e decorativo, con un profumo delicato. Non richiede acqua né cure come un mazzo vero e resta in mostra su una mensola, un comodino o una scrivania come ricordo dell'occasione per cui è stato donato.",
@@ -2147,6 +2283,12 @@
 "w": "Per l'appassionato di fai da te che ama lavorare con le mani in garage o sta sistemando la casa nuova. È un regalo pratico, adatto anche a chi va in pensione e ha finalmente tempo per il laboratorio: un attrezzo di marca fa sempre piacere.",
 "t": "Stanley FatMax 0-16-259 Scalpello da 20 mm",
 "n": "Scalpello Stanley FatMax 0-16-259 da 20 mm"
+},
+"2fa6778c0e89ea14": {
+"d": "Questo monopattino freestyle VEVOR è pensato per imparare e praticare le acrobazie, e si rivolge a bambini, adolescenti e adulti. Ha una pedana leggera in alluminio, ruote silenziose in PU da 100 mm e cuscinetti ABEC-9 per scorrere con fluidità. Misura 678 x 544 x 812 mm, pesa circa 3,7 kg e si monta facilmente. La struttura completa è pronta per esercitarsi su strada o in pista.",
+"w": "A Natale farà felice un ragazzo o un bambino che ha voglia di muoversi e provare i primi trick allo skate park. È indicato per chi comincia, meglio se accompagnato da casco e protezioni.",
+"t": "VEVOR Monopattino Acrobatico 678 x 544 x 812 mm Monopattino Completo per Acrobazie per Bambini, Adolescenti, Adulti, Dotata di Ruote PU Silenziose 100 mm Ponte in Alluminio Leggero, Cuscinetti ABEC-9",
+"n": "Monopattino acrobatico VEVOR con ruote da 100 mm e cuscinetti ABEC-9"
 },
 "3027e4b1ef212451": {
 "d": "Questo cavo multifunzione 3 in 1 riunisce in un solo accessorio i connettori USB Type-C e Lightning e un caricatore magnetico rotondo per smartwatch compatibili. Arriva con un adattatore USB-A e supporta una potenza fino a 100 W. Il rivestimento è nero e intrecciato. L'idea è ridurre il numero di cavi da portare nella borsa, sulla scrivania o in viaggio, caricando telefono, altri dispositivi e orologio con un solo cavo.",
@@ -2248,10 +2390,22 @@
 "t": "Medavita Hairchitecture Set Shampoo e Crema gel corporizzante - Routine per capelli fini",
 "n": "Set Medavita Hairchitecture shampoo e crema gel capelli fini"
 },
+"337e3317ff2ad6a9": {
+"d": "Questa sega circolare cordless 88VF arriva in kit con due batterie e il caricatore. Senza cavo si usa in garage, in giardino, in officina o in cantiere con libertà di movimento. L'inclinazione regolabile da 0 a 45 gradi consente tagli diritti e angolati, mentre l'impugnatura ergonomica antiscivolo e le dimensioni compatte ne facilitano il controllo. È indicata sia per la casa sia per l'uso professionale.",
+"w": "Per chi ha appena cambiato casa e ha mensole, pavimenti o staccionate da sistemare, è un regalo pratico. Un appassionato di fai da te o di giardinaggio apprezzerà la seconda batteria, che evita di fermarsi a metà lavoro.",
+"t": "Sega Circolare Cordless 88VF con 2 Batterie e Caricatore – Taglio Preciso e Libertà di Movimento",
+"n": "Sega circolare a batteria 88VF con 2 batterie e caricatore"
+},
 "33c9ae286fce312b": {
 "d": "Drone quadricottero Leovin LE-J05 dotato di fotocamera WiFi, che si collega al telefono e trasmette il video in diretta. È indicato per i bambini e per chi si avvicina per la prima volta al volo con i droni. Oltre a riprendere immagini dall'alto, è soprattutto un gioco divertente da provare nel giardino o in uno spazio aperto.",
 "w": "Un regalo per un ragazzino curioso di tecnologia che vuole provare il volo con un drone semplice. Si adatta a un compleanno o a Natale, meglio con un adulto vicino alle prime prove.",
 "t": "Leovin Drone LE-J05 Elicottero Scelta Migliore per Bambini e Principianti"
+},
+"33ecc54516569895": {
+"d": "La macchina VEVOR produce fiocchi di neve artificiale per feste e allestimenti, sia all'interno sia all'esterno. Da 1500 W, si può tenere con la maniglia, appoggiare o appendere, e ha un serbatoio da 5 litri. Il telecomando è incluso e la ventola è regolabile. La neve arriva fino a circa 4,8 metri, con una copertura dichiarata di 20 m². Colore nero, peso 6,7 kg.",
+"w": "A Natale porta l'atmosfera della nevicata in giardino o in salotto, per la gioia di chi ama organizzare feste e decorare la casa. Può essere anche un originale regalo per una casa nuova, da usare già per il primo brindisi.",
+"t": "VEVOR Macchina per Neve Artificiale, Macchina per Neve Artificiale Portatile/Sospesa da 1500 W, Produzione di Fiocchi di Neve con Maniglia Portatile, Esterno e Interno per Feste, Decorazioni",
+"n": "Macchina per neve artificiale VEVOR 1500 W portatile o sospesa"
 },
 "3412dd366d4109ab": {
 "d": "Una pasta appetibile in siringa da 72 grammi della linea Therapet, proposta tra i prodotti per animali, in particolare per gatti e cani. Il formato in siringa rende facile la somministrazione e la dose si controlla con precisione. È un prodotto di cura per l'animale, non un gioco, da usare secondo le indicazioni riportate sulla confezione. La siringa permette di dosare il prodotto senza sporcare, e il marchio Therapet si trova nel settore degli animali domestici.",
@@ -2348,7 +2502,14 @@
 "37185e651fe374c8": {
 "d": "Parka lungo da donna della linea Arctic di Save the Duck, in bianco, con una trapuntatura che allunga la silhouette. È realizzato in poliestere riciclato con imbottitura Recycled Plumtech® animal free, pensata per isolare dal freddo senza appesantire. La zip a doppio cursore ha una patta contro il vento, le tasche laterali tengono le mani al caldo, i polsini interni in maglia fermano le correnti d'aria e il cappuccio ripara ancora di più. Questa versione è in taglia M.",
 "w": "Un regalo di Natale o di compleanno molto concreto per la fidanzata, la moglie o la mamma che soffre il freddo: unisce calore e un taglio elegante. Va bene anche per San Valentino, purché si conosca la taglia, qui la M.",
-"t": "Parka Donna Bethany - Linea Arctic bianco - M"
+"t": "Parka Donna Bethany - Linea Arctic bianco - M",
+"n": "Parka lungo da donna Save the Duck Bethany bianco, taglia M"
+},
+"37526f1567f23961": {
+"d": "Queste sneakers di ispirazione trail nascono dalla collaborazione tra Twinset e Fessura. La tomaia in tessuto color ghiaccio ha inserti in suede e dettagli laminati, con logo lettering sul lato. Il fondo chunky in gomma è alto 5 cm e dà carattere alla linea. Il modello proposto è il numero 39. La composizione dichiarata è in poliestere e poliuretano, con suola interamente in gomma, per un modello sportivo e riconoscibile.",
+"w": "Per un compleanno o per Natale piaceranno a chi ama camminare all'aria aperta senza rinunciare allo stile. Il fondo pronunciato e i riflessi laminati le rendono adatte anche in città, purché si conosca il numero giusto.",
+"t": "Sneakers running Fessura ghiaccio - 39",
+"n": "Sneakers trail running Twinset per Fessura color ghiaccio, numero 39"
 },
 "378d27f8a21c4b90": {
 "d": "Kaloo Choo Nino Fox è un orsacchiotto con il tema della volpe, alto 14 cm, della serie Choo di Kaloo. È un peluche morbido e coccoloso, pensato come compagno per i più piccoli che scoprono il mondo e amano le coccole. Misura 11 x 8 x 14 cm ed è presentato come regalo per baby shower, compleanni e altre occasioni speciali.",
@@ -2442,7 +2603,8 @@
 "3aca77341cd30c56": {
 "d": "Un cavatappi Vacu Vin dal design elegante, pensato per aprire le bottiglie di vino chiuse con tappo di sughero. Il funzionamento è molto semplice e si adatta a tutte le bottiglie di questo tipo, senza bisogno di troppa forza o di tecnica. È un accessorio piccolo, che trova posto in un cassetto della cucina o in valigia per un picnic.",
 "w": "Un regalo azzeccato per chi apprezza il vino e riceve spesso ospiti, specialmente se ha già tutto. Funziona per un anniversario, un grazie o un pensiero di Natale per un uomo appassionato di buona tavola.",
-"t": "Vacu Cavatappi"
+"t": "Vacu Cavatappi",
+"n": "Cavatappi Vacu Vin per bottiglie con tappo di sughero"
 },
 "3b10ea2e8164a52c": {
 "d": "Il set Elevate di Joseph Joseph comprende tre coltelli di misure e colori diversi: un coltello da chef, uno da cucina e uno multiuso. Le lame in acciaio inossidabile sono affilate e tagliano con precisione frutta e verdura, mentre i manici ergonomici offrono una presa salda. La particolarità è la funzione di sollevamento, che tiene la lama staccata dal piano quando il coltello viene appoggiato, così resta più pulita. I colori diversi aiutano a distinguere i coltelli e a evitare di mescolare i cibi.",
@@ -2700,7 +2862,8 @@
 "430e4dbe64388f93": {
 "d": "Cuffie antirumore Baby Ear per bambini da 0 a 8 anni, con riduzione del rumore fino a 25 dB. Hanno una fascia elastica regolabile che non stringe la testa, un design leggero e pieghevole e vanno bene per concerti, eventi sportivi, fuochi d'artificio, viaggi in aereo e luoghi affollati. Aiutano il bambino a restare calmo e a riposare.",
 "w": "Un regalo molto utile per genitori di un neonato o di un bambino piccolo, adatto a una nascita. Piace a famiglie che amano la musica dal vivo o viaggiano spesso e vogliono proteggere l'udito dei più piccoli.",
-"t": "Cuffie Antirumore per Bambini 0-8 Anni con Fascia Elastica Regolabile – Protezione Udito 25dB, Pieghevoli con Custodia"
+"t": "Cuffie Antirumore per Bambini 0-8 Anni con Fascia Elastica Regolabile – Protezione Udito 25dB, Pieghevoli con Custodia",
+"n": "Cuffie antirumore per bambini da 0 a 8 anni, 25 dB"
 },
 "43563a724c2f8226": {
 "d": "Una medusa giocattolo di colore arancione, con un viso espressivo, grandi occhi e occhiali neri, cuffie laterali luminose e tentacoli flessibili. Grazie al sistema Bump & Go si sposta da sola sulle superfici piane e cambia direzione quando incontra un ostacolo. Le luci LED multicolore si accendono nelle cuffie e nella parte inferiore, mentre l'altoparlante integrato riproduce melodie allegre. È un giocattolo che unisce movimento, musica e luci per animare una stanza.",
@@ -2757,7 +2920,8 @@
 "445591372dfe5941": {
 "d": "Una paletta a pinza lunga 38,5 cm pensata per raccogliere gli escrementi di cani e gatti senza toccarli. Ha un deposito per i rifiuti e si può coprire con una busta per rimuovere tutto in modo rapido e pulito. Le maniglie sono in plastica, leggere e resistenti, e il manico lungo permette di lavorare senza chinarsi troppo. Si usa in giardino, in strada o durante la passeggiata quotidiana e aiuta a tenere pulito l'ambiente.",
 "w": "Un regalo molto pratico per chi ha un cane o un gatto, magari dopo un trasloco o l'arrivo di un nuovo animale in casa. Non è un dono romantico, ma è proprio il genere di piccolo aiuto che chi vive con un animale usa ogni giorno.",
-"t": "Paletta a forma di pinza, con deposito per escrementi, lunghezza 38,5 cm ideale per cani e gatti"
+"t": "Paletta a forma di pinza, con deposito per escrementi, lunghezza 38,5 cm ideale per cani e gatti",
+"n": "Paletta a pinza per bisogni di cani e gatti, 38,5 cm"
 },
 "44d809e833a19a9f": {
 "d": "Coperta lavorata a maglia di Silvercloud in morbido cotone 100%, con trama fine e un motivo di pecorelle addormentate nei toni del grigio, bianco e turchese. Misura 70 x 90 cm, una grandezza comoda per la culla, il seggiolino auto o le coccole sul divano. È presentata in una bella confezione, già adatta da donare. La si può portare anche in passeggino.",
@@ -2901,7 +3065,8 @@
 "4a4c9cf78964351d": {
 "d": "Sapone liquido per le mani antibatterico Certex con tea tree e aloe vera, in flacone da 500 ml. Il formato grande è pensato per essere usato a lungo in bagno o in cucina, con ricariche meno frequenti. L'associazione tra tea tree e aloe vera lo rende un classico sapone di uso quotidiano per la casa. Il flacone da mezzo litro è comodo da tenere a casa, accanto al lavello.",
 "w": "Un pensiero molto pratico per una casa nuova o per chi sta organizzando il proprio spazio. Non è un regalo emozionante, ma può accompagnare altri prodotti per la casa ed essere utile a chiunque si occupi dell'igiene in famiglia.",
-"t": "Sapone per le mani antibatterico Certex al tea tree e aloe vera - 500 ml"
+"t": "Sapone per le mani antibatterico Certex al tea tree e aloe vera - 500 ml",
+"n": "Sapone mani antibatterico Certex tea tree e aloe, 500 ml"
 },
 "4a97f6736eec3e9f": {
 "d": "Palla di neve natalizia di Three Kings con Babbo Natale all'interno, alta 10 cm, con luci a LED e melodia. Appartiene alla categoria delle decorazioni di Natale per la casa e si appoggia su una mensola o sul tavolo delle feste per portare un po' di atmosfera. Ricorda le classiche palle di neve, ma con il tocco di luce e musica in più.",
@@ -2946,7 +3111,8 @@
 "4b9b06cdea36b83e": {
 "d": "Cuffie per bambini Planet Buddies con Noah la balena, in toni di blu con piccole bolle bianche sull'archetto. L'archetto è regolabile e ha un rivestimento in silicone per proteggere dagli urti. Il design è pratico e colorato, pensato per i bambini che ascoltano musica, storie o cartoni, anche durante gli spostamenti.",
 "w": "Un regalo simpatico per un bambino che ama la musica e viaggia spesso in auto o in aereo. Piace ai più piccoli per la balena, ai genitori per la praticità, ed è adatto a un compleanno o a Natale.",
-"t": "Cuffie Planet Buddies Noah la balena"
+"t": "Cuffie Planet Buddies Noah la balena",
+"n": "Cuffie per bambini Planet Buddies Noah la balena"
 },
 "4bc8775a17bbb3eb": {
 "d": "Un organizer da posizionare sul bracciolo dell'auto, con scomparti indipendenti: uno più ampio per fazzoletti e snack, uno più piccolo per occhiali, telefono e portafoglio. Include anche due portabicchieri pieghevoli, che si aprono quando servono e si ripiegano quando non servono. Si adatta agli interni di auto e camion e aiuta a tenere in ordine gli oggetti durante i tragitti.",
@@ -3000,6 +3166,12 @@
 "t": "Faith In Nature Shampoo al cocco - 400 ml",
 "n": "Shampoo al cocco Faith In Nature da 400 ml"
 },
+"4e468b2a4c220e46": {
+"d": "La confezione Gentleman di Old Spice riunisce due prodotti per la cura personale maschile nella linea Captain. È un set pronto da regalare, firmato da un marchio molto conosciuto nel mondo della profumazione e dell'igiene maschile, pratico da tenere in bagno o da infilare nella borsa della palestra per rinfrescarsi ogni giorno. La presentazione in coppia evita di dover scegliere i singoli articoli uno per uno.",
+"w": "Un regalo semplice per il fidanzato, da affiancare a un altro pensiero a San Valentino, Natale o per il compleanno. Va bene per chi apprezza i prodotti che si usano davvero e tiene a profumare di pulito.",
+"t": "Set Regalo Old Spice Gentleman Captain da Uomo – 2 Pezzi",
+"n": "Confezione regalo uomo Old Spice Captain, 2 prodotti"
+},
 "4ee6c153d1113c5e": {
 "d": "Pennello da barba di Beter con setole sintetiche e manico in legno. Serve a montare il sapone o la crema e a distribuirli sul viso prima della rasatura, un gesto che rende il momento più piacevole rispetto alla schiuma applicata con le mani. Le setole sono morbide sulla pelle e il manico in legno gli dà un aspetto classico e maschile. È un accessorio semplice, pensato per l'uomo che si rade con calma e vuole trasformare un'abitudine quotidiana in un piccolo rito.",
 "w": "Un pensiero adatto alla Festa del Papà: è piccolo, utile e si usa ogni mattina. Va bene per il padre che si rade ancora con lametta e sapone, o per chi vorrebbe provare la rasatura tradizionale. Si abbina facilmente a un sapone da barba o a un dopobarba.",
@@ -3026,7 +3198,8 @@
 "4f492d4f0a442362": {
 "d": "Un nastro decorativo Decoris nel colore oro chiaro, proposto tra le decorazioni natalizie. Serve per confezionare i regali, decorare l'albero, le ghirlande o le tavole delle feste, e il colore dorato chiaro si abbina a molti stili e ad altre decorazioni. Un accessorio semplice, che si usa in tanti modi. Si può usare anche per confezionare un regalo di Natale, legare un pacchetto o decorare un centrotavola durante le feste.",
 "w": "Un regalo piccolo per chi ama decorare casa a Natale o confezionare con cura i pacchetti, adatto ad accompagnare un altro dono. Non è un presente da stupire, ma chi ama le decorazioni lo userà volentieri.",
-"t": "Nastro decorativo Decoris oro chiaro"
+"t": "Nastro decorativo Decoris oro chiaro",
+"n": "Nastro decorativo natalizio Decoris color oro chiaro"
 },
 "4f5a1cc82da7f951": {
 "d": "Spray nasale salino Peach Essentials in flacone da 15 ml, pensato per chi ha il naso chiuso. Rientra tra i prodotti per la salute e il benessere e si usa spruzzando direttamente nelle narici. Le dimensioni piccole permettono di tenerlo in borsa, sulla scrivania o sul comodino quando arriva un raffreddore.",
@@ -3055,7 +3228,8 @@
 "4fddc17f6579f0f2": {
 "d": "Gioco di logica da tavolo della serie SmartGames, che propone 120 sfide da risolvere una dopo l'altra, con difficoltà crescente. Le dimensioni compatte lo rendono facile da portare in viaggio e da usare a casa. È strategico ed educativo, adatto a partire da 8 anni, quindi lo possono giocare bambini, ragazzi e adulti da soli, senza bisogno di altri giocatori.",
 "w": "Un buon regalo per un bambino o un ragazzo che ama ragionare e alle prese con i rompicapi. Per compleanno o Natale funziona perché si gioca da soli, sul divano o in macchina, e lo apprezzano anche i gamer più riflessivi.",
-"t": "SmartGames IQ Circuit – Gioco di puzzle"
+"t": "SmartGames IQ Circuit – Gioco di puzzle",
+"n": "Gioco di logica SmartGames IQ Circuit con 120 sfide"
 },
 "5045febf24b57eee": {
 "d": "Il set di VEVOR comprende 9 pennelli per il trucco, adatti a fondotinta, ombretto e altri prodotti. Le setole sono in lana naturale e fibra sintetica vegana, il manico ergonomico è in legno di betulla e le ghiere sono in alluminio. Nella confezione c'è anche una custodia da viaggio per portarli sempre con sé. Il kit è indicato sia per chi inizia sia per chi ha più esperienza e pesa soltanto 0,12 kg, quindi è comodo anche in valigia.",
@@ -3083,7 +3257,8 @@
 "50e621af448ef0e0": {
 "d": "Impacco per i piedi Derma V10 al tea tree, con un paio di stivaletti di plastica riempiti di un siero a base di olio di tea tree, menta piperita e vitamina E. È pensato per ammorbidire e lenire la pelle ruvida e screpolata, per riportarla morbida. Si indossa per un po' di tempo come trattamento di cura da fare a casa.",
 "w": "Un regalo di benessere per chi ama le serate di relax, a lui come a lei, adatto come grazie o come augurio dopo un periodo faticoso. Piace a chi sta molto in piedi o ha i piedi secchi.",
-"t": "Derma V10 Impacco per i piedi al tea tree"
+"t": "Derma V10 Impacco per i piedi al tea tree",
+"n": "Impacco a stivaletto per i piedi Derma V10 al tea tree"
 },
 "5125191a32f3e597": {
 "d": "Questa calza natalizia della linea Holly Jolly Christmas è decorata con la neve e con la renna Rudolf, realizzata in tessuto morbido. Misura 35 centimetri, con un'apertura di circa 30 centimetri. Si appende accanto al letto dei bambini per una piccola sorpresa, oppure si usa come regalo di Avvento. Una decorazione che si riempie di dolcetti o piccoli doni e che porta allegria in casa durante le feste.",
@@ -3126,7 +3301,8 @@
 "528dc43524e0e956": {
 "d": "Mazzo di carte da gioco Bicycle ispirato a The Nightmare Before Christmas di Tim Burton, un'edizione da collezione targata Disney. Il design artistico richiama l'universo del film, quindi è interessante sia per giocare sia per tenerlo in vetrina. Le carte Bicycle sono note ai giocatori per la qualità e questo mazzo unisce il gioco al tema cinematografico.",
 "w": "Per chi ama il film di Tim Burton o colleziona mazzi particolari. Un regalo curioso a Natale per un fan, un amante dei giochi di carte o un appassionato di magia.",
-"t": "Carte da gioco Bicycle Disney \"Tim Burton’s The Nightmare Before Christmas\""
+"t": "Carte da gioco Bicycle Disney \"Tim Burton’s The Nightmare Before Christmas\"",
+"n": "Mazzo Bicycle The Nightmare Before Christmas di Tim Burton"
 },
 "5308dc9f0be6c0ff": {
 "d": "Filtro Cadimint 15 da 3 g di Ca.Di.Group, presentato come prodotto dedicato al benessere e al supporto della salute quotidiana. Le informazioni sono limitate: il nome e la categoria indicano un articolo di benessere naturale. Conviene leggere l'etichetta per capire come si usa. Il prodotto appartiene alla linea di benessere di Ca.Di.Group, in un formato piccolo e facile da tenere in casa. Chi lo usa lo inserisce nella propria routine quotidiana seguendo le indicazioni riportate sulla confezione.",
@@ -3148,7 +3324,8 @@
 "532570abb0e1e6ab": {
 "d": "Una motozappa elettrica a batteria da 48 V con motore da 550 W, pensata per lavorare il terreno di orti, aiuole, serre e giardini. Monta 8 lame in acciaio e una batteria al litio con display, e senza il filo si muove liberamente tra le file. Il peso contenuto la rende maneggevole. Serve per smuovere il terreno e prepararlo alla semina, favorendo l'ossigenazione del suolo.",
 "w": "Un regalo concreto per chi ha un orto o un giardino e ama coltivare, per esempio un neopensionato che ora ha più tempo da dedicare alle piante. Costa un po' di più di un pensiero, ma si usa a ogni stagione.",
-"t": "Motozappa Elettrica a Batteria 48VF – Coltivatore Portatile 550W per Orto e Giardino – 8 Lame in Acciaio – Batteria al Litio con Display – Sarchiatore Cordless Leggero"
+"t": "Motozappa Elettrica a Batteria 48VF – Coltivatore Portatile 550W per Orto e Giardino – 8 Lame in Acciaio – Batteria al Litio con Display – Sarchiatore Cordless Leggero",
+"n": "Motozappa a batteria 48 V da 550 W per orto e giardino"
 },
 "53410b70ac8477fb": {
 "d": "Sneaker Nike Blazer Mid 77 Vintage dell'edizione limitata Slam Jam Class 1977, uscita per i 40 anni della Blazer, in misura EU 40. La tomaia è in pelle con sovrapposizioni in camoscio, in bianco e nero. Lo swoosh sta su un lato e rovesciato sull'altro, e il logo Nike compare sulla linguetta. Arriva in una scatola speciale con il numero 1977, anno della Blazer originale.",
@@ -3290,6 +3467,12 @@
 "t": "Lattafa Berry On Top Give Me Gourmand 75ml – Profumo Dolce Fruttato alla Fragola e Vaniglia | Eau de Parfum Unisex",
 "n": "Lattafa Give Me Gourmand Berry On Top, eau de parfum 75 ml"
 },
+"584fed81c2ea4e4b": {
+"d": "La Fluffikins Teddy Bear è una copertina in morbido peluche traspirante, delicato sulla pelle, pensata per i bambini da 0 a 12 mesi. È lunga 74 cm e avvolge il neonato durante il riposo, le coccole e i momenti di gioco, con l'intento di attenuare il riflesso di soprassalto e favorire un sonno sereno. È facile da regolare ed è proposta nelle varianti marrone, blu e rosa.",
+"w": "Un classico dono di nascita, utile fin dai primi giorni: i genitori avranno un modo caldo e morbido per avvolgere il piccolo a casa, e anche a Natale resta un pensiero molto tenero.",
+"t": "Coperta Teddy Bear Baby Blanket Fluffikins - Morbidezza e Calore per il Tuo Piccolo Grigio",
+"n": "Coperta per neonati Fluffikins Teddy Bear, 74 cm"
+},
 "589eeda50215664a": {
 "d": "Set Cloudpack di Fresh 'n Rebel in grigio, con auricolari in-ear e powerbank compatto abbinati. La batteria esterna da 3000 mAh basta per circa una ricarica completa del telefono e si ricarica in 2 ore tramite Micro-USB, con uscita USB. Gli auricolari hanno cavo da 120 cm e tre paia di cuscinetti in silicone per trovare la misura più comoda.",
 "w": "Per chi ascolta musica in giro e resta spesso con il telefono scarico, è un regalo di Natale coordinato e pratico: due oggetti utili nello stesso stile, da tenere sempre nello zaino.",
@@ -3369,7 +3552,8 @@
 "5b6a3c3deaa71437": {
 "d": "myFirst Sketch è una lavagnetta LCD da 8,5 pollici su cui si può disegnare e scrivere, e poi cancellare con un tocco. Non servono carta né pennarelli, per cui è comoda da portare in viaggio e da usare in ogni momento. Il marchio myFirst propone prodotti per bambini piccoli. È uno strumento semplice per stimolare la creatività e il disegno libero.",
 "w": "Adatta a bambini che amano disegnare e scarabocchiare, e utile ai genitori per i viaggi o le attese. Per un compleanno o un regalo a un adolescente creativo è una scelta pratica e leggera.",
-"t": "myFirst Sketch Liquid Crystal LCD Pad - 8,5\""
+"t": "myFirst Sketch Liquid Crystal LCD Pad - 8,5\"",
+"n": "Lavagnetta LCD myFirst Sketch da 8,5 pollici"
 },
 "5bd72def2da6e5d8": {
 "d": "Bersaglio per freccette Vevor in fibra di sisal autorigenerante, senza punti metallici, con un diametro dell'area di gioco di 343 mm. L'anello numerico in metallo è girevole e rimovibile, e il filo per le lame segna le zone di punteggio. Il set comprende le freccette e un kit di punteggio, e si monta rapidamente in tre passaggi. Il peso netto è di circa 5,1 kg. Ha dimensioni standard, quindi si adatta a una sala giochi, a un garage o a una festa tra amici.",
@@ -3522,6 +3706,12 @@
 "t": "Palla canestro da tavolo per bambini gioco di società basket palla canestro",
 "n": "Mini basket da tavolo per bambini"
 },
+"64303942b43bca17": {
+"d": "Calzature da donna che uniscono la praticità della ciabatta al sostegno di una sneaker. Si infilano in un attimo senza lacci, sono molto leggere e hanno una suola rialzata antiscivolo per camminare con sicurezza dentro e fuori casa. Il tessuto traspirante lascia passare l'aria e aiuta a tenere il piede fresco e asciutto. Sono proposte in tonalità delicate di malva e lilla.",
+"w": "Un regalo comodo per la mamma o per dire grazie a qualcuno che sta molto in piedi: si mettono senza chinarsi a lungo, utile anche durante una ripresa, e hanno colori graziosi.",
+"t": "Ciabatte Slip-on Motion Donna",
+"n": "Ciabatte e-motion slip-on da donna Perletti, malva e lilla"
+},
 "6436da54b50fe67e": {
 "d": "Scarpine per neonati Ragtales, modello Alfie con il coniglio, di colore blu, in un morbido tessuto peluche e con una fodera spessa che tiene caldi i piedini. Le lunghe orecchie del coniglio incuriosiscono i bimbi, e ci sono due musetti diversi da far girare. Sono indicate per bambini da 0 a 6 mesi e vengono consegnate in una confezione regalo.",
 "w": "Un regalo tenero per la nascita di un maschietto o di una bambina, e per un baby shower. Piace a chi vuole un pensiero dolce e utile per i primi mesi, già pronto da consegnare grazie alla scatola.",
@@ -3531,7 +3721,8 @@
 "647d09416d231bbd": {
 "d": "Eau de parfum da 75 ml di Lattafa, Mallow Madness Give Me Gourmand, ispirato al mondo dei dessert. La composizione è dolce e cremosa, con note gourmand intense e avvolgenti, descritta come sensuale e giocosa. Il flacone ha un design particolare, pensato per distinguersi sullo scaffale. Le note golose richiamano i dolci e i marshmallow, un tema che il nome del profumo lascia intuire. La concentrazione eau de parfum dà una buona tenuta, e il formato da 75 ml è comodo da tenere in borsa o sul comodino.",
 "w": "Un regalo per chi ama i profumi dolci e un po' golosi, per un compleanno o per San Valentino. Adatto a chi segue la moda delle fragranze gourmand. Chi preferisce profumi freschi e discreti potrebbe trovarlo troppo dolce.",
-"t": "Lattafa Mallow Madness Give Me Gourmand Eau de Parfum 75 ml"
+"t": "Lattafa Mallow Madness Give Me Gourmand Eau de Parfum 75 ml",
+"n": "Profumo Lattafa Mallow Madness Give Me Gourmand 75 ml"
 },
 "64b80aa51a91fb94": {
 "d": "Box Sport di Eusphera, dedicato a chi ama rimanere attivo e prendersi cura del proprio corpo. All'interno si trovano la crema Hemp Sport, una banda elastica per il fitness e un asciugamano sportivo pratico e assorbente. Il cofanetto riunisce tre oggetti utili per l'allenamento e il recupero dopo lo sforzo.",
@@ -3593,7 +3784,8 @@
 "67c1464b5d36d34b": {
 "d": "Salvagente a ciambella Swim Essentials in oro rosa, con diametro di 90 cm. È pensato per i bambini quando vanno in piscina e unisce stile e comodità per un momento di gioco in acqua. Il colore oro rosa è di tendenza e dà un aspetto particolare al salvagente, che si nota in mezzo agli altri. La forma a ciambella sostiene il bambino in acqua durante il gioco.",
 "w": "Un regalo estivo per un bambino che ama il nuoto o va spesso in piscina o al mare. Va bene per un compleanno, e piace soprattutto a chi ha un'attenzione per i colori alla moda. Da usare sotto la sorveglianza di un adulto.",
-"t": "Swim Essentials Anello da nuoto Rose Gold - 90 cm"
+"t": "Swim Essentials Anello da nuoto Rose Gold - 90 cm",
+"n": "Salvagente a ciambella Swim Essentials oro rosa da 90 cm"
 },
 "67db4a0ab712055e": {
 "d": "Olio corpo profumato Davines OI Scented Oil da 50 ml, edizione limitata ispirata alla linea OI. Contiene olio di roucou e dà alla pelle una consistenza setosa e luminosa, con un profumo elegante e riconoscibile. Si usa dopo la doccia come rituale quotidiano o come tocco finale prima di uscire, lasciando la pelle morbida e vellutata.",
@@ -3604,7 +3796,8 @@
 "68219ba682cf4070": {
 "d": "Set per impacchettare i regali con un tocco in più: un nastro dorato lungo 10 metri e largo 5 mm, più due fiocchi di dimensioni diverse, uno da 10 cm e uno da 5 cm di diametro. Il colore oro rende il pacchetto più festoso, adatto a occasioni come Natale, compleanni e anniversari. Ogni pezzo serve a rifinire la confezione senza bisogno di altro.",
 "w": "Un piccolo regalo per chi ama preparare i pacchetti con cura o per chi ha molti regali da incartare. Come dono a sé stessi o come aggiunta a un altro regalo funziona bene. Non è un presente principale, ma sa farsi apprezzare.",
-"t": "Giftmaker Nastro e fiocco da regalo di lusso, oro"
+"t": "Giftmaker Nastro e fiocco da regalo di lusso, oro",
+"n": "Nastro dorato Giftmaker da 10 m con due fiocchi regalo"
 },
 "68226c9161aed933": {
 "d": "Figurine da collezione assortite dedicate al quarantesimo anniversario di My Little Pony. Sono personaggi in formato da gioco, venduti in versioni diverse, quindi si può scegliere se completare una raccolta o semplicemente avere un pony nuovo con cui giocare. Il tema celebrativo le rende interessanti anche per chi segue il marchio da tempo.",
@@ -3625,7 +3818,8 @@
 "69160929a87bcf8c": {
 "d": "Diono Cool Shade è una pellicola parasole arrotolabile pensata per il parabrezza dell'auto. Si applica senza le ventose tipiche dei parasole tradizionali e offre un fattore di protezione UV 50+, che scherma gran parte dei raggi UVA e UVB. Serve a limitare il surriscaldamento dell'abitacolo e a riparare il bambino dal sole intenso durante i viaggi. Misura 45,4 x 33 cm ed è semplice da mettere e da togliere quando non serve più.",
 "w": "Un'idea utile per neo genitori o per chi ha appena avuto un bambino: un piccolo accessorio da auto che rende più comodi i viaggi d'estate. Si abbina bene a un regalo per la nascita e non occupa spazio nel bagagliaio.",
-"t": "Parasole Diono Cool Shade"
+"t": "Parasole Diono Cool Shade",
+"n": "Parasole arrotolabile Diono Cool Shade per il parabrezza"
 },
 "6927f9997bebdb53": {
 "d": "L'albero luminoso decorativo è alto 150 cm e ha 80 fiori LED, con 8 giochi di luce selezionabili. È resistente all'acqua con grado IP44 e si alimenta a 220 V, quindi può stare sia in casa sia in giardino o sul terrazzo. La struttura a rami e i fiori trasparenti diffondono la luce in modo uniforme, per un effetto scenografico che si può usare tutto l'anno e non solo a Natale. Il colore viene fornito assortito.",
@@ -3741,7 +3935,8 @@
 "6c5bbec930e92a5b": {
 "d": "Mocassino da uomo di Primo Erede in vera pelle nera, numero 40, con fondo in gomma flessibile e antiscivolo. Viene descritto come una calzatura di eleganza essenziale, pensata per il comfort di tutti i giorni. Il nero si abbina facilmente a molti outfit, dal lavoro a una serata più curata, e la lavorazione artigianale lo rende un paio da tenere a lungo.",
 "w": "Un regalo per un uomo che porta scarpe eleganti ma comode. Visto che è un numero preciso, conviene saperlo prima. Va bene per un compleanno o per Natale, a un adulto o a un senior.",
-"t": "Mocassino Uomo Pelle Nera Fondo Gomma - 40"
+"t": "Mocassino Uomo Pelle Nera Fondo Gomma - 40",
+"n": "Mocassino da uomo Primo Erede in pelle nera, numero 40"
 },
 "6c8249df98745b28": {
 "d": "Un cofanetto per la cura del corpo firmato Baylis & Harding, della linea Urban Barn. Fa parte dell'assortimento di prodotti per la doccia e per le mani del marchio ed è presentato come scatola regalo, quindi già coordinato e ordinato. È una soluzione semplice per avere in un'unica confezione qualcosa da tenere in bagno e usare nella routine di tutti i giorni.",
@@ -3752,7 +3947,8 @@
 "6c896ac974c8488b": {
 "d": "Un orologio analogico da polso per bambini con Topolino, di Disney, riferimento 563506, in confezione regalo. Il quadrante con il personaggio di Topolino rende facile imparare a leggere l'ora. È un accessorio per i più piccoli, presentato in una scatola già pronta per essere regalata. Si porta al polso come un vero accessorio ed è pensato per i bambini che amano i personaggi Disney.",
 "w": "Un regalo per un bambino che ama Topolino, per il compleanno o per un traguardo come l'inizio della scuola. L'orologio analogico aiuta anche a imparare a leggere l'ora, e la confezione regalo lo rende pronto da donare.",
-"t": "Disney Mickey Mouse Orologio Analogico da Polso per Bambini con Scatola Regalo - 563506"
+"t": "Disney Mickey Mouse Orologio Analogico da Polso per Bambini con Scatola Regalo - 563506",
+"n": "Orologio Disney Topolino per bambini con confezione regalo"
 },
 "6d5267bfae8a0c02": {
 "d": "Una bottiglia in vetro da 500 ml che permette di nebulizzare l'olio oppure di versarlo in modo controllato, secondo la ricetta. Lo spruzzo a ventaglio distribuisce un velo uniforme sugli alimenti, mentre il beccuccio antigoccia ha una copertura contro la polvere. Il coperchio è in PP alimentare. Si può usare anche per aceto, salsa di soia o succo di limone, tra friggitrice ad aria, griglia e insalate.",
@@ -3774,7 +3970,8 @@
 "6e27a1e2d5393cbf": {
 "d": "Un piccolo cofanetto in legno per conservare i dentini da latte dei bambini, di circa 12,5 x 11 x 2,5 cm. Si può usare come scatola dei ricordi per la fatina o il topolino dei dentini. Il legno lo rende un oggetto da tenere negli anni: ritrovarlo da adulti riporta alla mente la prima caduta di un dentino, e per i genitori è un modo per conservare un ricordo dell'infanzia.",
 "w": "Un regalo tenero per genitori e bambini che stanno vivendo il periodo della caduta dei dentini. Piace a chi ama i ricordi di famiglia e le scatole da conservare, e può essere un dono per un bimbo che sta perdendo i primi dentini.",
-"t": "Porta dentini cofanetto in legno scatola regalo ricordi bimbo dentini da latte"
+"t": "Porta dentini cofanetto in legno scatola regalo ricordi bimbo dentini da latte",
+"n": "Cofanetto in legno per i dentini da latte"
 },
 "6e89a5ae86c52f4a": {
 "d": "Set Play-Doh per creare torte, con forno giocattolo e pasta modellabile. Permette di inventare dolci di fantasia e giocare a fare i pasticceri senza limiti, con la pasta che si modella e si decora. Fa parte della serie Creazioni in cucina ed è pensato per sviluppare la fantasia dei bambini attraverso il gioco manuale.",
@@ -3812,7 +4009,8 @@
 "7039e27d682afc30": {
 "d": "Un piccolo umidificatore da tavolo con un effetto particolare: le gocce d'acqua sembrano salire in controcorrente, come pioggia che levita. Ha una luce LED colorata, anche in modalità soffusa, che lo rende adatto come luce notturna. Funziona in modo silenzioso, quindi non disturba il sonno né il lavoro, e ha lo spegnimento automatico per evitare che si bruci a secco. Misura circa 23,5 x 23,8 x 8 cm e sta bene in casa, in ufficio, in camera o nello studio.",
 "w": "Un regalo originale per un ragazzo o una ragazza che ama decorare la propria stanza con oggetti curiosi, a compleanno o a Natale. Anche chi è creativo si diverte a guardarlo, ma conviene sapere che è più un oggetto scenografico.",
-"t": "Mini water drop umidificatore a goccia d'acqua gocce di pioggia levitanti creative"
+"t": "Mini water drop umidificatore a goccia d'acqua gocce di pioggia levitanti creative",
+"n": "Mini umidificatore con gocce d'acqua levitanti e luce LED"
 },
 "70ace4afa122bef4": {
 "d": "Giacca corta da donna in maglia morbida, nel colore marrone, firmata Rino&Pelle e della linea Bubbly Coffee Roast. Ha una linea squadrata con colletto piatto, chiusura con bottoni, due tasche frontali aperte e bottoni anche sui polsini e sul retro. La composizione indicata è di 63% poliammide e 24% in altre fibre, per un capo comodo da portare sopra una camicia o una t-shirt nelle mezze stagioni.",
@@ -3843,6 +4041,12 @@
 "t": "myFirst Sketch Liquid Crystal LCD Pad - 8,5\"",
 "n": "Tavoletta LCD myFirst Sketch da 8,5 pollici"
 },
+"720b385f98c6e86a": {
+"d": "Un orsetto decorativo interamente ricoperto di rose artificiali, composto a mano con oltre 250 fiori, qui nella tinta panna. Le rose sono in sapone stabilizzato, hanno un aspetto realistico e diffondono un profumo delicato. Non va annaffiato né sfiorisce come un mazzo tradizionale, per cui può restare esposto su una mensola, un comodino o una scrivania come ricordo di una ricorrenza o di un gesto affettuoso.",
+"w": "Pensato per dire ti voglio bene a San Valentino o alla Festa della mamma: unisce l'idea delle rose alla tenerezza di un orsetto e rimane in vista a lungo, senza bisogno di cure.",
+"t": "Orsetto con Rose Artificiali Fatto a Mano (panna)",
+"n": "Orsetto di rose artificiali color panna, fatto a mano"
+},
 "723dda2d723084fb": {
 "d": "Playmobil Novelmore Rivista con Busta Sorpresa XL è una confezione a tema cavalieri e avventure fantasy. Dentro si trovano una rivista dedicata al mondo Novelmore e una busta sorpresa XL, il cui contenuto resta segreto fino all'apertura. Unisce la lettura e il gioco creativo in un unico pacchetto, ed è un modo semplice per ampliare una collezione Playmobil o avvicinarsi a questa serie.",
 "w": "Pensato per bambini che amano i cavalieri, le storie fantastiche e le sorprese da scoprire. Le pagine da leggere e l'elemento a sorpresa lo rendono un piccolo regalo adatto a un compleanno o come extra insieme a un altro gioco.",
@@ -3857,7 +4061,8 @@
 "72ce711e0f397d9c": {
 "d": "Power bank portatile da 10000 mAh con uscita da 1 A, venduto per un telefono Spice. È un caricabatterie d'emergenza per dare energia agli smartphone quando la batteria è scarica e si è lontani da una presa. Il formato è maneggevole e portatile, così si tiene in borsa o in tasca per restare online tutto il giorno.",
 "w": "Un regalo utile per chi usa molto il telefono e viaggia o lavora fuori casa. Piace a chi ama la tecnologia e a chi si ritrova spesso con la batteria a zero. Adatto a un compleanno o a Natale, ma conviene verificare la compatibilità con il telefono.",
-"t": "10000mAh Power Bank Portable Charger for Spice Q-T67"
+"t": "10000mAh Power Bank Portable Charger for Spice Q-T67",
+"n": "Power bank da 10000 mAh per telefono Spice Q-T67"
 },
 "72e3b0e1f7bc4c3a": {
 "d": "Una ruota addominale con supporto per i gomiti, pensata per l'allenamento multifunzione. Nella confezione ci sono un rullo per gli esercizi addominali e una ginocchiera, con ruote extra larghe e rivestimento antiscivolo per stabilità e sicurezza. I supporti per i gomiti su entrambi i lati aiutano a stabilizzare i movimenti, e l'attrezzo serve per tonificare i muscoli del busto.",
@@ -3893,12 +4098,6 @@
 "d": "Un set di 10 luci a LED per l'albero di Natale, alimentate a batteria. Senza un cavo da collegare alla presa si possono posizionare dove serve, sull'albero, su ghirlande, in vasi o lungo scaffali e mensole. Danno un tocco luminoso e caldo agli addobbi e, grazie alla batteria, si adattano bene a angoli della casa dove manca una presa di corrente.",
 "w": "Un pensiero per chi ama decorare la casa a Natale e vuole un po' di luce in più. Va bene come regalo piccolo per una casa nuova o per chi ha un albero ma pochi punti luce.",
 "t": "Luci per albero di Natale a LED alimentate a batteria - 10 pezzi"
-},
-"74e917dfb93d97d7": {
-"d": "Sanex Men Sensitive Care è un deodorante spray antitraspirante da uomo, in bomboletta da 200 ml. Fa parte della linea maschile di Sanex e, come indica il nome Sensitive Care, è rivolto a chi ha la pelle sensibile. È un prodotto per l'igiene di tutti i giorni, da usare al mattino dopo la doccia o da tenere nel borsone della palestra. Per ingredienti e modalità d'uso fa fede l'etichetta, perché il negozio non aggiunge altri dettagli.",
-"w": "È un prodotto di uso quotidiano, quindi più un'aggiunta che un regalo a sé. Funziona dentro un cesto di Natale per lui o in un kit da palestra per il fidanzato o il papà, accanto a un bagnoschiuma o a un profumo.",
-"t": "Sanex Men Sensitive Care Deodorante Spray Antitraspirante da Uomo - 200 ml",
-"n": "Sanex Men Sensitive Care, deodorante spray da uomo, 200 ml"
 },
 "750f7cc6cdbbe557": {
 "d": "Havit MS622WB è un mouse wireless nero pensato per l'ufficio. Si collega al computer tramite ricevitore USB a 2,4 GHz, ha tre pulsanti, la rotella di scorrimento e una risoluzione di 1200 dpi. Funziona con una batteria AAA, che secondo il produttore dura a lungo, e i tasti sono dati per 3 milioni di clic. Misura circa 10 cm di profondità, 5,7 di larghezza e 3,2 di altezza: una forma sobria che sta bene su qualsiasi scrivania.",
@@ -3953,7 +4152,8 @@
 "7595b8236884af30": {
 "d": "Spazzola a vapore 3 in 1 per animali, per la pulizia profonda e la cura del pelo con la combinazione di spazzolatura e vapore. È descritta come un accessorio per prendersi cura del proprio animale in modo professionale direttamente a casa, con un trattamento delicato e piacevole. Si usa durante la toelettatura quotidiana.",
 "w": "Un regalo per chi ha un cane o un gatto a pelo lungo e vuole curarlo bene a casa. Va bene per un amante degli animali, per un compleanno o per la festa della mamma, specialmente per chi ama le novità tecnologiche per la casa.",
-"t": "Spazzola a Vapore 3 in 1 per Animali – Pulizia Profonda, Cura del Pelo, Relax Garantito"
+"t": "Spazzola a Vapore 3 in 1 per Animali – Pulizia Profonda, Cura del Pelo, Relax Garantito",
+"n": "Spazzola a vapore 3 in 1 per la cura del pelo degli animali"
 },
 "75a6fe6c742539a2": {
 "d": "Un kit coordinato in viola che riunisce tre accessori: un orologio, due auricolari wireless con la loro custodia decorata e un portachiavi con un personaggio fantasy tridimensionale dalla forma rotonda. Il portachiavi ha un anello metallico per agganciarlo a chiavi, borse e zaini. Il tono è colorato e giocoso, nello stile degli accessori kawaii e degli oggetti da collezione, e tutto arriva in una confezione decorata.",
@@ -4067,7 +4267,8 @@
 "78d415bd05f72678": {
 "d": "La piscina per bambini Intex Rainbow misura 168 x 38 cm e porta un po' di divertimento nel giardino durante i giorni più caldi. Ha colori vivaci ed è facile da montare e smontare, quindi si può rimettere via a fine stagione senza occupare molto spazio. La profondità è contenuta, pensata per i più piccoli che giocano sotto lo sguardo degli adulti. Si presta bene a un cortile, a un terrazzo o a un angolo di prato.",
 "w": "Un regalo di famiglia, ideale per bambini piccoli che amano l'acqua e per chi ha un giardino o un balcone dove metterla. Va benissimo per un compleanno estivo, anche se come regalo di Natale arriva un po' in anticipo sulla stagione.",
-"t": "Piscina per bambini Intex Rainbow - 168x38 cm"
+"t": "Piscina per bambini Intex Rainbow - 168x38 cm",
+"n": "Piscina per bambini Intex Rainbow da 168 x 38 cm"
 },
 "79636b194d254c01": {
 "d": "Confezione SOKO con 3 smalti peel-off da 4 ml ciascuno, nei colori viola, blu e arancione. Pensati per l'uso di tutti i giorni come per le occasioni di festa, hanno colori vivaci e si tolgono staccandoli. È un set pronto da regalare, compatto e colorato. I tre colori consentono di cambiare look di giorno in giorno, e il formato da 4 ml per smalto è comodo da portare in borsa.",
@@ -4091,10 +4292,17 @@
 "t": "VEVOR Mini Tornio per Ceramica Diametro 158 mm, Piatto Girevole Velocità di Rotazione Regolabile 0-140 giri/min, Tornio per Argilla per Modellare l'Argilla, Adatto per Corsi di Ceramica, Colore Rosa",
 "n": "VEVOR mini tornio da ceramica rosa, piatto 158 mm"
 },
+"7a82d9c355fbeb21": {
+"d": "Una sabbiera VEVOR in plastica HDPE di forma ovale, lunga 183 cm, larga 105,5 cm e alta 23 cm, per bambini dai 3 ai 12 anni. Ha quattro sedute agli angoli, ciascuna con portata fino a 50 kg, un rivestimento per il fondo e una copertura in tessuto Oxford per proteggere la sabbia quando non si gioca. Il montaggio è semplice e trova posto in cortile oppure in giardino.",
+"w": "Ideale per bambini che amano scavare e costruire all'aperto, soprattutto se hanno fratelli o amici con cui giocare: le quattro sedute aiutano a stare insieme e il coperchio tiene la sabbia in ordine.",
+"t": "VEVOR Sabbiera con Coperchio 1830 x 1055 x 230 mm Sabbiera Ovale in HDPE con 4 Posti a Sedere ad Angolo e Rivestimento del Fondo, Sabbiera per Bambini 3-12 Anni, Cortile all'Aperto, Spiaggia, Marrone",
+"n": "Sabbiera ovale VEVOR con coperchio e 4 sedute, marrone"
+},
 "7a9470013c37ac55": {
 "d": "Set Playmobil della serie Family Fun, numero 71184, con un cantante country e i suoi accessori. Serve per giochi di ruolo creativi: il bambino può mettere in scena un concerto, inventare storie e cambiare ambientazione. È un set regalo, quindi viene presentato in una confezione pensata per essere data come dono. Playmobil è un marchio molto conosciuto per i suoi personaggi snodabili, che piacciono per il loro aspetto semplice.",
 "w": "Un regalo per un bambino che ama la musica e le storie. Piace a chi ha fantasia e inventa spettacoli, e per un compleanno è un'idea con il vantaggio di essere già confezionata come set da regalare.",
-"t": "Set regalo Playmobil Family Fun Country Singer – 71184"
+"t": "Set regalo Playmobil Family Fun Country Singer – 71184",
+"n": "Playmobil Family Fun 71184 Cantante country"
 },
 "7ab32d75c5ea4a89": {
 "d": "Umidificatore e diffusore di aromi dal disegno particolare: la parte superiore illuminata, insieme alla nebbia che esce, ricorda un piccolo vulcano in attività. Il corpo è bianco e il serbatoio in basso è trasparente. Acceso in una stanza poco illuminata funziona anche da luce d'atmosfera, con un bagliore caldo. Trova posto in camera da letto, in soggiorno, nello studio o sulla scrivania in ufficio.",
@@ -4125,6 +4333,12 @@
 "w": "Per un ragazzino che segue il basket o vuole le sneaker di cui parlano gli amici, è un regalo che si nota. Verificate prima il numero di scarpa; il tema dell'anniversario NBA lo rende adatto a celebrare una ricorrenza.",
 "t": "Nike Dunk Low Emb NBA 75th Anniversary Chicago (Bambino) - EU 36",
 "n": "Nike Dunk Low NBA 75th Anniversary Chicago da bambino, EU 36"
+},
+"7c1ac53a12fd3d52": {
+"d": "Un kit Baby Art per conservare un ricordo dei primi mesi: tre cornici in MDF dall'aspetto legno naturale, a incastro, con spazio per una foto 13 x 13 cm e due impronte in argilla. Con il materiale incluso, testato dermatologicamente, si può imprimere il segno della testolina e del piedino del bambino. L'argilla asciuga all'aria, quindi si può riprovare finché il risultato soddisfa.",
+"w": "Molto adatto a neogenitori per una nascita o per la festa di benvenuto: unisce foto e impronte in un oggetto da esporre in casa, che tra qualche anno mostrerà quanto era piccolo.",
+"t": "Baby Art My Baby Touch Double Stormy Cornice e stampa",
+"n": "Baby Art My Baby Touch Double, cornice con impronte Stormy"
 },
 "7c4b9335f195d8c6": {
 "d": "Piastra elettrica a infrarossi da 2000 W, modello Richpower RPIF-578, un fornello portatile con piano in vetroceramica. È una soluzione compatta per cucinare numerose pietanze senza un piano cottura tradizionale, grazie alla tecnologia a infrarossi che genera calore in modo diretto. Si sposta facilmente e occupa poco spazio sul bancone.",
@@ -4259,6 +4473,12 @@
 "t": "VEVOR Macchina Piccola per Creazione Spille in Plastica 58 mm, Pressa per Spille con 50 Componenti e Carta Motivi Prestampati, Taglierina Circolare, per Fai Da Te Personalizzati e Regali di Compleanno",
 "n": "VEVOR macchina per spille da 58 mm con accessori"
 },
+"81b1855222420e05": {
+"d": "Un astuccio Perletti rosa dall'effetto brillantinato, con un unicorno stampato sul davanti su uno sfondo pieno di glitter. La cerniera ha un tiretto gommato a forma di stella rosa con bordo viola, facile da afferrare anche per mani piccole. Misura 8 x 23 x 8 cm ed è pensato per bambine dai 2 ai 5 anni che vogliono tenere in ordine colori e piccoli oggetti nello zainetto.",
+"w": "Per una bambina che ama unicorni e luccichii è un regalino che si usa subito, all'asilo, a casa o in viaggio: ci stanno i pennarelli preferiti e i piccoli tesori da portare sempre con sé.",
+"t": "Astuccio Unicorno",
+"n": "Astuccio Perletti Unicorno rosa glitterato per bambine"
+},
 "82228a982eaa6845": {
 "d": "Eau de parfum da 100 ml di Lattafa, Her Confession, una fragranza femminile dal carattere elegante e avvolgente. La confezione è bianca perlata, con motivi ondulati in rilievo e scritte dorate, per un aspetto ricercato già da chiusa. Il profumo è pensato per chi vuole distinguersi con una personalità raffinata.",
 "w": "Un profumo adatto a lei per San Valentino, per un compleanno o per Natale, grazie anche alla bella confezione. Funziona bene se si conosce il suo gusto per le fragranze avvolgenti. Come regalo per una nonna è meno sicuro, a meno che ami questo stile.",
@@ -4291,7 +4511,8 @@
 "83864b436da80d1e": {
 "d": "Il libro da colorare Crayola Colour Wonder Mess Free con i personaggi di Peppa Pig, qui in versione danese Gurli Gris, contiene 23 pezzi tra pagine e pennarelli. I pennarelli magici sembrano bianchi sulla punta ma colorano solo sulla carta speciale, con una tonalità vivace e senza macchiare tavoli, vestiti o mani. È un gioco creativo comodo da fare ovunque.",
 "w": "Un regalo per bambini piccoli che amano colorare e le storie di Peppa. Piace ai genitori perché non sporca, quindi è comodo per un compleanno o per i viaggi in auto e i pomeriggi in casa.",
-"t": "Crayola Gurli Gris Colour Wonder Mess Free Libro da colorare - 23 pezzi"
+"t": "Crayola Gurli Gris Colour Wonder Mess Free Libro da colorare - 23 pezzi",
+"n": "Libro Crayola Colour Wonder di Peppa Pig, 23 pezzi"
 },
 "8391a47c319020de": {
 "d": "Eau de parfum unisex French Avenue Amber D'Or da 100 ml, della famiglia dei profumi arabi. La fragranza è descritta come elegante e dal carattere distintivo, adatta sia a uomini sia a donne. Il flacone da 100 ml è un formato pieno, adatto all'uso quotidiano. Il nome richiama l'ambra e l'oro, e il profumo si colloca tra le proposte di eau de parfum arabe, con un'idea regalo semplice.",
@@ -4353,7 +4574,8 @@
 "85a481b6996defe2": {
 "d": "Set di sonagli musicali Halilit per neonati. Sono piccoli strumenti da scuotere che producono suoni e permettono ai bambini di scoprire la musica in modo semplice. Il set è adatto ai primi mesi di vita, quando si impara ad afferrare e ad ascoltare. Il marchio Halilit è dedicato ai giochi musicali per la prima infanzia.",
 "w": "Un regalo di nascita ideale, semplice e senza pretese. Piace a genitori che vogliono avvicinare presto il bambino alla musica e ai suoni. Costa poco ma si usa a lungo nel gioco quotidiano.",
-"t": "Set di sonagli musicali Halilit per neonati"
+"t": "Set di sonagli musicali Halilit per neonati",
+"n": "Sonagli musicali Halilit, set di strumenti per neonati"
 },
 "85de23149784590c": {
 "d": "Zaino per bambini con trolley staccabile, della linea Cool Kids Eco Collection di Perletti, realizzato in tessuto R-PET ricavato dal riciclo di bottiglie di plastica. Misura 36 x 25 x 15 cm e ha sul fronte la stampa di un orso realistico su fondo verde. Gli spallacci riportano dettagli catarifrangenti, utili per farsi notare nelle giornate con poca luce. Ci stanno giochi e accessori per la scuola materna o il tempo libero.",
@@ -4410,7 +4632,8 @@
 "886c1a84341cc6ad": {
 "d": "Fototrappola mimetica con risoluzione fino a 36 megapixel e video HD, dotata di 44 LED per le riprese notturne a infrarossi. Si installa nei boschi, nei prati, in giardino o vicino a una stalla per fotografare gli animali senza disturbarli. Può inviare le immagini tramite MMS, e-mail o rete GSM. È pensata per chi osserva la fauna selvatica.",
 "w": "Un regalo originale per lui se ama stare all'aperto, osservare gli animali o è appassionato di tecnologia. Va bene per Natale o come ringraziamento a chi ha un giardino o una casa in campagna. Meglio non regalarla a chi non è interessato alla natura.",
-"t": "Fototrappola Telecamera per fauna selvatica Mimetica Spia Videocamera Mms -Mail-Gsm Gprs Sms-Infrarosso 16Mp Hd"
+"t": "Fototrappola Telecamera per fauna selvatica Mimetica Spia Videocamera Mms -Mail-Gsm Gprs Sms-Infrarosso 16Mp Hd",
+"n": "Fototrappola mimetica a infrarossi per fauna selvatica"
 },
 "891e53cb32acc305": {
 "d": "Sweet Tooth è una fragranza gourmand firmata Sabrina Carpenter, che trasforma la dolcezza in un'esperienza elegante, femminile e invitante. L'ispirazione viene dall'amore dell'artista per i dolci e dai ricordi di un negozio di caramelle. Un profumo dalle note golose, adatto a chi preferisce fragranze avvolgenti e riconoscibili.",
@@ -4511,7 +4734,8 @@
 "8d6bde9113c60ac4": {
 "d": "Set Technic Man's Stuff con un apribottiglie e prodotti per la cura del bagno, pensato per l'uomo moderno che ama funzionalità e benessere personale. L'apribottiglie è robusto, mentre i prodotti da bagno sono scelti per essere usati subito. La confezione unisce un oggetto utile a qualcosa di piacevole, e rende il set un regalo pronto da consegnare.",
 "w": "Un regalo semplice per un uomo, per un compleanno o a Natale, quando non si sa bene cosa scegliere. Unisce un gesto simpatico, l'apribottiglie, con prodotti d'uso quotidiano, e non è troppo impegnativo.",
-"t": "Technic Man' Stuff Apribottiglie e set per la cura del bagno"
+"t": "Technic Man' Stuff Apribottiglie e set per la cura del bagno",
+"n": "Set uomo Technic Man' Stuff con apribottiglie e prodotti bagno"
 },
 "8d6f7132840e5b34": {
 "d": "Stivaletti chunky della collezione Cool Kids di Perletti, pensati per bambini che amano seguire la moda. La suola è leggera e antiscivolo, utile su superfici bagnate e fangose. Il materiale EVA è dichiarato privo di sostanze tossiche, i bordi catarifrangenti aumentano la visibilità e per pulirli bastano una spugna e del sapone. Esistono in quattro colori e quattro taglie.",
@@ -4612,6 +4836,12 @@
 "w": "Per un bambino che ama gli elicotteri, i soccorsi e i giochi di fantasia con i veicoli. Un regalo semplice per un compleanno, da affiancare magari ad altri mezzi della stessa linea.",
 "t": "Elicottero di soccorso Teamsterz assortito",
 "n": "Elicottero di soccorso giocattolo Teamsterz, assortito"
+},
+"93a749270147fc83": {
+"d": "Il kit VEVOR comprende un mini utensile rotante senza fili da 12 V e 119 accessori per incidere, levigare e lucidare. La velocità si regola su 28 livelli, da 5000 a 32000 giri al minuto, e la batteria è da 2500 mAh. Accetta codoli da 2,3 e 3,2 mm. L'impugnatura antiscivolo e il corpo compatto, lungo 23 cm, aiutano nei lavori di precisione.",
+"w": "Per chi ha l'animo dell'artigiano, fa modellismo o ripara piccoli oggetti, è un compleanno o un anniversario ben speso. Senza cavo si lavora comodamente anche sul tavolo di casa, con l'accessorio giusto sempre a portata di mano.",
+"t": "VEVOR Kit di Utensili Rotanti Senza Fili da 119 Pezzi, Mini Utensile Rotante Portatile DC12V, 28 Velocità 5000-32000 giri/min. Strumenti Fai da Te Multiuso per Incisione, Levigatura, Lucidatura",
+"n": "Mini utensile rotante a batteria VEVOR 12 V con 119 accessori"
 },
 "940f321a8e54c225": {
 "d": "Un integratore in olio da 250 ml di Cemon con oligoelementi catalitici di rame, oro e argento, noto come olio Cu-Au-Ag. Contiene rame, oro e argento ed è pensato come supporto al benessere. È un prodotto da usare con attenzione, seguendo le indicazioni riportate in confezione. Appartiene alla categoria dei prodotti per il benessere e si presenta in un flacone da 250 ml, da conservare secondo le indicazioni riportate.",
@@ -4721,6 +4951,12 @@
 "w": "Un pensiero per chi ama gli animali e se ne prende cura con attenzione, adatto a un compleanno o a Natale. Conviene scegliere solo se si conosce l'animale e le sue esigenze, perché è un prodotto pratico più che di svago.",
 "t": "Normaliver Pet 50g"
 },
+"99d4ce8e673c3e15": {
+"d": "Questo set Elysium Spa raccoglie tre piccoli piaceri per il momento del bagno, tutti legati al profumo di mela: i sali da bagno, una candela profumata e una bomba da bagno effervescente. Insieme permettono di trasformare una serata qualunque in una pausa rilassante a casa, con l'acqua profumata e la luce morbida della candela. Il formato in tre pezzi è semplice da regalare.",
+"w": "Un pensiero gentile per la mamma, una nonna o un'amica che meriti un po' di riposo, adatto a Natale, compleanno o San Valentino. Il set è già completo, quindi basta riempire la vasca e prendersi del tempo per sé.",
+"t": "Set regalo Elysium Spa con sali da bagno, candela profumata e bomba da bagno al profumo di mela – 3 pezzi",
+"n": "Set spa Elysium alla mela con sali, candela e bomba da bagno"
+},
 "9a2223fdc78037b0": {
 "d": "Psicophyt Remedy 3A è un rimedio naturale descritto come un supporto per il benessere psicofisico nella vita di tutti i giorni. È pensato per chi cerca un aiuto delicato per ritrovare equilibrio interiore. Rientra tra i prodotti per il benessere e non è un oggetto da regalare a caso: conviene sapere se la persona usa già rimedi naturali.",
 "w": "Un pensiero di cura per una persona adulta attenta al benessere, ad esempio per augurare una pronta guarigione o per la festa della mamma. È un regalo molto personale: ha senso se si sa che chi lo riceve apprezza i rimedi naturali.",
@@ -4742,6 +4978,12 @@
 "w": "Un regalo naturale per un bambino che sogna di diventare paleontologo o che ha già una piccola collezione di dinosauri. Va bene per un compleanno o come premio dopo un risultato importante. Per il tema del viaggio, può accompagnare le vacanze in macchina.",
 "t": "Jurassic World Pacchetto Selvaggio Mononykus"
 },
+"9a837626c27012eb": {
+"d": "Questa chiavetta HDMI con sistema Android TV 15.0 aggiunge a un televisore o monitor compatibile applicazioni, contenuti in streaming e multimedia. La configurazione dichiarata comprende 8 GB di RAM, 128 GB di memoria interna, Wi-Fi indicato come 5G e supporto video 10K+ HDR. È compatta, si nasconde dietro lo schermo e si comanda con il telecomando incluso. L'ingombro ridotto mantiene ordinata la zona della TV.",
+"w": "Per un nonno o un adulto che vorrebbe guardare film e app sul vecchio televisore senza cambiarlo, è un regalo di compleanno o di Natale concreto. Chi ama la tecnologia si divertirà anche a configurarla.",
+"t": "Smart TV Stick Android 15.0 10K+ HDR con WiFi 5G, 8GB RAM e 128GB ROM – Dispositivo HDMI per TV con Telecomando, Streaming Video e App Multimediali",
+"n": "Chiavetta Smart TV Android 15 con 8 GB di RAM e telecomando"
+},
 "9a940e6789bbac74": {
 "d": "Tavoletta da scrittura LCD con un disegno da cartone animato, pensata per i bambini. Si può usare per esercitarsi con l'ortografia, il disegno e la scrittura, ed è descritta come un giocattolo educativo facile da usare. Si cancella con un semplice gesto e si può riutilizzare, senza sprecare carta. La superficie a schermo si usa tutte le volte che si vuole.",
 "w": "Un regalo per un bambino che ama disegnare e scarabocchiare, adatto a un compleanno o a Natale. Piace ai genitori per l'aspetto educativo e per la praticità in viaggio o in auto, quando serve un'attività silenziosa.",
@@ -4757,7 +4999,8 @@
 "9b2db62f4133b673": {
 "d": "Mini torcia LED a forma di portachiavi, ricaricabile via USB e magnetica, dichiarata fino a 800 lumen con circa 5 ore di luce continua e 4 modalità di illuminazione. Si ricarica in circa un'ora, ha un moschettone per agganciarla a cintura, zaino o borsa e sta comoda in tasca. Utile in auto, in emergenza o dove non c'è corrente.",
 "w": "Un oggetto utile per chi guida, fa escursioni o ama la tecnologia, adatto come grazie o come regalo di Natale. Costa poco ma si usa davvero, perché sta sempre con le chiavi e risolve piccoli imprevisti al buio.",
-"t": "Portachiavi luminoso mini torcia elettrica usb magnetico impermeabile massima luminosità"
+"t": "Portachiavi luminoso mini torcia elettrica usb magnetico impermeabile massima luminosità",
+"n": "Mini torcia LED portachiavi magnetica ricaricabile USB"
 },
 "9b4e8a7bad617129": {
 "d": "Asciugacapelli ceramico Jata TC92, per asciugare e modellare i capelli a casa. Il nome indica la componente in ceramica, spesso scelta per distribuire il calore in modo più uniforme. È un piccolo elettrodomestico per la cura quotidiana, utile per chi ha bisogno di un asciugacapelli in più, da tenere in bagno o da portare in viaggio.",
@@ -4865,7 +5108,8 @@
 "9fa3f195f2719cf4": {
 "d": "Un cuscino pensato per accompagnare la gravidanza e poi l'allattamento, firmato DreamGenii. Si inserisce nella categoria dei supporti per il benessere e serve a trovare una posizione più comoda quando si sta sedute o sdraiate. Il peso del cuscino dà un senso di contenimento, utile nei momenti di riposo durante l'attesa e nei primi mesi con il neonato. Può servire anche dopo il parto, per sostenere il neonato durante le poppate e tenere una postura più rilassata.",
 "w": "Un regalo che pensa alla mamma e non solo al bambino, perfetto per una futura mamma o per chi ha da poco partorito. Funziona anche per la Festa della mamma o per chi ha bisogno di rilassarsi e recuperare le energie.",
-"t": "Cuscino di peso per la gravidanza e l’allattamento DreamGenii"
+"t": "Cuscino di peso per la gravidanza e l’allattamento DreamGenii",
+"n": "Cuscino DreamGenii per gravidanza e allattamento"
 },
 "9fedbfb87c69e673": {
 "d": "Forno di fusione elettrico di Vevor da 1350 W, che arriva a 1150 °C e ha un crogiolo in ceramica da 3 kg. È pensato per fondere metalli, come barre e componenti metallici, e per la creazione di gioielli. La struttura è in lamiera di acciaio laminato a freddo, con base antiscivolo e prese d'aria per il raffreddamento, e misura 270 x 250 x 380 mm per circa 9,2 kg. È compatto ed è destinato a chi lavora i metalli come hobby.",
@@ -4876,7 +5120,8 @@
 "a01e8ae903154716": {
 "d": "Un apparecchio che unisce tre funzioni: umidifica l'aria, diffonde gli oli essenziali e funge da luce notturna. La particolarità è l'effetto visivo, perché rilascia anelli di fumo accompagnati da luci LED colorate che ruotano. Si può impostare il funzionamento su 1, 3 o 5 ore con spegnimento automatico, è silenzioso e ha dimensioni compatte, così trova posto in camera da letto, in salotto o in ufficio. Serve per profumare l'ambiente con le fragranze preferite e creare un'atmosfera rilassante.",
 "w": "Una buona idea per la mamma che ama rilassarsi a casa tra profumi e luci soffuse. Il timer e la modalità silenziosa lo rendono comodo di sera, e per una persona che sta recuperando o si concede una pausa è un gesto affettuoso.",
-"t": "Umidificatore Diffusore di Oli Essenziali con Effetto Anelli di Fumo e Luci LED Colorate"
+"t": "Umidificatore Diffusore di Oli Essenziali con Effetto Anelli di Fumo e Luci LED Colorate",
+"n": "Umidificatore diffusore di oli con anelli di vapore e luci LED"
 },
 "a026be00ff939b0d": {
 "d": "Il BSPORT-14 di BRIGMTON è un activity tracker da indossare al polso, pensato per tenere sotto controllo l'attività fisica di tutti i giorni. È un accessorio elettronico dedicato a chi vuole motivarsi a muoversi di più, dal cammino alla palestra. Il formato è semplice, adatto a chi si avvicina per la prima volta a questo tipo di dispositivo.",
@@ -4931,7 +5176,8 @@
 "a14740aad2c1bd13": {
 "d": "Action figure di Capitan America da 16 cm, della serie Marvel Avengers Gamerverse. La serie si ispira al mondo dei videogiochi dei supereroi Marvel, e il personaggio si presta al gioco di fantasia o a essere esposto in cameretta. Il formato da 16 cm è comodo da tenere in mano e da portare con sé. La serie Gamerverse porta i supereroi nel mondo del gioco.",
 "w": "Un regalo per un bambino o un ragazzo che segue gli Avengers e ama i videogiochi. Va bene per un compleanno o per Natale, ed è un dono facile da scegliere per chi è già appassionato dei supereroi Marvel e di giochi.",
-"t": "Marvel Avengers Gamerverse Captain America - 16 cm"
+"t": "Marvel Avengers Gamerverse Captain America - 16 cm",
+"n": "Action figure Marvel Capitan America Gamerverse da 16 cm"
 },
 "a198322d359bf29f": {
 "d": "Una calza di Natale Holly Jolly lunga 42 cm, con una circonferenza di circa 36 cm. La parte superiore è in tartan e il decoro include stelle a forma di fiocco di neve e la renna Rudolph con il naso rosso. Si usa per un regalo dell'Avvento o per una piccola sorpresa, e rende la casa più natalizia con poco. Il tartan e la renna danno un tono tradizionale, e la calza si appende al camino, alla porta o alla ringhiera delle scale.",
@@ -5034,6 +5280,12 @@
 "w": "Più che un regalo di per sé, è un prodotto utile per chi ha animali in casa. Può andare bene a un amante degli animali che apprezza la praticità, o come pensiero concreto accanto a un altro dono per il suo cane o gatto.",
 "t": "Hypermix Spray Terapeutico 00ml per Cute Lesionata - Uso Veterinario"
 },
+"a5d3128fe98db561": {
+"d": "Cuffie senza fili modello ST3 con Bluetooth 5.0 + EDR, da abbinare a telefoni e altri dispositivi compatibili per ascoltare musica, guardare video o giocare con audio stereo. Sono regolabili, morbide da indossare e realizzate in ABS e lega di alluminio. La batteria al litio integrata si ricarica tramite USB e la portata indicata è di 10 metri. La forma sottile le rende comode da portare con sé, e il modello esiste in sei colori.",
+"w": "Un'idea semplice per giovani e adulti che ascoltano musica in giro o a casa: niente cavi da sbrogliare, ricarica tramite USB e una struttura regolabile che si adatta a chi le indossa.",
+"t": "Cuffie Bluetooth 5.0 + EDR vari colori Modello ST3",
+"n": "Cuffie wireless Bluetooth 5.0 ST3, disponibili in vari colori"
+},
 "a5d781ef805398ca": {
 "d": "Questa tazza riutilizzabile Kérastase porta lo stile del marchio di cosmetica per capelli nella pausa caffè. Ha un design moderno, una finitura raffinata e un pratico coperchio richiudibile, pensata per chi cura anche i dettagli più piccoli. È un accessorio da usare in ufficio, in casa o fuori, per portare con sé una bevanda calda o fredda senza ricorrere ai bicchieri monouso.",
 "w": "Piace a chi beve spesso caffè o tè e ha un occhio per l'estetica, magari già affezionato al marchio. Come regalo è semplice e di uso quotidiano, adatto per un compleanno, un grazie o un pensiero per una nuova casa.",
@@ -5056,6 +5308,12 @@
 "d": "Attrezzo fitness Revoflex Xtreme per allenare addominali, pettorali, glutei e cosce. Grazie alla tecnologia bidirezionale, spingendo in avanti aumenta la tensione degli elementi elastici, che oppongono sempre più resistenza durante l'esercizio. È indicato per principianti ed esperti, e permette di allenarsi a casa senza macchinari ingombranti. Un attrezzo compatto per chi vuole tenersi in forma.",
 "w": "Un regalo per un uomo che si allena e ama lo sport, dal principiante a chi è già in forma. Adatto per un compleanno o a Natale, e piace a chi preferisce allenarsi a casa con poca attrezzatura.",
 "t": "Revoflex xtreme estensore addominali pettorali glutei cosce fitness sport"
+},
+"a6f33268597a4472": {
+"d": "Questa ciotola giroscopica ha una parte interna che ruota a 360° e resta orientata verso l'alto, così gli spuntini asciutti cadono meno facilmente. La forma ricorda il pianeta Saturno e rende la merenda un piccolo gioco. È in PP per uso alimentare, misura circa 17 x 17 x 7 cm e si lava in lavastoviglie oppure a mano con acqua tiepida.",
+"w": "Un regalo piccolo e divertente per un bambino che si porta la merenda in giro per casa. Aiuta i genitori a raccogliere meno briciole da terra, e la forma da pianeta spaziale incuriosisce i più piccoli.",
+"t": "Ciotola Giroscopica Anti-Rovesciamento a 360° per Bambini",
+"n": "Ciotola antirovesciamento girevole a 360 gradi per bambini"
 },
 "a6f71ac2e6e81d78": {
 "d": "Il Crossover 2 Carry On di Thule è un bagaglio a mano nero, appartenente alla categoria delle valigie e borse da viaggio. È pensato per chi si sposta spesso e vuole viaggiare con un solo bagaglio da portare a bordo. Il colore nero è sobrio e si abbina a qualsiasi stile, ed è una scelta pratica per chi non vuole attese ai nastri bagagli.",
@@ -5087,7 +5345,8 @@
 "a7dfa93a8acda0ce": {
 "d": "La crema corpo energizzante al cioccolato fondente Nature's Pepe, da 150 ml, è pensata per idratare la pelle con un trattamento quotidiano. Viene descritta come formulata per donare energia e vitalità. Il profumo di cioccolato ne fa un'esperienza golosa oltre che di benessere per il corpo, per chi ama le creme dalle note dolci.",
 "w": "Un regalo per chi ama i dolci e le coccole per la pelle, per Natale o per un gesto affettuoso. Piace soprattutto a chi preferisce una crema profumata e gradevole da usare, anche se non è una grande scelta tecnica.",
-"t": "Crema Corpo Energizzante al Cioccolato Fondente Nature's Pepe - 150ml"
+"t": "Crema Corpo Energizzante al Cioccolato Fondente Nature's Pepe - 150ml",
+"n": "Crema corpo Nature's Pepe al cioccolato fondente, 150 ml"
 },
 "a7e3c282f13b73a1": {
 "d": "Un peluche azzurro ispirato a Lilo & Stitch, con dettagli che richiamano le onde e il mare. Alto circa 30 cm e pesa circa 200 grammi, è realizzato in peluche soffice. Ha un aspetto dolce e rilassante. Si può usare come compagno di coccole o come oggetto decorativo in cameretta, ed è leggero da portare in viaggio.",
@@ -5112,6 +5371,12 @@
 "t": "HEMP CREAM PELVIS - Crema lenitiva naturale per prurito intimo e vulvodinia",
 "n": "Eusphera Hemp Cream Pelvis, crema lenitiva naturale"
 },
+"a86fc0ff2fd8d8bf": {
+"d": "Un tavolo quadrato VEVOR pensato per quattro giocatori, con piano verde adatto a Mahjong, domino e altri giochi da tavolo. Aperto misura circa 86 x 86 cm per 74 cm di altezza; una volta chiuso si riduce a 86 x 43 cm con uno spessore di 8,6 cm. Ha una maniglia per il trasporto, pesa 9,2 kg e il piano è facile da pulire, quindi si presta a picnic, campeggio e serate in compagnia.",
+"w": "Un'idea per chi organizza partite tra amici o in famiglia, anche all'aperto: si apre quando serve e poi si ripone in poco spazio. È indicato per adulti e anziani che amano il gioco di gruppo.",
+"t": "VEVOR Tavolo Mahjong, Tavolo da Gioco Pieghevole per 4 Giocatori Piano Verde, Tavolo da Domino Quadrato Pieghevole Portatile con Maniglia per Trasporto per Feste da Picnic Campeggio, 34 x 34 Pollici",
+"n": "Tavolo da gioco pieghevole VEVOR per Mahjong, 34 pollici"
+},
 "a87fec0cb5087ef1": {
 "d": "Il set regalo VTech My 1st è una confezione dedicata ai primi anni di vita, con giochi pensati per i più piccoli. VTech è un marchio noto per i giocattoli educativi e interattivi per bambini. Le informazioni dettagliate sul contenuto non sono riportate, quindi si sa soltanto che è un set già confezionato e adatto come regalo.",
 "w": "Pensato per una nascita o per un bimbo molto piccolo: è un set già pronto da regalare, comodo quando non si sa cosa scegliere. I genitori apprezzano i giochi per le prime scoperte e per la curiosità del bambino.",
@@ -5123,6 +5388,12 @@
 "w": "Un regalo pratico per chi ha un cane o un gatto, o per chi ha appena accolto un animale in casa. Non è una sorpresa spettacolare, ma è un accessorio che si usa ogni giorno e che gli amanti degli animali apprezzano.",
 "t": "Ciotola per cibo Pet Prior",
 "n": "Ciotola per la pappa di cani e gatti Pet Prior"
+},
+"a895486f3873b277": {
+"d": "Il forno VEVOR da 1650 W raggiunge i 1200 °C ed è pensato per lavori creativi ad alta temperatura: fusione a cera persa, cottura della ceramica, argilla e ricottura dei metalli. Ha controllo digitale, sonda di temperatura, chiusura di sicurezza e maniglia per il trasporto. Misura 535 x 405 x 345 mm e pesa 18,1 kg, con struttura principale in acciaio inox.",
+"w": "Un regalo importante per chi crea gioielli o ceramiche e vorrebbe fare cotture e fusioni nel proprio laboratorio. Per un anniversario o un compleanno può aprire una nuova fase dell'hobby, a chi ha spazio e dimestichezza con il calore.",
+"t": "VEVOR Forno di Fusione Elettrico, 1650 W Forno Elettrico Digitale con Temperatura Massima 1200 ℃, per Fusione a Cera Persa, Argilla Fai da Te, Ricottura dei Metalli, Cottura della Ceramica",
+"n": "Forno elettrico digitale per fusione VEVOR 1650 W fino a 1200 °C"
 },
 "a89e9b12b2d61d51": {
 "d": "Il monopattino acrobatico di VEVOR misura 696 x 510 x 800 mm e pesa circa 3,6 kg. Ha un ponte in alluminio leggero a doppio strato e ruote in PU da 110 mm che scorrono in modo silenzioso. È descritto come adatto ai principianti e può essere usato da bambini, adolescenti e adulti, quindi può passare da un componente della famiglia all'altro. Si monta facilmente ed è pensato per le evoluzioni e per muoversi all'aperto.",
@@ -5179,7 +5450,8 @@
 "aace47847840c595": {
 "d": "Sandalo da bambino di colore nero, realizzato in tessuto, con fasce regolabili e suola in gomma. Le fasce regolabili permettono di adattare la calzata al piede, mentre il tessuto lo distingue dai sandali in pelle o in plastica. Il nero si abbina facilmente a molti abbigliamenti estivi. Tessuto e suola in gomma lo rendono una scelta semplice per le giornate calde di un bambino.",
 "w": "Un regalo pratico per un bambino che ha bisogno di scarpe estive, per compleanno o Natale. Le fasce regolabili aiutano con le piccole differenze di misura; meglio chiedere la taglia ai genitori.",
-"t": "Sandalo bambino nero"
+"t": "Sandalo bambino nero",
+"n": "Sandalo da bambino in tessuto nero con fasce regolabili"
 },
 "aad43c217e8e0e7b": {
 "d": "Pressa a caldo portatile di Vevor per tazze e bicchieri da 33 a 44 cl, con altezza massima di 11 cm, in ceramica, acciaio inox o lega di alluminio. Ha una potenza di 320 W e una temperatura regolabile da 40 a 210 °C, impostabile con una manopola che mostra anche tempo e temperatura. Alla fine del conto alla rovescia o quando raggiunge la temperatura emette un segnale acustico. Pesa circa 2,4 kg ed è compatta, adatta a chi comincia con il fai da te.",
@@ -5271,7 +5543,8 @@
 "aecafe09f0178bed": {
 "d": "Set di cinque piccoli flaconi da 15 ml firmato Baylis & Harding, con fragranze della linea Royale Garden Rose, Poppy & Vanilla. Il formato ridotto permette di provare più profumi uno dopo l'altro senza impegnarsi in un flacone grande. Le dimensioni lo rendono facile da mettere in borsa o in valigia, per un ritocco di profumo quando si è fuori casa.",
 "w": "Pensato per chi ama le note floreali e dolci e ha voglia di scoprirne varie sfumature. Va bene per un compleanno, per San Valentino o per Natale, come pensiero curato per un'amica, una sorella o una mamma.",
-"t": "Baylis & Harding Set di scoperta delle fragranze Royale Garden Rose, Poppy & Vanilla – 5 x 15 ml"
+"t": "Baylis & Harding Set di scoperta delle fragranze Royale Garden Rose, Poppy & Vanilla – 5 x 15 ml",
+"n": "Cinque fragranze Baylis & Harding Royale Garden da 15 ml"
 },
 "aed358d24c6ebca0": {
 "d": "Orologio analogico Disney dedicato a Minnie Mouse, pensato per il polso dei più piccoli e fornito in una scatola regalo. Il quadrante a lancette aiuta a prendere confidenza con la lettura dell'ora in modo giocoso, con il personaggio come compagno di ogni giorno. La confezione lo rende pronto da consegnare senza bisogno di altri pacchetti. Si indossa a scuola come nel tempo libero.",
@@ -5380,7 +5653,8 @@
 "b485144b277e9815": {
 "d": "Spray volumizzante di Redken in formato da 250 ml, concepito per dare corpo alle radici dei capelli e per sostenere la cotonatura. La sua vaporizzazione orizzontale permette di distribuire il prodotto alla base della ciocca e di creare volume subito. È un prodotto da parrucchiere, utile a chi ha capelli sottili o piatti e vuole acconciature con più struttura. Si usa durante la messa in piega, prima di asciugare o di pettinare.",
 "w": "Un regalo per chi cura i capelli e ama provare prodotti professionali, come una collega, un'amica o una parente. Va bene per un compleanno o per dire grazie, perché è utile ma non troppo personale e si usa ogni volta che ci si pettina.",
-"t": "Redken Root Tease 250 ML – Spray Volumizzante per Radici e Cotonatura"
+"t": "Redken Root Tease 250 ML – Spray Volumizzante per Radici e Cotonatura",
+"n": "Spray volumizzante per radici Redken Root Tease 250 ml"
 },
 "b5b78f3aa2d34ae4": {
 "d": "HEMP CREAM PELVIS di Eusphera è una crema per uso esterno pensata per la cura della zona pelvica e vulvare. La formula combina CBD, CBG, acido ialuronico, iperico, calendula, burro di karité e olio di semi di canapa, scelti per dare un'azione idratante, protettiva e lenitiva e aiutare a mantenere l'equilibrio della zona. È un prodotto per l'igiene e il benessere intimo, da usare solo esternamente.",
@@ -5403,7 +5677,8 @@
 "b61c63ea759e6229": {
 "d": "Smartwatch HW18 PRO+ con display AMOLED da 1,46 pollici e connessione Bluetooth che permette di fare e ricevere chiamate. Ha una torcia LED integrata e viene fornito con tre cinturini diversi da alternare secondo l'abbigliamento. Le funzioni dedicate al fitness lo rendono utile per chi vuole tenere d'occhio l'attività quotidiana e leggere le notifiche dal polso.",
 "w": "Un regalo per chi ama la tecnologia e fa sport, con tre cinturini per cambiare stile. Va bene per un compleanno o per Natale, a un giovane adulto o a un adulto che vuole un primo smartwatch.",
-"t": "Smartwatch HW18 PRO+ AMOLED 1,46\" HD Bluetooth Chiamate Torcia LED con 3 Cinturini"
+"t": "Smartwatch HW18 PRO+ AMOLED 1,46\" HD Bluetooth Chiamate Torcia LED con 3 Cinturini",
+"n": "Smartwatch HW18 PRO+ AMOLED da 1,46\" con tre cinturini"
 },
 "b63748a4250ff278": {
 "d": "Soffiatore elettrico portatile in formato mini, con motore brushless e ricarica via USB. Produce un flusso d'aria concentrato che aiuta a togliere polvere, briciole e piccoli residui da punti difficili da raggiungere, come la tastiera del computer, gli interstizi dell'auto o le superfici in casa. Ha una bocchetta per dirigere il getto, un'impugnatura comoda e un corpo compatto che sta in un cassetto o nel vano portaoggetti. Un piccolo strumento pratico per chi tiene alla pulizia dei dispositivi.",
@@ -5424,12 +5699,14 @@
 "b6a3186ec07a4c52": {
 "d": "Shampoo trattante anticaduta Lotion Concentrée di Medavita da 250 ml, pensato per le donne. Contrasta la caduta dei capelli e rinforza la fibra capillare, grazie a un insieme di estratti naturali di 13 piante. Si usa durante il lavaggio come parte di un trattamento mirato, per chi nota i capelli più sottili o fragili.",
 "w": "Un regalo molto personale, adatto a una donna che ha già parlato di capelli deboli e ama i prodotti professionali. Meglio scegliere con delicatezza, ma può essere un gesto premuroso per un compleanno.",
-"t": "Medavita Lotion Concentreè Shampoo Trattante Anticaduta Donna 250ml"
+"t": "Medavita Lotion Concentreè Shampoo Trattante Anticaduta Donna 250ml",
+"n": "Shampoo anticaduta donna Medavita Lotion Concentrée 250 ml"
 },
 "b6a6d417283888e4": {
 "d": "Zaino Valiant con motivo T-Rex verde, da 20 litri e misure 44 x 30 x 16 cm. È pensato per i bambini che amano i dinosauri e i colori vivaci, e funziona sia per il rientro a scuola sia per le gite. La capienza lo rende adatto a libri, merenda e qualche cambio, senza risultare troppo grande. Il colore verde brillante e il dinosauro stampato lo rendono facile da riconoscere nell'ingresso della scuola. Lo scomparto principale ha spazio per quaderni e astuccio, e il formato è pensato per spalle di bambino.",
 "w": "Un regalo per un bambino fan dei dinosauri, ideale prima dell'inizio della scuola o per un compleanno. È pratico e divertente allo stesso tempo, quindi verrà usato tutti i giorni. Per un ragazzino più grande potrebbe sembrare troppo infantile.",
-"t": "Zaino Valiant Dino T-Rex da 20 L"
+"t": "Zaino Valiant Dino T-Rex da 20 L",
+"n": "Zaino Valiant con T-Rex verde da 20 litri"
 },
 "b6ed0a6a517ce5c6": {
 "d": "Il Densifique Bain Densité Homme di Kérastase è uno shampoo volumizzante da uomo da 250 ml, pensato per detergere delicatamente il cuoio capelluto e per capelli che appaiono più sottili o che perdono densità. La formula professionale accompagna la cura quotidiana di chi vuole dare più corpo alla chioma.",
@@ -5503,7 +5780,8 @@
 "ba787220e5c32af1": {
 "d": "Fotocamera digitale per bambini, modello X900, con un simpatico design a forma di gatto in stile cartone animato. Ha una fotocamera HD, scatta selfie e registra video, anche in macro. È pensata per avvicinare i più piccoli alla fotografia con un oggetto semplice da usare e dall'aspetto allegro, che invita a catturare i momenti importanti.",
 "w": "Un regalo per un bambino curioso che ama gli animali e la tecnologia, da dare a un compleanno o a Natale. Fa fare i primi passi con la fotografia e stimola la creatività, magari durante una gita o una vacanza di famiglia.",
-"t": "Fotocamera Digitale per Bambini X900 - Design a Forma di Gatto, HD, Selfie e Video Macro"
+"t": "Fotocamera Digitale per Bambini X900 - Design a Forma di Gatto, HD, Selfie e Video Macro",
+"n": "Fotocamera X900 per bambini a forma di gatto"
 },
 "bb7f0921858c9641": {
 "d": "Una ghirlanda luminosa Premier con 360 LED a forma di fiocco di neve, lunga 8,8 metri, con luce bianco caldo. Ha un basso consumo energetico e una funzione timer, per accendersi solo quando serve. Serve a creare un'atmosfera accogliente in casa o in giardino durante le feste. I fiocchi di neve luminosi si prestano bene a essere appesi su una finestra, intorno a una porta o lungo una ringhiera, per un effetto festoso.",
@@ -5525,7 +5803,8 @@
 "bbe2326afab4982e": {
 "d": "Crema termoattiva all'arnica in tubo da 100 ml, pensata per dare un effetto termico e lenitivo sulla pelle. È un prodotto versatile della categoria dermocosmesi, utile per chi cerca un po' di conforto dopo uno sforzo o in momenti di fatica. Si applica con un leggero massaggio, un gesto semplice da inserire nella cura quotidiana.",
 "w": "Un pensiero premuroso per chi fa sport, per chi sta riprendendosi da un periodo faticoso o per chi cerca un po' di sollievo. Si presta a un regalo di pronta guarigione, accompagnato da un biglietto gentile.",
-"t": "Crema Termoattiva all'Arnica 100ml"
+"t": "Crema Termoattiva all'Arnica 100ml",
+"n": "Crema termoattiva all'arnica in tubo da 100 ml"
 },
 "bc7ef373fd2fb5cf": {
 "d": "Un set in cinque pezzi per chi ama il vino: al centro c'è un cavatappi elettrico a pile che estrae il tappo in pochi secondi, accompagnato da un tagliacapsule per la stagnola, un tappo per richiudere la bottiglia e un versatore. La vite è in acciaio ad alto tenore di carbonio e la finitura è nera opaca, sobria abbastanza da stare in tavola. È compatibile con la maggior parte delle bottiglie e copre tutto il percorso: aprire, versare e conservare.",
@@ -5548,6 +5827,12 @@
 "d": "Cintura da uomo Renato Balestra in pelle grigia, di taglio casual e con finitura lucida. Il design è classico, si abbina a jeans e a un abito elegante, e secondo la descrizione è comoda da indossare. Viene fornita in un cofanetto a forma di cesto, quindi arriva già confezionata, e la lavorazione è curata come ci si aspetta da un accessorio in cuoio.",
 "w": "Un regalo classico per lui, adatto a un compleanno o a Natale. La confezione è già pronta per essere donata e l'accessorio è utile ogni giorno, per un uomo di qualsiasi età che porta jeans e capi più formali. Meglio verificare la misura.",
 "t": "Renato Balestra cintura uomo in pelle casual 827/35 Grigio con cofanetto cesto nature"
+},
+"bd777988edb64792": {
+"d": "Due bagnoschiuma Dove riuniti in un set della collezione Relax. Hanno un carattere fruttato e sono pensati per detergere nutrendo e ammorbidendo la pelle. Si possono tenere entrambi in bagno e alternarli, oppure sistemarne uno nel borsone della palestra. La confezione già composta evita di dover abbinare i prodotti e si presenta bene anche senza altri accessori. Un pensiero semplice e ordinato.",
+"w": "Utile quando serve un pensiero cortese e pratico, per una donna di qualsiasi età: per la Festa della mamma o per augurare una buona guarigione porta un piccolo momento di cura quotidiana.",
+"t": "Set regalo Collezione Bagnoschiuma Dove Relax – 2 pezzi",
+"n": "Dove Relax, confezione regalo con 2 bagnoschiuma fruttati"
 },
 "bd7ea44b526b25a2": {
 "d": "Una candela profumata Baltus in barattolo, da 170 g, alla fragranza di muschio bianco. Il barattolo contiene la cera e si appoggia dove si vuole: sul tavolino del salotto, in bagno, sul comodino. Accenderla la sera è un modo semplice per profumare la stanza e creare un po' di atmosfera, magari con un libro o un film. Non abbiamo altri dettagli su durata e composizione, che sono indicati sull'etichetta del prodotto.",
@@ -5598,12 +5883,14 @@
 "bfedccefeb1ffd71": {
 "d": "Trattamento in formato maschera per capelli da 220 ml, firmato Hairburst, un marchio dedicato alla cura dei capelli lunghi. Si usa dopo lo shampoo per dare alle lunghezze un aiuto in più e mantenerle in buona salute. È un prodotto da routine di bellezza, comodo da tenere in bagno e facile da inserire nelle abitudini di chi si prende cura della chioma con regolarità.",
 "w": "Adatto a una donna che tiene ai suoi capelli lunghi e ama prendersi qualche minuto di cura personale. Funziona per un compleanno o a Natale, anche in una piccola confezione di prodotti di bellezza per un'amica o una sorella.",
-"t": "Hairburst Maschera per capelli lunghi e sani - 220 ml"
+"t": "Hairburst Maschera per capelli lunghi e sani - 220 ml",
+"n": "Maschera Hairburst per capelli lunghi e sani, 220 ml"
 },
 "c00fcf6ba29ef52e": {
 "d": "Un libro Lamaze Colorful Journey con un bruco, giocattolo di apprendimento e attività per i più piccoli. Unisce il libro con elementi da toccare e guardare, per stimolare la curiosità. È pensato per i bambini piccoli. Il protagonista è un bruco colorato, personaggio amato dai più piccoli, e le pagine invitano a esplorare con le mani e con gli occhi.",
 "w": "Un regalo per un neonato o un bimbo piccolo, a una nascita o a un compleanno. Piace ai genitori che vogliono avvicinare presto il figlio ai libri e al gioco.",
-"t": "Lamaze Libro \"Colorful Journey\" con bruco"
+"t": "Lamaze Libro \"Colorful Journey\" con bruco",
+"n": "Libro attività Lamaze Colorful Journey con bruco"
 },
 "c0189eeb1299f04e": {
 "d": "Una confezione con cinque adesivi riflettenti di forme diverse, da applicare su borse, zaini o altri oggetti che si portano con sé all'aperto. Quando cala la luce riflettono i fari e rendono chi li indossa molto più visibile nel traffico. Vanno bene sia per i bambini sia per gli adulti e non richiedono nulla per essere usati: basta attaccarli dove servono. Sono un accessorio di sicurezza discreto per chi si sposta a piedi o in bicicletta.",
@@ -5638,7 +5925,8 @@
 "c246db3dbb1e9e8f": {
 "d": "Sacca porta scarpe Pirata della linea Cool Kids di Perletti, pensata per i bambini. È ideale per portare le scarpe o il cambio per l'educazione fisica a scuola, per la palestra o per gli oggetti personali durante le giornate fuori casa. La grafica a tema pirata la rende allegra, e si porta facilmente a tracolla o in mano.",
 "w": "Un regalo utile per un bambino che va a scuola e fa sport. Piace a chi ama il tema dei pirati e si può dare per un compleanno, per Natale o come pensiero di ringraziamento.",
-"t": "Sacca Porta Scarpe Pirata"
+"t": "Sacca Porta Scarpe Pirata",
+"n": "Sacca portascarpe per bambini Perletti con pirata"
 },
 "c264e596e0233486": {
 "d": "CBD OIL DOG di Eusphera Nutraceuticals è un olio pensato per i cani, che unisce CBD e olio di semi di canapa in una formula naturale ricca di vitamine. Secondo il produttore serve ad aiutare l'animale a vivere le giornate con più serenità, sostenendone energia e difese. È un prodotto per il benessere quotidiano del cane; per dosi e modalità d'uso è bene seguire le indicazioni in etichetta e, in caso di dubbi, chiedere al veterinario.",
@@ -5649,7 +5937,14 @@
 "c2cb4caf52def712": {
 "d": "Una caffettiera all'italiana di Bra in acciaio inossidabile, nei colori oro e nero, con un design moderno. Prepara fino a quattro tazze di caffè, ha il manico termoisolante per un uso più sicuro ed è adatta a tutti i tipi di fornello, compresa l'induzione. Misura 19 cm di altezza e ha una base di 9 cm di diametro. Dopo averla riempita d'acqua e caffè macinato, basta metterla sul fuoco e attendere pochi minuti per sentire l'aroma.",
 "w": "Un regalo che piace a chi ama il caffè fatto in casa, perfetto per ringraziare qualcuno o per una casa nuova. Il design oro e nero lo rende più di un semplice utensile e compare volentieri sul piano cottura.",
-"t": "Caffettiera Bra Kaffe Espresso - Ø9 cm"
+"t": "Caffettiera Bra Kaffe Espresso - Ø9 cm",
+"n": "Caffettiera in acciaio Bra Kaffe per 4 tazze, oro e nero"
+},
+"c2d679c687ff54fc": {
+"d": "Un set di tre pezzi di Baylis & Harding, linea The Fuzzy Duck Cotswold Spa, dedicato alla cura delle mani con crema al profumo di rosa e neroli. La formula è nutriente e aiuta a mantenere la pelle morbida, soprattutto quando freddo e lavaggi frequenti la seccano. Avere tre pezzi permette di tenerne uno in borsa, uno sulla scrivania e uno sul comodino.",
+"w": "Un pensiero di benessere per la mamma, per chi ha appena cambiato casa o si sta riprendendo: la crema mani è qualcosa che si usa davvero e il profumo floreale la rende più piacevole.",
+"t": "Set regalo Baylis & Harding The Fuzzy Duck Cotswold Spa con crema mani alla rosa e al neroli – 3 pezzi",
+"n": "Baylis & Harding Fuzzy Duck Rose & Neroli, set mani 3 pezzi"
 },
 "c2d69eaf226929a6": {
 "d": "Maglia girocollo a maniche lunghe RRD in cotone Crêpe leggero, tinta in capo in un tenue giallo pastello, nella taglia 52. Il fit è regolare, con colletto, polsini e fondo in costina elasticizzata, quest'ultimo con un inserto arancione fluo. La lavorazione è anti sgualcitura e non richiede stiro. Il logo a microiniezione nero sulla manica sinistra è l'unico dettaglio di marca.",
@@ -5692,6 +5987,12 @@
 "t": "Sandalo neonato in gomma",
 "n": "Sandalo in gomma per neonato con chiusura a strappo"
 },
+"c42b997ad52295fd": {
+"d": "Un piccolo uovo a tema dinosauri da premere tra le dita: è lo Squeezy Saurus della linea Dino World di HTI. La consistenza morbida ed elastica invita a strizzarlo e modellarlo per gioco, e poi torna com'era. Viene fornito in modo assortito, per cui la variante è una sorpresa. È un passatempo semplice, adatto a chi è incuriosito dal mondo dei dinosauri.",
+"w": "Funziona bene come regalino per bambini curiosi: piccolo, divertente da maneggiare e perfetto per la calza, una festa di compleanno o un premio inaspettato dopo una giornata impegnativa. Diverte subito.",
+"t": "Dino World Squeezy Saurus Squishy Dinosaur Egg Toy - Assortito",
+"n": "Dino World Squeezy Saurus, uovo di dinosauro da schiacciare"
+},
 "c4352720ed85c760": {
 "d": "Spazzola rotonda di piccole dimensioni della linea Royal Mini Ombre Radial. Si porta facilmente in borsa e permette di pettinarsi in fretta quando si è fuori casa, ottenendo capelli lisci e lucenti. Può servire anche prima del taglio, quando si vuole districare e preparare la chioma. Il manico ha un bel disegno con effetto sfumato. È pensata per chi cerca un accessorio compatto per il viaggio o per le emergenze di tutti i giorni.",
 "w": "Un regalo utile per chi viaggia spesso e ha cura dei capelli, di qualsiasi età. Si regala a un compleanno o a Natale, e il formato ridotto la rende comoda da mettere nella borsa o nella valigia, senza ingombrare.",
@@ -5730,7 +6031,8 @@
 "c58c38151c42aa28": {
 "d": "Una pallina della linea Kodino di Hunter, pensata per giocare con il cane. Una pallina è un gioco semplice che si lancia nel parco o in giardino e invita il cane a correre e riportarla. Aiuta a far muovere l'animale e a passare insieme del tempo all'aria aperta. È un accessorio economico che fa parte del mondo di Hunter dedicato agli animali, comodo da tenere in tasca durante la passeggiata.",
 "w": "Un piccolo pensiero per chi ha un cane e ama passeggiare e giocare all'aperto. Si abbina bene a un regalo più grande per un amante degli animali o a un nuovo cucciolo che arriva in casa.",
-"t": "Pallina Hunter Kodino"
+"t": "Pallina Hunter Kodino",
+"n": "Pallina per cani Hunter della linea Kodino"
 },
 "c59d0f4780fc16f3": {
 "d": "Puzzle Ravensburger con il tema Batman, formato XXL da 100 pezzi, indicato dai 6 anni di età. I pezzi sono più grandi di quelli di un puzzle tradizionale, quindi sono facili da afferrare e da incastrare per le mani più piccole. Una volta completato, mostra il Cavaliere Oscuro e i suoi dintorni, e ha l'aspetto di un piccolo poster da appendere o da tenere in camera.",
@@ -5742,6 +6044,12 @@
 "d": "La museruola in plastica Hunter nella taglia 4 ha una vestibilità ergonomica e un cinturino in nylon regolabile con fibbia a scatto. È pensata per le passeggiate con il cane, quando serve maggiore sicurezza in strada o in luoghi affollati. Il cinturino regolabile permette di adattarla meglio al muso, e il materiale in plastica è leggero. Per sceglierla bene conviene misurare il muso del proprio animale e verificare che la taglia 4 sia quella giusta.",
 "w": "Un oggetto molto specifico, utile a chi ha un cane di taglia adatta e vuole uscire con tranquillità. Non è un regalo emozionante, ma può servire a un amante degli animali che ne ha bisogno; meglio sapere in anticipo la taglia.",
 "t": "Muso in plastica Hunter - Taglia 4"
+},
+"c61dd91677ab8dba": {
+"d": "Rotolo di nastro Decoris con fantasia a quadri su base rossa, per un totale di 270 cm di lunghezza e 6,3 cm di larghezza. Serve a chiudere e rifinire le confezioni regalo, creare fiocchi per i rami dell'albero oppure legare un mazzo di decorazioni sulla porta. Con un paio di forbici si taglia nella misura che serve, lasciando spazio alla fantasia per gli addobbi invernali.",
+"w": "Pensato per chi si diverte ad addobbare e impacchettare: accompagna bene un altro dono natalizio e offre materiale per fiocchi grandi senza dover cercare decorazioni complicate. Utile anche per la casa nuova.",
+"t": "Nastro decorativo Decoris - A quadri",
+"n": "Decoris nastro a quadri rosso per pacchi e albero, 6,3 cm"
 },
 "c62af368114617de": {
 "d": "Quattro accessori in acciaio inox riuniti in una scatola: un tappo per conservare la bottiglia aperta, un cavatappi, un anello antigoccia e un beccuccio con tappo. Sono gli strumenti che servono per aprire, versare senza macchiare la tovaglia e richiudere il vino con ordine. Il design è semplice e curato, e la confezione regalo è già pronta, quindi non occorre aggiungere altro. Il set è pensato per chi apprezza il vino e vuole servirlo con un po' di eleganza.",
@@ -5837,7 +6145,8 @@
 "ca199e0f669da07b": {
 "d": "Set regalo della marca VTech nella linea My 1st, dedicata ai bambini piccoli e ai neonati. La proposta riunisce giocattoli di sviluppo e attività per i primi mesi, in una confezione pensata per essere regalata senza altro. Il marchio VTech è noto per i giocattoli che stimolano suoni, movimenti e curiosità fin dalla prima infanzia.",
 "w": "Una scelta comoda per una nascita o per il primo compleanno: arriva in confezione regalo e si può dare senza troppe ricerche. I genitori apprezzeranno un gioco che accompagna la crescita nei primi anni.",
-"t": "Set regalo VTech My 1st"
+"t": "Set regalo VTech My 1st",
+"n": "Set regalo VTech My 1st per neonati"
 },
 "ca5ad7b8b4f0a91a": {
 "d": "Tavolo da gioco per sabbia e acqua di Vevor, di colore blu, con nove accessori e un set di giochi di pesca. È pensato per le attività sensoriali dei bambini piccoli, che possono versare, travasare e pescare. È in PP, con un diametro di 400 mm e un'altezza di 220 mm, pesa circa 0,83 kg ed è facile da portare in giro. Il materiale è descritto come sicuro, ad asciugatura rapida e facile da pulire, e il tavolo si usa all'aperto in giardino o sul balcone.",
@@ -5859,7 +6168,8 @@
 "cae436ab4ca02597": {
 "d": "Il Retro Tin di Spirograph è un set per disegnare figure geometriche che uniscono arte e matematica, in una scatola di metallo in stile vintage. La scatola lo rende un oggetto da collezione e si porta facilmente in viaggio. È un'attività creativa che si può fare da soli o in compagnia, con carta e penne colorate.",
 "w": "Per un bambino creativo o per un adulto nostalgico che ricorda il gioco da piccolo. Piace a chi ama disegnare e inventare, ed è un regalo di compleanno che si conserva nella sua bella scatola.",
-"t": "Scatola retrò Spirograph"
+"t": "Scatola retrò Spirograph",
+"n": "Spirograph in scatola di metallo vintage Retro Tin"
 },
 "caee928f1d0bfb0d": {
 "d": "Perle profumate per il bucato della linea Lenor, nella fragranza First Day of Spring, in confezione da 168 g. Si aggiungono al lavaggio per lasciare ai capi un profumo fresco che dura nel tempo dopo il lavaggio. Sono un modo semplice per dare una nota in più alla biancheria, senza cambiare le abitudini di lavaggio di tutti i giorni.",
@@ -5996,7 +6306,8 @@
 "ce3a12048d27d826": {
 "d": "Una rosa eterna sotto una campana di vetro borosilicato, con luci LED integrate e piccole statuine all'interno. Il fiore è realizzato in finta flanella e non appassisce, mentre le micro luci con filo di rame, 20 in totale, danno una calda luce bianca che illumina la cupola e gli oggetti attorno. Si appoggia su un mobile o un comodino come decorazione romantica.",
 "w": "Pensato per San Valentino, per chi vuole regalare un fiore che dura più di un mazzo. Adatto a una compagna o a una persona cara che ama decorare con luci soffuse, da lasciare accesa la sera sul comodino.",
-"t": "Rosa eterna a cloche con luci a LED per San Valentino con coperchio in vetro Con statuine dentro"
+"t": "Rosa eterna a cloche con luci a LED per San Valentino con coperchio in vetro Con statuine dentro",
+"n": "Rosa eterna sotto cupola di vetro con luci LED e statuine"
 },
 "ce7040b222f54a14": {
 "d": "Bottiglia termica in acciaio inox 304 da 500 ml con display LED a sfioramento che mostra la temperatura del liquido, così non serve assaggiare per capire se è troppo caldo. Il vuoto d'aria mantiene le bevande calde o fredde per molte ore. Il display si spegne da solo quando non serve e la batteria al litio ha una lunga durata, secondo la descrizione.",
@@ -6058,7 +6369,8 @@
 "d1220dbd16ca7432": {
 "d": "Un kit regalo che unisce lo smartwatch Mi30 con display AMOLED a un secondo orologio analogico elegante, con cinturini intercambiabili e un set di bracciali coordinati. Lo smartwatch permette di rispondere alle chiamate Bluetooth e controllare notifiche, frequenza cardiaca, ossigeno nel sangue, sonno, passi e modalità sportive. È compatibile con smartphone Android e iOS. Il secondo orologio e i bracciali permettono di cambiare look nel corso della giornata, dal lavoro alla serata con le amiche.",
 "w": "Un regalo con più pezzi per una ragazza o una giovane donna che ama la tecnologia e la moda, per un compleanno, un anniversario o una laurea. Il kit è già completo e dà tanto da usare, ma il fascino sta soprattutto negli accessori.",
-"t": "Beauty Miss Smartwatch AMOLED con Chiamate Bluetooth + Orologio – Kit Regalo Completo con 2 Cinturini e Set Bracciali, Fitness Tracker Android iOS"
+"t": "Beauty Miss Smartwatch AMOLED con Chiamate Bluetooth + Orologio – Kit Regalo Completo con 2 Cinturini e Set Bracciali, Fitness Tracker Android iOS",
+"n": "Set regalo smartwatch AMOLED Mi30 e orologio analogico"
 },
 "d124cefd222fb772": {
 "d": "Il set regalo Wellness Energise di Baylis & Harding è una confezione per la cura del corpo di due pezzi, pensata per una pelle fresca e curata. Fa parte di una linea dal carattere maschile e contiene prodotti nutrienti da usare sotto la doccia o dopo. È una confezione già pronta, comoda perché non richiede di scegliere un prodotto alla volta. Si tiene in bagno o si porta in palestra o in viaggio.",
@@ -6081,7 +6393,8 @@
 "d22249b7d519339e": {
 "d": "Kit creativo Dough Tastic dedicato alle piccole stiliste, con cui si creano acconciature usando la pasta modellabile colorata. I bambini inventano look diversi, giocando con i colori e le forme come in un vero salone. È un'attività manuale che stimola la fantasia e occupa i pomeriggi in casa, da fare da soli o in compagnia.",
 "w": "Perfetto per una bambina che ama pettinare, disegnare e inventare storie con le mani. Si regala volentieri a compleanno o Natale, e la creatività con la pasta modellabile è un buon modo per staccare dagli schermi.",
-"t": "Kit creativo Dough Tastic Hair Stylist"
+"t": "Kit creativo Dough Tastic Hair Stylist",
+"n": "Set creativo Dough Tastic per fare l'hair stylist"
 },
 "d348c6262d2ca0e3": {
 "d": "Un portacarte da uomo in vera pelle, di forma rettangolare, largo 8 cm e lungo 10 cm. Ha le fessure per le carte e una tasca centrale. Piccolo da tenere in tasca, serve per portare con sé solo carte e documenti essenziali senza il peso di un portafoglio completo. La pelle gli dà un aspetto sobrio e resistente, che si abbina a qualsiasi stile.",
@@ -6100,6 +6413,12 @@
 "w": "Un regalo accogliente per un bambino che ama stare al caldo in casa, per Natale o per l'arrivo in una nuova casa. Le stelle che brillano al buio fanno sorridere i più piccoli all'ora della nanna.",
 "t": "Coperta Magica per bambini plaid in pile con stelle che si illuminano al buio morbida idea regalo grigia",
 "n": "Coperta per bambini in pile grigia con stelle luminose"
+},
+"d3dd2e9a4b26e797": {
+"d": "Il numero 42 di Iap Pharma Parfums è un profumo da donna dal carattere dolce, intenso e persistente, in cui il miele si fa notare fin dal primo istante. Il flacone da 150 ml è generoso e permette di usarlo ogni giorno senza troppi risparmi. Si adatta a chi predilige le scie calde e avvolgenti. È una proposta per chi ama farsi notare con discrezione anche dopo diverse ore.",
+"w": "Un'idea per la fidanzata o per una donna che ama le fragranze golose, a San Valentino, Natale o per il compleanno. Il formato grande dura a lungo e ricorda chi l'ha regalato a ogni spruzzata.",
+"t": "Iap pharma 42 profumo donna 150ml",
+"n": "Profumo donna Iap Pharma n. 42 con nota di miele, 150 ml"
 },
 "d3f278e5e3c1d0a9": {
 "d": "After Bite Classic è una penna portatile da 14 ml pensata per dare sollievo dopo le punture di insetti. Il formato a penna è comodo da tenere in tasca, nella borsa o nello zaino, pronto da usare quando serve, durante una gita o una serata all'aperto. Rientra nella cura personale quotidiana e nel benessere, un prodotto semplice che si usa in modo diretto, senza preparazione.",
@@ -6201,7 +6520,8 @@
 "d8023639e86539ef": {
 "d": "Cardigan da donna bicolore, realizzato in filato di cotone riciclato. Ha il girocollo con apertura a V, le maniche lunghe, la parte interna liscia e l'esterno a coste. Il taglio semplice lo rende un capo da mezza stagione, da mettere sopra una camicia o una maglietta. La combinazione di due colori dà un tocco in più a un capo che altrimenti sarebbe molto basico.",
 "w": "Un regalo di moda per una donna di qualsiasi età, adatto a Natale o a un compleanno. È un capo semplice da indossare tutti i giorni, e la fibra riciclata piace a chi è attento alla sostenibilità.",
-"t": "Cardigan donna bicolor"
+"t": "Cardigan donna bicolor",
+"n": "Cardigan bicolore da donna in cotone riciclato"
 },
 "d85d62a977ea820b": {
 "d": "Set regalo Elysium Spa di tre pezzi per un momento di relax in casa: sali da bagno, una candela profumata e una bomba da bagno al profumo di mela. Gli articoli servono a creare un'atmosfera da spa nel proprio bagno, con il profumo che accompagna il bagno caldo. È un set già pronto da regalare, senza bisogno di scegliere i singoli prodotti.",
@@ -6217,7 +6537,8 @@
 "d904174d7ee60791": {
 "d": "Kit Bontempi Baby Musical Band, un assortimento di strumenti musicali per bambini piccoli, con modelli che possono variare. Permette di formare una piccola banda in casa, con diversi suoni da provare uno dopo l'altro. È un modo di avvicinarsi alla musica attraverso il gioco, adatto per pomeriggi in famiglia e per i primi esperimenti con il ritmo.",
 "w": "Un regalo per un bambino piccolo che ama la musica, per un compleanno o una nascita. Si presta a giocare insieme a mamma e papà, e può piacere anche a chi ha una famiglia con tanti fratelli.",
-"t": "Kit Bontempi Baby Musical Band – assortito"
+"t": "Kit Bontempi Baby Musical Band – assortito",
+"n": "Set di strumenti musicali Bontempi Baby Musical Band"
 },
 "d96d94f1133e9ce5": {
 "d": "Pantaloni da jogging a gamba larga di Maison Kitsuné, in pile misto cotone e lana con poliammide, di colore marrone e in taglia L. Hanno fascia elastica in vita, chiusura con cerniera nascosta, tasche laterali oblique e una tasca applicata sul retro, dove compare il ricamo Maison Kitsuné Paris. Il taglio ampio e il tessuto morbido e caldo puntano sulla comodità nei mesi freddi.",
@@ -6252,7 +6573,8 @@
 "dad60a6c12b19184": {
 "d": "Massaggiatore senza fili per le mani con compressione ad aria e calore. Ha 13 airbag in TPU a doppio strato, tre modalità di massaggio (Salute, Lenimento, Vitalità), cinque livelli di intensità e tre temperature: 20, 35 e 42 gradi. Si spegne da solo dopo 15 minuti, si ricarica via USB Type-C ed è portatile. Pensato per mani stanche dopo ore di tastiera, sport o lavori manuali.",
 "w": "Un regalo di relax per mamma, partner o collega che passa molte ore al computer o usa le mani tutto il giorno. Adatto alla festa della mamma o per augurare una pronta guarigione: calore e compressione fanno da piccola pausa di benessere a casa.",
-"t": "Massaggiatore Senza Fili per Mani con Calore e Compressione per artrite e sollievo dal tunnel carpale"
+"t": "Massaggiatore Senza Fili per Mani con Calore e Compressione per artrite e sollievo dal tunnel carpale",
+"n": "Massaggiatore mani senza fili con calore e compressione"
 },
 "dae7bc8de87b0060": {
 "d": "Elysium Spa propone un set benessere in 3 pezzi da usare a casa: sali da bagno, una bomba da bagno e una candela profumata al gelsomino. Tutto è pensato per rilassarsi: l'acqua calda profumata, la luce della candela, qualche minuto di silenzio. È un set profumato e già composto come idea regalo. Si usa in una sola serata speciale oppure un pezzo alla volta, quando la giornata è stata lunga e serve una pausa.",
@@ -6341,12 +6663,14 @@
 "ddc7e374fc16185e": {
 "d": "Sandalo basso da donna Nerea Sierra, con dettaglio di fasce intrecciate in pelle di vitello e suola in pelle. Il tacco basso rende la scarpa comoda da portare per tutta la giornata, mentre l'intreccio dà al modello un aspetto artigianale. Una calzatura estiva che si abbina bene sia ad abiti leggeri sia a pantaloni corti o lunghi.",
 "w": "Un regalo di moda per chi ama le scarpe in pelle e un'estetica semplice ma curata. Adatto a un compleanno o a Natale per lei, anche se la scelta del numero giusto richiede un po' di attenzione.",
-"t": "Sandalo donna basso Nerea Sierra"
+"t": "Sandalo donna basso Nerea Sierra",
+"n": "Sandalo basso Nerea Sierra da donna in pelle intrecciata"
 },
 "ddffd7b2880a406e": {
 "d": "Un set di nastro e fiocchi da regalo color oro della Giftmaker. Contiene un nastro largo 5 mm e lungo 10 metri, un fiocco grande da 10 cm di diametro e uno piccolo da 5 cm. Si usa per confezionare pacchetti con un aspetto più curato e festoso, dando alla carta più semplice un tocco di lusso, per qualsiasi occasione.",
 "w": "Un regalo per chi ama impacchettare con cura, come una nonna o un'amica appassionata di decorazioni. Funziona da dono piccolo per un compleanno, un anniversario o Natale, accanto a un altro pensiero.",
-"t": "Giftmaker Nastro e fiocco da regalo di lusso, oro"
+"t": "Giftmaker Nastro e fiocco da regalo di lusso, oro",
+"n": "Set Giftmaker: nastro e due fiocchi regalo color oro"
 },
 "de01b34140b60edd": {
 "d": "Serenimap è un integratore di benessere in confezione da 60 compresse, pensato per sostenere l'equilibrio quotidiano. È un prodotto di cura personale, da prendere con regolarità seguendo le indicazioni riportate sull'etichetta, e si inserisce facilmente in una routine di benessere. Le compresse sono pratiche da portare con sé e da assumere durante la giornata, a casa o fuori. Non sostituisce una dieta varia né il parere del medico.",
@@ -6493,7 +6817,8 @@
 "e5c498c1ee655ff5": {
 "d": "Beauty Night Kit di Kérastase, un set di accessori per la routine serale pensato per trasformare la sera in un piccolo rituale di cura e relax. Il design è elegante, con un aspetto luxury in tessuto satin, un materiale scelto per essere morbido sui capelli. È un modo di dedicare qualche minuto a sé stessi prima di andare a dormire.",
 "w": "Un regalo di Natale delicato per chi ama coccolarsi, soprattutto se ha già prodotti Kérastase. La morbidezza del satin piace a chi ha capelli lunghi o delicati, ed è anche un pensiero per un'amica.",
-"t": "Beauty Night Kit Kérastase - Accessori Notte"
+"t": "Beauty Night Kit Kérastase - Accessori Notte",
+"n": "Set di accessori notte Kérastase Beauty Night Kit"
 },
 "e6119b9b81453b3a": {
 "d": "Un set di cinque rulli da pittura Probuilder, con larghezza di 18 cm. Il kit è rivolto sia a chi fa il pittore di mestiere sia a chi si dedica al fai da te, e serve per stendere la vernice in modo uniforme sulle pareti. Avere più rulli nella stessa confezione permette di cambiare colore o di sostituire un rullo usurato senza interrompere il lavoro.",
@@ -6504,7 +6829,8 @@
 "e65f0e6879093c66": {
 "d": "Orologio analogico da polso Disney con Minnie Mouse, per bambini, con scatola regalo ufficiale. L'ora si legge con un semplice quadrante analogico, la cassa e il cinturino sono in plastica e c'è la resistenza agli schizzi. Il peso è ridotto e i colori sono vivaci, quindi è adatto a mani piccole che imparano a leggere l'ora.",
 "w": "Un regalo per una bambina che ama Minnie e sta imparando a leggere l'orologio. È già in una scatola pronta, quindi funziona bene per un compleanno o per una ricorrenza importante, come una festa di fine anno.",
-"t": "Disney Minnie Mouse Orologio Analogico da Polso per Bambini con Scatola Regalo - 564602"
+"t": "Disney Minnie Mouse Orologio Analogico da Polso per Bambini con Scatola Regalo - 564602",
+"n": "Orologio analogico Disney Minnie per bambine e bambini"
 },
 "e69f59b0274db7d5": {
 "d": "Fun Toys Click & Catch Cones è un piccolo gioco di società attivo, di circa 7 cm, che fa muovere i bambini e li coinvolge insieme a famiglia e amici. Il formato compatto lo rende adatto alle feste e facile da portare in giro. La confezione contiene un pezzo e i modelli sono assortiti, quindi la variante può cambiare. È il classico giochino da tirare fuori quando serve qualche minuto di divertimento, in casa o all'aperto, senza regole complicate da spiegare.",
@@ -6555,7 +6881,8 @@
 "e837a032bebdbdea": {
 "d": "Fermatacchi neri di Clean Heels, nella misura Petite, da applicare direttamente sul tacco. Servono per non sprofondare nell'erba o nella terra durante feste e cerimonie all'aperto, perché distribuiscono la pressione su una superficie più ampia. Il tacco di riferimento misura tra 0,5 e 0,7 cm. La confezione contiene due pezzi, uno per scarpa.",
 "w": "Una piccola idea utile per lei, se porta spesso i tacchi e partecipa a matrimoni o feste in giardino. È un regalo scherzoso e pratico, da aggiungere a un altro dono per compleanno o Natale. Il tacco deve essere sottile, come indicato nella descrizione.",
-"t": "Clean Heels Paratacchi Neri - Petite"
+"t": "Clean Heels Paratacchi Neri - Petite",
+"n": "Salvatacchi neri Clean Heels, misura Petite"
 },
 "e840ffc4814df166": {
 "d": "Gioco da tavolo Marvel Spidey and Friends Bingo, che unisce il classico bingo con i supereroi dei fumetti. È pensato per tutta la famiglia, con regole facili e un tema che piace ai più piccoli. Fa parte della linea per bambini in età prescolare e scolare, e si gioca in più persone a turno. Invece dei numeri classici, ci si diverte con le immagini dei personaggi, e il primo che completa la cartella vince. È un buon modo per imparare a riconoscere figure e ad aspettare il proprio turno, a casa o a una festa.",
@@ -6577,7 +6904,8 @@
 "e933f5d6f2821f5b": {
 "d": "Giocattolo rilassante VTech Baby My Sleepy Sloth a forma di bradipo, con melodie che accompagnano il momento della nanna. Fa parte della linea VTech Baby per i più piccoli e punta a creare un clima di calma prima di addormentarsi. È un pupazzo morbido che si tiene vicino e rende più dolce la routine della sera.",
 "w": "Un regalo per un neonato o per un bimbo piccolo, adatto a una nascita. Piace ai genitori che cercano qualcosa per accompagnare il sonno, e al bambino che si affeziona a un pupazzo morbido.",
-"t": "VTech Baby My Sleepy Sloth: giocattolo rilassante con melodie"
+"t": "VTech Baby My Sleepy Sloth: giocattolo rilassante con melodie",
+"n": "Bradipo della nanna con melodie VTech Baby My Sleepy Sloth"
 },
 "e99cb8c6cfb2f7bb": {
 "d": "Un set regalo Lynx della linea Africa e Sunset Fresh, nella categoria dei cofanetti per la cura personale maschile. La confezione è già pronta da donare e punta su una sensazione di freschezza che dura nell'arco della giornata. Un prodotto semplice e riconoscibile, pensato per l'igiene di ogni giorno e facile da usare per chiunque. Si inserisce nella routine di chi cerca prodotti economici e dall'odore intenso, da usare dopo lo sport o prima di uscire.",
@@ -6622,7 +6950,8 @@
 "edadd85398828732": {
 "d": "Set di 12 pastelli a olio Play-Doh Jumbo, con una consistenza morbida che rende facile stendere il colore e ottenere tinte intense. Sono grandi, quindi più semplici da impugnare per le mani dei bambini. La confezione contiene dodici colori ed è pensata per disegnare a casa o durante le lezioni di arte, sviluppando la passione per l'espressione artistica.",
 "w": "Un regalo per un bambino che ama disegnare e colorare, perfetto per un compleanno o a Natale. Piace anche a chi ha una passione per le attività creative e a genitori e insegnanti in cerca di un dono semplice e utile.",
-"t": "Set di pastelli a olio Play-Doh Jumbo - 12 pezzi"
+"t": "Set di pastelli a olio Play-Doh Jumbo - 12 pezzi",
+"n": "12 pastelli a olio jumbo Play-Doh"
 },
 "ee896f61f4958fff": {
 "d": "Maschera nutriente da 150 ml di Medavita, della linea Nutrisubstance, pensata per capelli secchi, spenti e difficili da gestire. Il trattamento punta a nutrire in profondità e a restituire morbidezza, elasticità e lucentezza alla fibra del capello. Si usa dopo lo shampoo come passaggio di cura intensiva in più, nel formato da tenere in bagno.",
@@ -6647,7 +6976,8 @@
 "f0915b433ca1237c": {
 "d": "Questo orologio da polso analogico per bambini è dedicato a Frozen di Disney e viene fornito in una scatola regalo. Ha una visualizzazione analogica dell'ora, semplice da leggere, ed è pensato per le mani dei più piccoli. Per chi sta imparando a leggere l'ora, il quadrante con i personaggi del film dà un motivo in più per guardarlo. La scatola rende l'articolo pronto da regalare.",
 "w": "Un regalo per un bambino che ama Frozen, per un compleanno. L'orologio aiuta a imparare l'ora giocando, e la scatola regalo rende il pacchetto già pronto, senza bisogno di altro.",
-"t": "Disney Frozen Orologio Analogico da Polso per Bambini con Scatola Regalo - 564601"
+"t": "Disney Frozen Orologio Analogico da Polso per Bambini con Scatola Regalo - 564601",
+"n": "Orologio analogico Disney Frozen per bambini in scatola regalo"
 },
 "f0d649a464d38290": {
 "d": "Un tappeto da gioco rotondo di Nordic Play, composto da 13 pezzi dello spessore di 10 millimetri. Funziona come base per un supporto per attività o come superficie di gioco per i più piccoli, e il materiale è abbastanza spesso da proteggere dal pavimento duro. I pezzi si possono comporre e smontare e si ripongono con facilità. Con la forma rotonda e il design nordico si inserisce bene nella cameretta o nel soggiorno.",
@@ -6657,7 +6987,8 @@
 "f100e00d4e32f62d": {
 "d": "Trattamento professionale in olio della linea Semi di Lino di Alfaparf, chiamato SOS Emergency Oil. È pensato per i capelli danneggiati e agisce contro la rottura, contribuendo a ricostruire la fibra capillare e a ridare forza e morbidezza alla chioma. Si inserisce nella routine di chi ha capelli sfibrati e cerca un aiuto mirato, applicandolo dopo lo shampoo.",
 "w": "Va a chi ha capelli provati da colore, piega o sole e apprezza i prodotti da parrucchiere. È un regalo pratico e non troppo impegnativo per un'amica o una collega, adatto a molte occasioni.",
-"t": "Alfaparf Semi di Lino SOS Emergency Oil - Trattamento Professionale di Ricostruzione per Capelli Danneggiati"
+"t": "Alfaparf Semi di Lino SOS Emergency Oil - Trattamento Professionale di Ricostruzione per Capelli Danneggiati",
+"n": "Olio ricostruttivo Alfaparf Semi di Lino SOS Emergency Oil"
 },
 "f12e0ef0082ab872": {
 "d": "Una pistola giocattolo elettrica M416 che spara palline, con batteria ricaricabile, pensata per giochi di squadra all'aperto. Ha un design moderno e dettagli realistici, con un sistema di sparo automatico. Stimola il gioco strategico e il divertimento tra amici. La batteria ricaricabile evita di dover comprare continuamente pile e permette di giocare più a lungo con gli amici durante le partite di squadra.",
@@ -6716,6 +7047,12 @@
 "w": "Un profumo maschile in formato grande per un compleanno, per Natale o per San Valentino, adatto al fidanzato o a un uomo che ama profumarsi spesso. Il formato lo rende un regalo duraturo.",
 "t": "Armaf Le Parfait Pour Homme Eau de Parfum da uomo – 200 ml"
 },
+"f40adcb339a8cfbe": {
+"d": "Un profumo per la casa di Kérastase ispirato alla linea per capelli Nutritive. Diffonde una fragranza calda e avvolgente, con note delicate che richiamano l'atmosfera di un salone curato e il mondo della cura dei capelli. Il flacone ha un design raffinato, adatto a stare in vista in soggiorno, in camera o in bagno, oppure in uno spazio dedicato al benessere, per rendere l'ambiente più accogliente.",
+"w": "Indicato per chi passa volentieri il tempo a casa e apprezza gli ambienti profumati, nonni compresi. Chi conosce già la linea Nutritive dal parrucchiere troverà l'idea ancora più gradita a Natale o per un compleanno.",
+"t": "Profumatore Ambiente Kérastase Nutritive",
+"n": "Kérastase Nutritive, profumatore per ambienti di casa"
+},
 "f41ccb9d8065cb67": {
 "d": "Coltello da carne Zyliss E920269 della linea Comfort Pro, con lama da 20 cm. Unisce affilatura e precisione per tagliare ingredienti diversi, e ha una struttura in acciaio inossidabile con un design ergonomico. Si adatta sia ai cuochi professionisti sia a chi cucina a casa. Un attrezzo di base per chi prepara carne e verdure con regolarità.",
 "w": "Un regalo utile per chi ama cucinare e per chi si è trasferito in una casa nuova, dove serve un buon coltello. Va bene anche per un giovane che inizia a cucinare, perché è un oggetto che dura.",
@@ -6749,6 +7086,12 @@
 "w": "Una buona idea per il compleanno o il Natale di un bambino che ama la musica e i dispositivi, ad esempio per ascoltare canzoni e video senza disturbare. Per i genitori, il design colorato e leggero le rende più facili da far indossare ai piccoli.",
 "t": "Cuffie Bluetooth in Silicone colore arcobaleno con microfono per bambini",
 "n": "Cuffie Bluetooth arcobaleno in silicone per bambini"
+},
+"f5d0d832ab4b8e76": {
+"d": "Un cofanetto Reebok da due pezzi della linea Cool Your Body, pensato per le donne. Contiene un'Eau de Toilette e un gel doccia coordinati, con una fragranza fresca e dal carattere sportivo ed energico. È una combinazione da usare ogni giorno: il gel doccia dopo l'allenamento o al mattino, poi qualche spruzzo di profumo per completare la routine prima di uscire.",
+"w": "Un'idea per una donna dinamica a cui piacciono le profumazioni fresche: per Natale, un compleanno o San Valentino riceve due prodotti abbinati, facili da usare tutti i giorni. La confezione è già pronta.",
+"t": "Set regalo Reebok Cool Your Body per donna – 2 pezzi",
+"n": "Reebok Cool Your Body, cofanetto donna con profumo e doccia"
 },
 "f6153d3fd5e20779": {
 "d": "Cupola da arrampicata geometrica di Vevor per bambini dai 3 ai 9 anni, da montare all'aperto in giardino o nel cortile. La struttura è in acciaio zincato con verniciatura a polvere colorata, misura 183 x 183 x 90 cm e può sostenere fino a 272 kg. Può essere usata da due o tre bambini alla volta, che salgono e scendono dalle barre e inventano giochi insieme. Il montaggio è descritto come semplice e il peso netto, con tutti gli accessori, è di circa 17,9 kg.",
@@ -6794,7 +7137,8 @@
 "f756af005cde6c80": {
 "d": "Flacone di bolle di sapone da 60 ml con i personaggi della Paw Patrol di Nickelodeon. Il gioco è semplice e immediato: si soffia e si inseguono le bolle in giardino o sul balcone. Il flacone è colorato e adatto ai bambini a partire dall'età indicata dal produttore. È un classico passatempo all'aperto con i cuccioli della serie televisiva.",
 "w": "Un pensierino economico per i piccoli fan della Paw Patrol, ideale come regalo da festa di compleanno o per riempire un sacchetto di sorprese. Si adatta bene all'estate e ai giochi fuori casa, ed è facile da portare con sé.",
-"t": "Nickelodeon Paw Patrol – Bolle di sapone – 60 ml"
+"t": "Nickelodeon Paw Patrol – Bolle di sapone – 60 ml",
+"n": "Bolle di sapone Nickelodeon Paw Patrol da 60 ml"
 },
 "f7892d580407826a": {
 "d": "Smartwatch S6 con schermo touch da 1,54 pollici, cassa in metallo e vetro minerale 2.5D, nel colore rosa. Permette di rispondere alle chiamate Bluetooth e di ricevere le notifiche delle app, e include contapassi, monitoraggio di sonno e frequenza cardiaca, ossimetro e misurazione della temperatura. Ha Bluetooth 5.1 ed è resistente all'acqua IP67. Con il telefono accoppiato si controllano anche la fotocamera da remoto e i promemoria di sedentarietà, acqua e messaggi.",
@@ -6819,6 +7163,12 @@
 "w": "Per una donna che ama le fragranze dolci e golose, come la fidanzata, è un regalo adatto a San Valentino o a un compleanno. L'aroma di vaniglia e cocco è molto personale, quindi conviene conoscere i suoi gusti in fatto di profumi.",
 "t": "Lattafa Yara Tous – Eau de Parfum Donna 100 ml",
 "n": "Lattafa Yara Tous Eau de Parfum da donna 100 ml"
+},
+"f8888b23f9646f0b": {
+"d": "MEI1 unisce il massaggio gua sha della tradizione a quattro funzioni elettroniche: stimolazione EMS, vibrazione a onde a 8500 giri al minuto, riscaldamento fino a 42 gradi e import ionico. La forma ergonomica offre diverse superfici di lavoro da passare sul viso. È pensato per chi vuole dedicarsi alla cura della pelle a casa, con un massaggio che mira a tonificare i contorni e a favorire il drenaggio linfatico.",
+"w": "Per chi ama concedersi una routine di benessere a casa, può essere un bel pensiero per la Festa della mamma: calore e vibrazione trasformano la cura del viso in un momento di relax tutto per sé.",
+"t": "MEI1 - Massaggiatore EMS",
+"n": "Massaggiatore viso EMS MEI1 con gua sha e calore"
 },
 "f88b9b43063775b5": {
 "d": "Colorful Journey è un libro Lamaze con un bruco come protagonista, pensato per i più piccoli. Fa parte dei giocattoli di apprendimento e attività del marchio, che punta su colori e stimoli per i primi mesi. Si può sfogliare, toccare e guardare insieme a un adulto, e diventa un compagno per la routine quotidiana, dal gioco sul tappeto al momento della nanna. Un primo libro dedicato ai neonati e ai bambini molto piccoli.",
@@ -6875,7 +7225,8 @@
 "fb20dcb54bc0ba33": {
 "d": "Sandalo per neonati con suola in gomma, chiusura frontale a strappo e fascia elastica sul retro. Lo strappo permette di regolare la calzata e di infilarlo senza fatica, mentre la fascia sul retro aiuta a tenerlo fermo sul piede. È una calzatura estiva e leggera, adatta ai piccolissimi che iniziano a muoversi o a farsi portare in giro.",
 "w": "Un regalo pratico per una nascita o per un battesimo estivo, da dare a genitori che hanno già i body ma non ancora le scarpine. Conviene sapere la taglia, oppure sceglierne una un po' più grande.",
-"t": "Sandalo neonato in gomma"
+"t": "Sandalo neonato in gomma",
+"n": "Sandali in gomma per neonato con chiusura a strappo"
 },
 "fb2df6ccec16146a": {
 "d": "Kiss Oumi Yumily Pink è un'eau de toilette femminile da 75 ml della Sweet Collection, ispirata al mondo delle caramelle e dei dolci. La confezione lo dichiara subito, con illustrazioni di lecca-lecca rosa, cupcake decorati, cuori e piccoli dolciumi. L'identità è gourmand, giocata su dolcezza e leggerezza, con un'immagine vivace e romantica. Il formato da 75 ml è pratico per l'uso quotidiano. Un profumo per chi ama le fragranze golose e le confezioni allegre da tenere in vista.",
@@ -6893,6 +7244,12 @@
 "d": "Contenitore per pannolini Tommee Tippee Sangenic Twist and Click, venduto con sei ricariche. Serve a raccogliere i pannolini usati in modo igienico, e il sistema a ricarica rende lo smaltimento più semplice. È un accessorio da tenere nella cameretta o vicino al fasciatoio. Il sistema Twist and Click chiude ogni pannolino in un sacchetto, per ridurre gli odori in casa. Le sei ricariche incluse permettono di usarlo per diversi mesi, senza dover comprare subito altro materiale.",
 "w": "Un regalo molto utile per genitori in attesa o appena diventati tali, perché i pannolini sono una costante. Le ricariche incluse durano un po'. Non è emozionante, ma chi ha un neonato in casa lo apprezza.",
 "t": "Tommee Tippee Sangenic Twist & Click: contenitore per pannolini + 6 ricariche"
+},
+"fc3fe4d23b3003e2": {
+"d": "Un assortimento HTI di pasta da modellare in 10 pezzi, pensato per giocare con le forme e i colori. Si impasta, si schiaccia e si combina per creare animali, cibi finti o qualsiasi idea venga in mente, sul tavolo di casa da soli o con un adulto. È un'attività creativa e tranquilla, utile nei pomeriggi di pioggia, e i vari pezzi permettono a più bambini di partecipare.",
+"w": "Adatto a piccoli artisti e a chi ama fare con le mani: dieci pezzi colorati offrono tanto materiale per inventare, e si prestano bene come regalo per una festa o un kit fai da te.",
+"t": "HTI Party Stack Fun Dough – 10 pezzi",
+"n": "HTI Party Stack, pasta modellabile Fun Dough, 10 pezzi"
 },
 "fc5e2a9bf78721c0": {
 "d": "Ghirlanda natalizia artificiale di Vevor lunga 2,7 metri, pensata per la mensola del camino. I rami con aghi di pino in PE sono arricchiti da grappoli di bacche e pigne, per un aspetto pieno e realistico. Insieme alla ghirlanda arriva un filo luminoso con 50 LED. È flessibile, facile da appendere e non perde aghi, quindi non lascia disordine in casa. Essendo artificiale, finite le feste si ripone e si può usare di nuovo l'anno seguente.",
@@ -6913,7 +7270,8 @@
 "fcfcfc0b7b2dc9d1": {
 "d": "Trolley rigido da bambino di colore azzurro, con una stampa a tema calcio. Misura 51x35x20 cm ed è in ABS, materiale rigido ma leggero e resistente a graffi e urti. All'interno ci sono due divisori richiudibili, e la chiusura avviene con un lucchetto a combinazione. Il marchio è Perletti. È una valigia della misura giusta per un bimbo che parte per una gita o per le vacanze e vuole portare con sé le proprie cose.",
 "w": "Per un bambino appassionato di calcio e di viaggi, funziona a un compleanno o come regalo prima di una vacanza. Il colore e la stampa lo rendono personale, e la valigia gli permette di sentirsi grande mentre prepara il bagaglio da solo.",
-"t": "Trolley Rigido Bambino Football Azzurro – 51x35x20 cm"
+"t": "Trolley Rigido Bambino Football Azzurro – 51x35x20 cm",
+"n": "Trolley rigido da bambino Perletti tema calcio, azzurro"
 },
 "fd18d2f39c0e2121": {
 "d": "Mini speaker Bluetooth 4.1 a forma di testa di cane, con potenza di uscita di 5-10 W e batteria da 1200 mAh che si ricarica in 2-3 ore via USB. Si collega a telefoni, tablet e portatili, e ha uno slot per scheda TF fino a 32 GB, che non è inclusa. È disponibile in quattro colori, assegnati secondo la disponibilità.",
@@ -6928,7 +7286,8 @@
 "fd44ef3e54ef5b0a": {
 "d": "Una piccola giostrina natalizia a forma di albero di Natale, alta 18 cm e abbastanza leggera da stare su una mensola, su un mobile o accanto all'albero vero. È realizzata in resina e plastica, si accende con mini lucine colorate e suona una melodia di Natale; chi preferisce il silenzio può usare solo le luci grazie al tasto dedicato. Funziona con tre batterie AA oppure a corrente, ma batterie e cavo vanno procurati a parte.",
 "w": "Ai bambini piace vedere la casa che si trasforma per le feste, e una decorazione che si illumina e suona è un regalo di Natale che possono accendere da soli ogni sera. Bello anche da portare ai nonni o agli zii come pensiero per la casa.",
-"t": "Giostrina natalizia per bambini con albero di natale 16x11x18cm  361030"
+"t": "Giostrina natalizia per bambini con albero di natale 16x11x18cm  361030",
+"n": "Giostrina natalizia a forma di albero di Natale, 18 cm"
 },
 "fd728957ca9d9b91": {
 "d": "Micraven AP è una crema per la cura della pelle, in tubo da 100 ml, pensata per mantenere la pelle idratata e protetta. È un prodotto semplice da usare ogni giorno e può entrare nella routine di benessere di chi ha la pelle sensibile o ha bisogno di un po' di sollievo. Il formato da 100 ml è comodo da tenere in bagno.",
@@ -6967,7 +7326,8 @@
 "fe7838a1b9694206": {
 "d": "Uno speaker Bluetooth portatile che unisce musica e luci: i LED a 360 gradi cambiano colori e motivi seguendo il suono. Gli altoparlanti diffondono l'audio in tutte le direzioni e il corpo è impermeabile. Con una carica suona fino a 12 ore. Oltre al Bluetooth ha la radio FM, legge i brani da scheda di memoria come un lettore MP3 e, con il cavo AUX, si collega a TV, computer, tablet e telefoni con uscita audio da 3,5 mm.",
 "w": "Per un ragazzo o un'amica che ascolta musica ovunque e ama organizzare serate in compagnia. A un compleanno o a Natale è un regalo che si accende subito: le luci che seguono il ritmo fanno festa anche in una stanza piccola.",
-"t": "Speaker Wireless Portatile Bluetooth a colori"
+"t": "Speaker Wireless Portatile Bluetooth a colori",
+"n": "Speaker Bluetooth portatile con luci LED colorate a 360 gradi"
 },
 "fe8f0fc6a2d72b8c": {
 "d": "Foglietti profumati Dr. Beckmann da mettere direttamente nel cestello della lavatrice insieme ai capi. Durante il ciclo di lavaggio rilasciano una fragranza floreale che rinfresca il bucato e lo accompagna anche dopo l'asciugatura. La confezione contiene 25 pezzi, semplici da dosare perché non servono misurini né tappi, e occupa poco spazio in lavanderia. Si usano insieme al normale detersivo, per chi ama sentire il profumo sui vestiti.",
